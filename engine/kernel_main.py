@@ -24,6 +24,7 @@ STEP1 = base64.b64decode("__STEP1_B64__").decode()
 ENGINE = base64.b64decode("__ENGINE_B64__").decode()
 VOICE_STAGE = base64.b64decode("__VOICE_B64__").decode()
 CHECK_STAGE = base64.b64decode("__CHECK_B64__").decode()
+LIPSYNC_STAGE = base64.b64decode("__LIPSYNC_B64__").decode()
 CAST = json.loads(base64.b64decode("__CAST_B64__").decode())  # {file name: base64} e.g. the Professor's voice
 
 OUT = "/kaggle/working/manzi_out"
@@ -169,6 +170,37 @@ if JOB.get("checks"):
     except Exception as e:
         SUMMARY["errors"].append(f"check stage: {e!r}")
         done("check", t, False)
+
+# ---- 2c. Lip-sync stage: LatentSync 1.5 redraws the mouths of talking clips to follow their voice ----
+if JOB.get("lipsync"):
+    t = stage("2c. Lip-sync (LatentSync 1.5)")
+    env_dir = "/kaggle/tmp/ls_env"
+    py = os.path.join(env_dir, "bin", "python")
+    ls_dir = os.path.join(WORK, "LatentSync")
+    try:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "uv"], check=True)
+        subprocess.run(["uv", "venv", "-q", "-p", "3.10", env_dir], check=True)
+        if not os.path.isdir(ls_dir):
+            subprocess.run(["git", "clone", "-q", "--depth", "1", "https://github.com/bytedance/LatentSync", ls_dir], check=True)
+        req = []
+        for l in open(os.path.join(ls_dir, "requirements.txt")):
+            l = l.strip()
+            if l and not l.startswith(("gradio", "#")):
+                req += l.split() if l.startswith("--") else [l]
+        subprocess.run(["uv", "pip", "install", "-q", "--python", py, "--index-strategy", "unsafe-best-match"] + req,
+                       check=True, timeout=1800)
+        subprocess.run([py, "-c", "from huggingface_hub import hf_hub_download as d; "
+                        "[d('ByteDance/LatentSync-1.5', f, local_dir='checkpoints') for f in ('latentsync_unet.pt','whisper/tiny.pt')]"],
+                       cwd=ls_dir, check=True, timeout=1800)
+        with open(os.path.join(WORK, "lipsync_stage.py"), "w", encoding="utf-8") as f:
+            f.write(LIPSYNC_STAGE)
+        rc = subprocess.call([py, "-u", os.path.join(WORK, "lipsync_stage.py"), job_file, OUT, WORK], timeout=5400)
+        if rc != 0:
+            SUMMARY["errors"].append(f"lip-sync stage: exit code {rc}")
+        done("lipsync", t, rc == 0)
+    except Exception as e:
+        SUMMARY["errors"].append(f"lip-sync stage: {e!r}")
+        done("lipsync", t, False)
 
 # ---- 3. Voice stage: narration in the cloned Professor voice, Whisper-checked ----
 if JOB.get("narration"):

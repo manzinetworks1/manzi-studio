@@ -1,0 +1,28 @@
+{
+  "run_id": "lipsync-test-baba-20261128",
+  "purpose": "Lip-sync test: LatentSync 1.5 on two talking shots (Vikram s04, Amma s03)",
+  "scenes": [],
+  "inputs": [
+    {
+      "release": "engine-masala-baba-ka-baksa-final-32883a-20261128-1738",
+      "file": "s04-a0835b_720p.mp4"
+    },
+    {
+      "release": "engine-masala-baba-ka-baksa-final-32883a-20261128-1738",
+      "file": "s03-984c70_720p.mp4"
+    }
+  ],
+  "lipsync": [
+    {
+      "file": "s04-a0835b_720p.mp4",
+      "steps": 20,
+      "guidance": 1.5
+    },
+    {
+      "file": "s03-984c70_720p.mp4",
+      "steps": 20,
+      "guidance": 1.5
+    }
+  ],
+  "scene_time_limit_min": 30
+}
