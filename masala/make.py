@@ -39,55 +39,21 @@ def has_audio(path):
                                 "-of", "csv=p=0", path], capture_output=True, text=True).stdout.strip())
 
 
-def speech_parts(clip, floor=-32, merge=0.5):
-    """The voiced stretches of a clip's sound as [(start, end)], short gaps merged."""
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", clip, "-af",
-                        "aresample=48000,asetnsamples=4800,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level",
-                        "-f", "null", "-"], capture_output=True, text=True).stderr
-    lv = [float(x) if x not in ("-inf", "inf") else -99 for x in re.findall(r"RMS_level=(-?[\d.]+|-?inf)", r)]
-    parts = []
-    for i, x in enumerate(lv):
-        if x > floor:
-            t0, t1 = i * 0.1, (i + 1) * 0.1
-            if parts and t0 - parts[-1][1] <= merge:
-                parts[-1][1] = t1
-            else:
-                parts.append([t0, t1])
-    return [tuple(p) for p in parts if p[1] - p[0] >= 0.2]
-
-
 def pace(full, out, spoken, start=None):
-    """Cuts the dead air: keeps a little before the first and after the last word, and shortens long silent pauses
-    inside a line (H3 often says half a line, waits 3 s, then says the rest, which looked like a frozen face under a
-    subtitle). A scene without a line keeps its first few seconds. Plays the result at SETTINGS speed."""
+    """Cuts the dead air (keeps a little before the first and after the last word; a scene without a line keeps its
+    first few seconds) and plays the result a little faster. Returns the new length."""
     d = ai_assemble.duration(full)
     lead, tail, speed = SETTINGS.get("lead", 0.4), SETTINGS.get("tail", 0.3), SETTINGS.get("speed", 1.0)
-    keep = None
     if spoken:
-        parts = speech_parts(full)
-        if parts:
-            a, b = max(0.0, parts[0][0] - lead), min(d, parts[-1][1] + tail)
-            keep, cur = [], [a, None]
-            gap_max, gap_keep = SETTINGS.get("pause_max", 0.7), SETTINGS.get("pause_keep", 0.35)
-            for (p0, p1), nxt in zip(parts, parts[1:] + [None]):
-                if nxt and nxt[0] - p1 > gap_max:   # a long pause inside the line: keep only a short breath
-                    keep.append((cur[0], p1 + gap_keep / 2)); cur = [nxt[0] - gap_keep / 2, None]
-            keep.append((cur[0], b))
-            short = 1.6 - sum(y - x for x, y in keep)   # a very short line: show a little more of the face
-            if short > 0:
-                keep[0] = (max(0.0, keep[0][0] - short / 2), keep[0][1])
-                keep[-1] = (keep[-1][0], min(d, keep[-1][1] + short / 2))
-        else:
-            keep = [(0.2, d - 0.3)]
+        a0, a1 = speech_span(full, d)
+        a, b = max(0.0, a0 - lead), min(d, a1 + tail)
     else:
         a = 0.3 if start is None else float(start)   # "start": where a silent shot's best part begins
-        keep = [(a, min(d, a + SETTINGS.get("silent_max", 4.5)))]
-    n = len(keep)
-    fc = "".join(f"[0:v]trim={x:.2f}:{y:.2f},setpts=PTS-STARTPTS[v{i}];[0:a]atrim={x:.2f}:{y:.2f},asetpts=PTS-STARTPTS[a{i}];"
-                 for i, (x, y) in enumerate(keep))
-    fc += "".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[cv][ca];"
-    fc += f"[cv]setpts=PTS/{speed},fps={FPS},format=yuv420p[vo];[ca]atempo={speed}[ao]"
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", full, "-filter_complex", fc, "-map", "[vo]", "-map", "[ao]",
+        b = min(d, a + SETTINGS.get("silent_max", 4.5))
+    if b - a < 2.0:
+        a, b = 0.0, d
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a:.2f}", "-to", f"{b:.2f}", "-i", full,
+         "-vf", f"setpts=PTS/{speed},fps={FPS},format=yuv420p", "-af", f"atempo={speed}",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
          "-ac", "2", out])
     return ai_assemble.duration(out)
