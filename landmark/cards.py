@@ -40,6 +40,7 @@ h1.big {{ font-size: 92px; text-align: center; }}
   background: rgba(255,255,255,.04); }}
 .stat b {{ display: block; font: 600 24px T; letter-spacing: 3px; text-transform: uppercase; color: {GOLD}; }}
 .stat span {{ display: block; margin-top: 10px; font: 600 38px/1.25 T; }}
+.stat span b, .ev span b {{ display: inline; font: inherit; letter-spacing: 0; text-transform: none; color: {GOLD}; margin: 0; }}
 .list {{ margin-top: 46px; display: flex; flex-direction: column; gap: 26px; }}
 .row {{ display: flex; gap: 30px; align-items: flex-start; }}
 .num {{ flex: none; width: 70px; height: 70px; border-radius: 50%; background: {GOLD}; color: {INK};
@@ -109,7 +110,7 @@ def _tri_label(x, y, it, sw, portrait):
     else:
         tx, ty, anchor = x, y - 115, "middle"
     return (f"<text x='{tx}' y='{ty}' text-anchor='{anchor}' font-size='{40 if portrait else 38}' "
-            f"font-weight='600' fill='{PAPER}'>{_e(it['text'])}</text>")
+            f"font-weight='600' fill='{PAPER}'>{_e(str(it['text']).replace('**', ''))}</text>")
 
 
 def _circle_label(x, y, label):
@@ -136,7 +137,7 @@ def card_html(card, case, chapter, portrait=False):
                 f"<span>Landmark Case</span></div><div style='height:30px'></div>"
                 f"<h1 class='big'>{_e(card['heading'])}</h1><div class='sub center'>{_e(card.get('sub'))}</div>"
                 f"<div class='rule'></div><div class='stats'>"
-                + "".join(f"<div class='stat'><b>{_e(i['label'])}</b><span>{_e(i['text'])}</span></div>" for i in items[:3])
+                + "".join(f"<div class='stat'><b>{_e(i['label'])}</b><span>{_bold(i['text'])}</span></div>" for i in items[:3])
                 + "</div></div>")
         top = ""
     elif style == "quote":
@@ -160,7 +161,7 @@ def card_html(card, case, chapter, portrait=False):
                 f"<div style='margin-top:40px'>{''.join(svg)}</div>")
     elif style == "timeline":
         body = (f"<h1>{_e(card['heading'])}</h1><div class='tl'>"
-                + "".join(f"<div class='ev'><b>{_e(i['label'])}</b><i></i><span>{_e(i['text'])}</span></div>"
+                + "".join(f"<div class='ev'><b>{_e(i['label'])}</b><i></i><span>{_bold(i['text'])}</span></div>"
                           for i in items[:6]) + "</div>")
     elif style == "exam":
         body = (f"<h1>{_e(card['heading'])}</h1><div class='grid'>"
@@ -170,7 +171,8 @@ def card_html(card, case, chapter, portrait=False):
         body = (f"<div class='center'><h1 class='big'>{_e(card['heading'])}</h1><div class='rule'></div>"
                 f"<div class='sub center'>{_e(card.get('sub'))}</div></div>")
     else:  # law, holding
-        body = (f"<h1>{_e(card['heading'])}</h1>" + (f"<div class='sub'>{_e(card.get('sub'))}</div>" if card.get("sub") else "")
+        pad = " style='padding-right:330px'" if card.get("prop") else ""   # the document prop sits top-right
+        body = (f"<h1{pad}>{_e(card['heading'])}</h1>" + (f"<div class='sub'>{_e(card.get('sub'))}</div>" if card.get("sub") else "")
                 + "<div class='list'>"
                 + "".join(f"<div class='row'><div class='num'>{n}</div><div class='txt'><i>{_e(i['label'])}</i>"
                           f"{' · ' if i.get('label') and i.get('text') else ''}{_bold(i['text'])}</div></div>"
