@@ -1,0 +1,146 @@
+{
+  "chain": [
+    [
+      "c01",
+      "gps",
+      null,
+      "दो सौ मीटर बाद दाएं मुड़ें।",
+      "Papa glances at the phone on the dashboard and nods; Mummy leans towards the phone and frowns"
+    ],
+    [
+      "c02",
+      "say",
+      "Mummy",
+      "दाएं नहीं, बाएं। शर्मा जी के घर से जाते हैं।",
+      "Mummy turns to Papa and points left with her whole hand"
+    ],
+    [
+      "c03",
+      "gps",
+      null,
+      "रीरूटिंग।",
+      "Papa sighs and turns the steering wheel to the left; the city lights swing across the windows; Mummy nods, satisfied"
+    ],
+    [
+      "c04",
+      "gps",
+      null,
+      "सीधे चलते रहें।",
+      "Papa drives straight on; Mummy narrows her eyes at the phone"
+    ],
+    [
+      "c05",
+      "say",
+      "Mummy",
+      "यहाँ से मत जाओ, यहाँ गड्ढे हैं।",
+      "Mummy waves her hand at the road ahead and turns to Papa"
+    ],
+    [
+      "c06",
+      "gps",
+      null,
+      "मैडम, गड्ढे मैंने नहीं बनाए।",
+      "Papa bursts out laughing, shoulders shaking, laughter only and no words; Mummy glares at the phone, offended"
+    ],
+    [
+      "c07",
+      "say",
+      "Mummy",
+      "ये फ़ोन मुझसे बहस कर रहा है।",
+      "Mummy points at the phone on the dashboard, outraged, looking at Papa"
+    ],
+    [
+      "c08",
+      "gps",
+      null,
+      "मैं सैटेलाइट से देख रही हूँ।",
+      "Papa presses his lips together to stop laughing; Mummy's jaw drops, staring at the phone"
+    ],
+    [
+      "c09",
+      "say",
+      "Mummy",
+      "मैं पच्चीस साल से इसी शहर में हूँ!",
+      "Mummy leans towards the phone, furious, tapping her chest"
+    ],
+    [
+      "c10",
+      "gps",
+      null,
+      "सर, आप सही जा रहे थे।",
+      "Papa sits up straight, a proud smile spreading on his face; Mummy turns slowly to look at him"
+    ],
+    [
+      "c11",
+      "say",
+      "Papa",
+      "सुना ना!",
+      "Papa raises his eyebrows at Mummy, smug, both hands on the wheel"
+    ],
+    [
+      "c12",
+      "say",
+      "Mummy",
+      "ये तो आपकी सगी बहन लग रही है!",
+      "Mummy folds her arms and turns to Papa, sarcastic"
+    ],
+    [
+      "c13",
+      "gps",
+      null,
+      "सर, कल आप समोसे के लिए रुके थे। डॉक्टर ने मना किया था ना।",
+      "Papa's smile freezes, his eyes go wide behind his glasses; Mummy turns very, very slowly towards him"
+    ],
+    [
+      "c14",
+      "beat",
+      null,
+      "",
+      "Silence: Mummy stares at Papa with narrowed eyes; Papa stares straight ahead at the road, sweating, gulping"
+    ],
+    [
+      "c15",
+      "gps",
+      null,
+      "मैं थक गई हूँ। मेरी भी कोई इज़्ज़त है।",
+      "Papa and Mummy both turn and stare at the phone, stunned, mouths open"
+    ],
+    [
+      "c16",
+      "gps",
+      null,
+      "रीरूटिंग। अब से मम्मी के हिसाब से।",
+      "Mummy straightens up with a proud victorious smile; Papa lets out a long tired sigh"
+    ],
+    [
+      "c17",
+      "say",
+      "Mummy",
+      "अब आई अकल।",
+      "Mummy adjusts her saree on her shoulder, proud, looking at the phone"
+    ]
+  ],
+  "pinky": [
+    [
+      "c09",
+      "p1",
+      "मम्मी, ये वायरल होगा।"
+    ],
+    [
+      "c14",
+      "p2",
+      "पापा, गए आप।"
+    ],
+    [
+      "c15",
+      "p3",
+      "पापा, GPS रो रहा है!"
+    ]
+  ],
+  "gps_extra": [
+    [
+      "g99",
+      "मैडम, अगली बार आप ही चला लेना।"
+    ]
+  ]
+}
