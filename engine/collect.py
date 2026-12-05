@@ -13,7 +13,8 @@ import sys
 import time
 
 PENDING = "engine/state/pending.json"
-KERNEL = os.environ.get("KERNEL") or f"{os.environ['KAGGLE_USERNAME']}/manzi-engine"
+KERNEL = os.environ.get("KERNEL") or f"{os.environ.get('KAGGLE_USERNAME', '')}/manzi-engine"
+LOCAL = os.environ.get("MANZI_LOCAL_OUT")  # a run made on Modal: its output folder is already here
 
 
 def sh(*args, check=True):
@@ -21,11 +22,15 @@ def sh(*args, check=True):
 
 
 def main():
-    if not os.path.exists(PENDING):
+    if LOCAL:
+        pending = json.loads(os.environ["MANZI_LOCAL_PENDING"])
+        status = "complete (modal)"
+    elif not os.path.exists(PENDING):
         print("No Manzi Engine run is waiting.")
         return
-    pending = json.load(open(PENDING))
-    status = sh("kaggle", "kernels", "status", KERNEL, check=False).stdout.lower()
+    else:
+        pending = json.load(open(PENDING))
+        status = sh("kaggle", "kernels", "status", KERNEL, check=False).stdout.lower()
     print(f"Kaggle status: {status.strip()}")
     if "complete" not in status and "error" not in status and "cancel" not in status:
         import calendar
@@ -44,10 +49,11 @@ def main():
             print(f"Still {('queued' if 'queued' in status else 'running')} after {waited_h:.1f} h; try again later.")
         return
 
-    out = "engine_out"
-    shutil.rmtree(out, ignore_errors=True)
-    os.makedirs(out)
-    sh("kaggle", "kernels", "output", KERNEL, "-p", out, check=False)
+    out = LOCAL or "engine_out"
+    if not LOCAL:
+        shutil.rmtree(out, ignore_errors=True)
+        os.makedirs(out)
+        sh("kaggle", "kernels", "output", KERNEL, "-p", out, check=False)
     files = [f for f in glob.glob(f"{out}/**/*", recursive=True) if os.path.isfile(f)]
     summary = {}
     for f in files:
@@ -61,14 +67,15 @@ def main():
     notes = [f"# Manzi Engine run `{run_id}`", ""]
     if "complete" not in status:
         notes.append(f"⚠️ Kaggle reports: {status.strip()}")
-    notes.append(f"Total time on Kaggle: {round(summary.get('total_s', 0) / 60, 1)} min")
+    notes.append(f"Total time on {'Modal (2x L4)' if LOCAL else 'Kaggle'}: {round(summary.get('total_s', 0) / 60, 1)} min")
     if summary.get("started_at"):
         import calendar
         fmt = "%Y-%m-%dT%H:%M:%SZ"
         wait_min = (calendar.timegm(time.strptime(summary["started_at"], fmt)) - calendar.timegm(time.strptime(pending["pushed_at"], fmt))) / 60
-        notes.append(f"Waited in Kaggle's queue: {wait_min:.0f} min (sent {pending['pushed_at']} UTC)")
-        with open("engine/state/queue_log.csv", "a") as f:  # learn which hours are quiet
-            f.write(f"{pending['pushed_at']},{summary['started_at']},{wait_min:.0f},{run_id}\n")
+        if not LOCAL:
+            notes.append(f"Waited in Kaggle's queue: {wait_min:.0f} min (sent {pending['pushed_at']} UTC)")
+            with open("engine/state/queue_log.csv", "a") as f:  # learn which hours are quiet
+                f.write(f"{pending['pushed_at']},{summary['started_at']},{wait_min:.0f},{run_id}\n")
     for name, st in summary.get("stages", {}).items():
         notes.append(f"- {'✅' if st['ok'] else '❌'} {name}: {round(st['seconds'] / 60, 1)} min {st.get('note', '')}")
     for err in summary.get("errors", []):
@@ -125,6 +132,8 @@ def main():
         body = "".join(f"<p>{line}</p>" for line in notes if line and not line.startswith("#"))
         notify(f"[Manzi Engine] Run {run_id} is ready",
                f"<p><a href='{url}'><b>Open the results</b></a> (videos, voices and the report).</p>{body}")
+    if LOCAL:
+        return
     os.remove(PENDING)
     save_state(f"Manzi Engine: run {run_id} collected ({tag})")
 

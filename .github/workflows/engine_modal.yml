@@ -1,0 +1,59 @@
+name: 3m - Manzi Engine on Modal (2x L4)
+
+# Same job files as "3 - Manzi Engine", run on Modal instead of Kaggle (no queue). Uses the free $30/month Modal
+# credit; the Modal account has a $29 usage limit and a $0 spend limit, so it stops instead of charging.
+# Needs repository secrets MODAL_TOKEN_ID and MODAL_TOKEN_SECRET.
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "Job file in engine/jobs/"
+        required: true
+      then_make:
+        description: "What to make when the results are in (e.g. masala:<slug>), optional"
+        default: ""
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: manzi-engine-modal
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      GH_TOKEN: ${{ github.token }}
+      GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the Modal tool
+        run: pip install -q modal
+      - name: Files from earlier runs
+        run: python engine/stage_latents.py "engine/jobs/${{ inputs.job }}" --local staged_inputs
+      - name: Build the job
+        run: |
+          python engine/build_kernel.py "engine/jobs/${{ inputs.job }}" build
+          RUN_ID=$(python -c "import json;print(json.load(open('engine/jobs/${{ inputs.job }}'))['run_id'])")
+          echo "RUN_ID=$RUN_ID" >> "$GITHUB_ENV"
+          echo "PUSHED_AT=$(date -u +%FT%TZ)" >> "$GITHUB_ENV"
+      - name: Run on Modal
+        run: modal run engine/modal_app.py --build build --inputs staged_inputs --out engine_out
+      - name: Publish the results
+        if: always()
+        run: |
+          if [ ! -d engine_out/manzi_out ]; then echo "::error::No results came back from Modal"; exit 1; fi
+          export MANZI_LOCAL_OUT=engine_out
+          export MANZI_LOCAL_PENDING="{\"run_id\": \"$RUN_ID\", \"job\": \"${{ inputs.job }}\", \"pushed_at\": \"$PUSHED_AT\", \"then_make\": \"${{ inputs.then_make }}\"}"
+          python engine/collect.py

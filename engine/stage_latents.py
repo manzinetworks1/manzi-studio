@@ -17,9 +17,10 @@ if not items:
     print("no files from earlier runs needed")
     sys.exit(0)
 repo = os.environ.get("GITHUB_REPOSITORY", "manzinetworks1/manzi-studio")
-user = os.environ["KAGGLE_USERNAME"]
-ds = f"{user}/manzi-latents"
-d = tempfile.mkdtemp()
+LOCAL = sys.argv[sys.argv.index("--local") + 1] if "--local" in sys.argv else None  # Modal: just download here
+if LOCAL:
+    os.makedirs(LOCAL, exist_ok=True)
+d = LOCAL or tempfile.mkdtemp()
 
 
 def sh(*a, check=True):
@@ -45,6 +46,10 @@ for it in items:
         f.write(subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream",
                                 f"repos/{repo}/releases/assets/{aid}"], capture_output=True, check=True).stdout)
 print(f"downloaded {len(items)} file(s): {', '.join(sorted(os.listdir(d)))}")
+if LOCAL:
+    sys.exit(0)
+user = os.environ["KAGGLE_USERNAME"]
+ds = f"{user}/manzi-latents"
 json.dump({"title": "Manzi latents", "id": ds, "licenses": [{"name": "CC0-1.0"}]},
           open(os.path.join(d, "dataset-metadata.json"), "w"))
 exists = sh("kaggle", "datasets", "status", ds, check=False)
