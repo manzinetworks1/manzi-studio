@@ -88,6 +88,41 @@ def _mz_upscale_source(_sc):
     return _name
 
 
+# ---- continuous takes: a scene can carry on from the end of a clip made earlier in this run ----
+# Wan2GP's H3 pipeline.generate() takes the previous clip's last frames (input_video + prefix_frames_count, 17k+1)
+# and their sound (input_waveform) as history: the new clip starts exactly where the old one ends, picture and voice.
+# AIQUEST's run_generation() does not pass these, so they are added here around pipeline.generate.
+_MZ_CLIPS = {}
+_MZ_GEN_EXTRA = {}
+_mz_generate_orig = pipeline.generate
+
+
+def _mz_generate(*a, **kw):
+    if _MZ_GEN_EXTRA:
+        kw.update(_MZ_GEN_EXTRA)
+    return _mz_generate_orig(*a, **kw)
+
+
+pipeline.generate = _mz_generate
+
+
+def _mz_continuation(mp4, n, aspect):
+    """{input_video, prefix_frames_count, input_waveform, input_waveform_sample_rate} from the last n frames of mp4."""
+    w, h, _ = preview_size(aspect, None)
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", mp4, "-vf", f"scale={w}:{h}", "-r", "24", "-f", "rawvideo",
+                          "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+    frames = np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)[-n:]
+    video = torch.from_numpy(frames.copy()).permute(3, 0, 1, 2).float().div_(127.5).sub_(1.0)  # C,T,H,W in [-1, 1]
+    sr = 32000
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", mp4, "-vn", "-ac", "2", "-ar", str(sr), "-f", "f32le", "-"],
+                         capture_output=True).stdout
+    audio = np.frombuffer(pcm, np.float32).reshape(-1, 2)
+    keep = round(n / 24 * sr)
+    audio = audio[-keep:] if len(audio) >= keep else np.pad(audio, ((keep - len(audio), 0), (0, 0)))
+    return {"input_video": video, "prefix_frames_count": int(n), "input_waveform": audio.copy(),
+            "input_waveform_sample_rate": sr}
+
+
 def _mz_run_job():
     """The job runs in a worker thread, like AIQUEST's Gradio handlers: Wan2GP leaves a default-device mode active on
     the main thread, which would put the VAE's CPU canvas on the GPU (cuda:1 vs cpu error in the decode check)."""
@@ -137,12 +172,22 @@ def _mz_run_job():
                     for _size in _sizes:
                         globals()["PREVIEW_AREA"] = _MZ_PREVIEW_AREAS.get(_size, _area)  # read by AIQUEST's preview_size()
                         try:
+                            _MZ_GEN_EXTRA.clear()
+                            if _sc.get("continue_clip"):
+                                if _sc["continue_clip"] not in _MZ_CLIPS:
+                                    raise RuntimeError(f"continue_clip {_sc['continue_clip']} was not made in this run")
+                                _MZ_GEN_EXTRA.update(_mz_continuation(_MZ_CLIPS[_sc["continue_clip"]],
+                                                                      int(_sc.get("overlap", 18)),
+                                                                      _sc.get("aspect", "16:9 Landscape")))
+                                _rec["continued_from"] = _sc["continue_clip"]
+                                _rec["overlap_frames"] = int(_sc.get("overlap", 18))
                             _path, _status, _name = make_preview(
                                 _sc.get("scene", ""), _sc.get("dialogue", ""), _sc.get("language", "English"),
                                 _sc.get("sound", ""), _sc.get("music", ""), _start, None, _sc.get("aspect", "16:9 Landscape"),
                                 _sc.get("duration", "5 s"), _seed, _lora, _ls, NO_LORA, 1.0, "", None, 0.0, True, "euler",
-                                float(_sc.get("shift", 12.0)), 0)
+                                float(_sc.get("shift", 12.0)), int(_sc.get("steps", 0)))
                         finally:
+                            _MZ_GEN_EXTRA.clear()
                             globals()["PREVIEW_AREA"] = 672 * 384
                         if _path or not any(k in (_status or "") for k in ("VRAM", "GPU memory")):
                             break
@@ -174,6 +219,7 @@ def _mz_run_job():
                 _rec["preview_status"] = _status
                 _dst = os.path.join(_MZ_OUT, f"{_sid}_{_sc.get('preview', '384p')}.mp4")
                 _mz_shutil.copy(_path, _dst)
+                _MZ_CLIPS[_sid] = _dst
                 _rec["preview"] = os.path.basename(_dst)
                 _rec["preview_s"] = round(time.time() - _t0)
                 if _sc.get("save_frame"):
