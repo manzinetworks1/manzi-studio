@@ -29,7 +29,7 @@ image = (
 )
 
 
-@app.function(image=image, gpu="L4:2", cpu=8, memory=49152, ephemeral_disk=200 * 1024, timeout=4 * 3600)
+@app.function(image=image, gpu="L4:2", cpu=8, memory=49152, ephemeral_disk=512 * 1024, timeout=4 * 3600)
 def run_engine(script: str, inputs: dict) -> bytes:
     import subprocess
     import sys
