@@ -1,0 +1,113 @@
+{
+  "run_id": "chase3",
+  "purpose": "Chase director's cut: side tracking chase shot, then one continuous take of the catch and argument (2 versions)",
+  "inputs": [],
+  "frames": {},
+  "scene_time_limit_min": 90,
+  "scenes": [
+    {
+      "id": "s2a",
+      "kind": "scene",
+      "seed": 5122001,
+      "scene": "Dynamic side-on tracking shot: the camera runs alongside them at waist height, seeing both men in profile from the side, in a narrow, crowded Indian vegetable-market lane in the evening, vegetable stalls, crates and jute sacks on both sides, hanging yellow bulbs. Pappu (22, thin: narrow clean-shaven face, dusky brown skin, bright yellow T-shirt, blue jeans, blue cap turned backwards) sprints from right to left across the frame, clutching a dented steel cash tin to his chest, glancing back in panic. Right behind him, Raju (35, chai-stall owner: round face, thick black moustache, wheatish-brown skin, short black hair, stocky build, plain white kurta, orange gamchha over his left shoulder) chases him, furious, arms pumping. Both stay fully in the frame the whole time, Pappu a few steps ahead. Pappu knocks over a basket of onions, onions bounce across the ground, Raju leaps over them; shoppers jump aside. Near the end a solid red brick wall comes into view on the left, closing off the end of the lane: it is a dead end. The shot ends as Pappu skids to a stop with the red brick wall right in front of him, Raju only two steps behind. Film look: Bollywood action-drama, photorealistic live-action Indian feature film, cinema camera, warm evening light from hanging yellow bulbs, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs are plain colours without writing.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Tense fast dhol and tabla percussion, running footsteps, heavy breathing, onions thudding, shoppers gasping, no clear words",
+      "aspect": "16:9 Landscape",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ]
+    },
+    {
+      "id": "s3a",
+      "kind": "scene",
+      "seed": 5122011,
+      "scene": "One continuous handheld shot, continuing exactly from the previous moment, at the dead end of a narrow, crowded Indian vegetable-market lane in the evening, vegetable stalls, crates and jute sacks on both sides, hanging yellow bulbs, which is closed by a solid red brick wall. Pappu (22, thin: narrow clean-shaven face, dusky brown skin, bright yellow T-shirt, blue jeans, blue cap turned backwards), trapped, turns around with his back to the red brick wall; Raju (35, chai-stall owner: round face, thick black moustache, wheatish-brown skin, short black hair, stocky build, plain white kurta, orange gamchha over his left shoulder) grabs him by the collar of his yellow T-shirt and pins him against the wall. In a short scuffle the steel cash tin falls from Pappu's hands in slow motion and coins scatter and roll across the ground. By the fourth second Pappu, pinned to the wall, panting, hands raised, faces Raju in three-quarter view and pleads with him; Raju holds his collar and listens, breathing hard. Only these two men; a few shoppers watch from a distance. Film look: Bollywood action-drama, photorealistic live-action Indian feature film, cinema camera, warm evening light from hanging yellow bulbs, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs are plain colours without writing.",
+      "dialogue": "छोड़ो भैया… गलती हो गई!",
+      "language": "Hindi",
+      "sound": "Scuffle, a metal tin clanging, coins jingling and rolling, heavy breathing, Pappu's young male Hindi voice pleading, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "10 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "s2a",
+      "overlap": 18
+    },
+    {
+      "id": "s4a",
+      "kind": "scene",
+      "seed": 5122021,
+      "scene": "One continuous handheld shot, continuing exactly from the previous moment, at the red brick wall at the dead end of a narrow, crowded Indian vegetable-market lane in the evening, vegetable stalls, crates and jute sacks on both sides, hanging yellow bulbs. Raju (35, chai-stall owner: round face, thick black moustache, wheatish-brown skin, short black hair, stocky build, plain white kurta, orange gamchha over his left shoulder) still holds Pappu (22, thin: narrow clean-shaven face, dusky brown skin, bright yellow T-shirt, blue jeans, blue cap turned backwards) by the collar against the red brick wall; coins lie scattered on the ground. In the first two seconds Raju, his face in three-quarter view towards Pappu, speaks angrily and with hurt, with clear mouth movements; Pappu looks back at him, ashamed and silent. The camera slowly pushes in on Raju's face. Film look: Bollywood action-drama, photorealistic live-action Indian feature film, cinema camera, warm evening light from hanging yellow bulbs, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs are plain colours without writing.",
+      "dialogue": "गलती? पूरे दिन की कमाई थी ये!",
+      "language": "Hindi",
+      "sound": "Distant market ambience, heavy breathing, Raju's angry, hurt male Hindi voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "s3a",
+      "overlap": 18
+    },
+    {
+      "id": "s2b",
+      "kind": "scene",
+      "seed": 5122002,
+      "scene": "Dynamic side-on tracking shot: the camera runs alongside them at waist height, seeing both men in profile from the side, in a narrow, crowded Indian vegetable-market lane in the evening, vegetable stalls, crates and jute sacks on both sides, hanging yellow bulbs. Pappu (22, thin: narrow clean-shaven face, dusky brown skin, bright yellow T-shirt, blue jeans, blue cap turned backwards) sprints from right to left across the frame, clutching a dented steel cash tin to his chest, glancing back in panic. Right behind him, Raju (35, chai-stall owner: round face, thick black moustache, wheatish-brown skin, short black hair, stocky build, plain white kurta, orange gamchha over his left shoulder) chases him, furious, arms pumping. Both stay fully in the frame the whole time, Pappu a few steps ahead. Pappu knocks over a basket of onions, onions bounce across the ground, Raju leaps over them; shoppers jump aside. Near the end a solid red brick wall comes into view on the left, closing off the end of the lane: it is a dead end. The shot ends as Pappu skids to a stop with the red brick wall right in front of him, Raju only two steps behind. Film look: Bollywood action-drama, photorealistic live-action Indian feature film, cinema camera, warm evening light from hanging yellow bulbs, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs are plain colours without writing.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Tense fast dhol and tabla percussion, running footsteps, heavy breathing, onions thudding, shoppers gasping, no clear words",
+      "aspect": "16:9 Landscape",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ]
+    },
+    {
+      "id": "s3b",
+      "kind": "scene",
+      "seed": 5122012,
+      "scene": "One continuous handheld shot, continuing exactly from the previous moment, at the dead end of a narrow, crowded Indian vegetable-market lane in the evening, vegetable stalls, crates and jute sacks on both sides, hanging yellow bulbs, which is closed by a solid red brick wall. Pappu (22, thin: narrow clean-shaven face, dusky brown skin, bright yellow T-shirt, blue jeans, blue cap turned backwards), trapped, turns around with his back to the red brick wall; Raju (35, chai-stall owner: round face, thick black moustache, wheatish-brown skin, short black hair, stocky build, plain white kurta, orange gamchha over his left shoulder) grabs him by the collar of his yellow T-shirt and pins him against the wall. In a short scuffle the steel cash tin falls from Pappu's hands in slow motion and coins scatter and roll across the ground. By the fourth second Pappu, pinned to the wall, panting, hands raised, faces Raju in three-quarter view and pleads with him; Raju holds his collar and listens, breathing hard. Only these two men; a few shoppers watch from a distance. Film look: Bollywood action-drama, photorealistic live-action Indian feature film, cinema camera, warm evening light from hanging yellow bulbs, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs are plain colours without writing.",
+      "dialogue": "छोड़ो भैया… गलती हो गई!",
+      "language": "Hindi",
+      "sound": "Scuffle, a metal tin clanging, coins jingling and rolling, heavy breathing, Pappu's young male Hindi voice pleading, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "10 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "s2b",
+      "overlap": 18
+    },
+    {
+      "id": "s4b",
+      "kind": "scene",
+      "seed": 5122022,
+      "scene": "One continuous handheld shot, continuing exactly from the previous moment, at the red brick wall at the dead end of a narrow, crowded Indian vegetable-market lane in the evening, vegetable stalls, crates and jute sacks on both sides, hanging yellow bulbs. Raju (35, chai-stall owner: round face, thick black moustache, wheatish-brown skin, short black hair, stocky build, plain white kurta, orange gamchha over his left shoulder) still holds Pappu (22, thin: narrow clean-shaven face, dusky brown skin, bright yellow T-shirt, blue jeans, blue cap turned backwards) by the collar against the red brick wall; coins lie scattered on the ground. In the first two seconds Raju, his face in three-quarter view towards Pappu, speaks angrily and with hurt, with clear mouth movements; Pappu looks back at him, ashamed and silent. The camera slowly pushes in on Raju's face. Film look: Bollywood action-drama, photorealistic live-action Indian feature film, cinema camera, warm evening light from hanging yellow bulbs, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs are plain colours without writing.",
+      "dialogue": "गलती? पूरे दिन की कमाई थी ये!",
+      "language": "Hindi",
+      "sound": "Distant market ambience, heavy breathing, Raju's angry, hurt male Hindi voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "s3b",
+      "overlap": 18
+    }
+  ]
+}
