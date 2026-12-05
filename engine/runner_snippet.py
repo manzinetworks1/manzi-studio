@@ -173,6 +173,13 @@ def _mz_run_job():
                         globals()["PREVIEW_AREA"] = _MZ_PREVIEW_AREAS.get(_size, _area)  # read by AIQUEST's preview_size()
                         try:
                             _MZ_GEN_EXTRA.clear()
+                            if _sc.get("continue_file") and _sc.get("continue_clip") not in _MZ_CLIPS:
+                                # a clip made in an earlier run (attached as an input file)
+                                _cf = _mz_input(_sc["continue_file"])
+                                if not _cf:
+                                    raise RuntimeError(f"continue_file {_sc['continue_file']} is not in the inputs")
+                                _MZ_CLIPS[_sc.get("continue_clip") or _sc["continue_file"]] = _cf
+                                _sc["continue_clip"] = _sc.get("continue_clip") or _sc["continue_file"]
                             if _sc.get("continue_clip"):
                                 if _sc["continue_clip"] not in _MZ_CLIPS:
                                     raise RuntimeError(f"continue_clip {_sc['continue_clip']} was not made in this run")
