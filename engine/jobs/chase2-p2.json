@@ -1,0 +1,52 @@
+{
+  "run_id": "chase2-p2",
+  "purpose": "Chase round 2, part 2 (2 takes), continues part 1 take 2",
+  "inputs": [
+    {
+      "release": "engine-chase2-p1-20261205-2016",
+      "file": "c1-t2_544p.mp4"
+    }
+  ],
+  "frames": {},
+  "scene_time_limit_min": 60,
+  "scenes": [
+    {
+      "id": "c2-t1",
+      "kind": "scene",
+      "seed": 5120901,
+      "scene": "One continuous handheld shot, continuing exactly from the previous moment: the camera runs close behind Raju (35, stocky, white kurta, orange gamchha, short black hair), seen from behind, sprinting down the middle of a narrow Indian vegetable-market lane in the evening towards a solid red brick wall at the far end; vegetable stalls and shop shutters on both sides, a woman in a red-and-teal saree on the right. Pappu (22, thin, bright yellow T-shirt, blue cap turned backwards) is already ahead of Raju. In the first two seconds Pappu, seen from behind and still hugging a steel cash tin, comes into view a few metres ahead of Raju in the middle of the lane, running towards the wall. Pappu knocks over a basket of onions; onions roll across the ground and Raju jumps over them; shoppers step aside to the walls. Raju gains on him; both keep running the whole time, the camera close behind them, the red brick wall getting closer but still some distance ahead at the end. Only these two men are the main characters. Film look: photorealistic live-action Indian feature film, shot on a cinema camera, warm evening light from hanging yellow bulbs, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs are plain colours without writing.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Running footsteps, heavy breathing, onions thudding and rolling, shoppers gasping, market ambience, no clear words, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_file": "c1-t2_544p.mp4",
+      "continue_clip": "c1",
+      "overlap": 18
+    },
+    {
+      "id": "c2-t2",
+      "kind": "scene",
+      "seed": 5120902,
+      "scene": "One continuous handheld shot, continuing exactly from the previous moment: the camera runs close behind Raju (35, stocky, white kurta, orange gamchha, short black hair), seen from behind, sprinting down the middle of a narrow Indian vegetable-market lane in the evening towards a solid red brick wall at the far end; vegetable stalls and shop shutters on both sides, a woman in a red-and-teal saree on the right. Pappu (22, thin, bright yellow T-shirt, blue cap turned backwards) is already ahead of Raju. In the first two seconds Pappu, seen from behind and still hugging a steel cash tin, comes into view a few metres ahead of Raju in the middle of the lane, running towards the wall. Pappu knocks over a basket of onions; onions roll across the ground and Raju jumps over them; shoppers step aside to the walls. Raju gains on him; both keep running the whole time, the camera close behind them, the red brick wall getting closer but still some distance ahead at the end. Only these two men are the main characters. Film look: photorealistic live-action Indian feature film, shot on a cinema camera, warm evening light from hanging yellow bulbs, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs are plain colours without writing.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Running footsteps, heavy breathing, onions thudding and rolling, shoppers gasping, market ambience, no clear words, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_file": "c1-t2_544p.mp4",
+      "continue_clip": "c1",
+      "overlap": 18
+    }
+  ]
+}
