@@ -1,0 +1,84 @@
+{
+  "run_id": "chase2-p1b",
+  "purpose": "Chase round 2, part 1 again (4 takes): Pappu must stay in frame ahead of Raju",
+  "inputs": [
+    {
+      "repo_file": "lab/chase/still.png",
+      "file": "chase-still.png"
+    }
+  ],
+  "frames": {
+    "still": "chase-still.png"
+  },
+  "scene_time_limit_min": 60,
+  "scenes": [
+    {
+      "id": "c1b-t1",
+      "kind": "scene",
+      "seed": 5121001,
+      "scene": "One continuous handheld shot in a narrow, crowded Indian vegetable-market lane in the evening that ends at a solid red brick wall far ahead. At his chai stall on the left, Raju (35, chai-stall owner: round face, thick black moustache, wheatish-brown skin, short black hair, stocky build, plain white kurta, orange gamchha over his left shoulder) pours tea. At the counter on the right, Pappu (22, thin: narrow clean-shaven face, dusky brown skin, bright yellow T-shirt, blue cap turned backwards) suddenly snatches the dented steel cash tin from the counter, hugs it to his chest and runs off down the lane towards the brick wall. In the first two seconds Raju looks up, shocked, and shouts after him. Raju drops the kettle, rushes out from behind the stall and chases him. The camera immediately runs right behind Raju, close and at shoulder height, so that both men stay big in the frame the whole time: Pappu in his yellow T-shirt running a few steps ahead, Raju in his white kurta right behind him, both seen from behind, shoppers jumping aside. Pappu never leaves the frame: from the moment he runs until the end, he is always clearly visible a few steps ahead of Raju, in the middle of the frame, both of them seen from behind and both staying large. The shot ends with both still running hard down the middle of the lane: Pappu in yellow a few steps ahead, Raju in white right behind him, the camera close behind both. Only these two men are the main characters; shoppers stay at the sides. Film look: photorealistic live-action Indian feature film, shot on a cinema camera, warm evening light from hanging yellow bulbs, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs are plain colours without writing.",
+      "dialogue": "अरे! रुक! चोर… चोर!",
+      "language": "Hindi",
+      "sound": "Market ambience, a kettle clattering on the ground, running footsteps, Raju's loud angry male Hindi voice shouting early in the clip",
+      "aspect": "16:9 Landscape",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "still"
+    },
+    {
+      "id": "c1b-t2",
+      "kind": "scene",
+      "seed": 5121002,
+      "scene": "One continuous handheld shot in a narrow, crowded Indian vegetable-market lane in the evening that ends at a solid red brick wall far ahead. At his chai stall on the left, Raju (35, chai-stall owner: round face, thick black moustache, wheatish-brown skin, short black hair, stocky build, plain white kurta, orange gamchha over his left shoulder) pours tea. At the counter on the right, Pappu (22, thin: narrow clean-shaven face, dusky brown skin, bright yellow T-shirt, blue cap turned backwards) suddenly snatches the dented steel cash tin from the counter, hugs it to his chest and runs off down the lane towards the brick wall. In the first two seconds Raju looks up, shocked, and shouts after him. Raju drops the kettle, rushes out from behind the stall and chases him. The camera immediately runs right behind Raju, close and at shoulder height, so that both men stay big in the frame the whole time: Pappu in his yellow T-shirt running a few steps ahead, Raju in his white kurta right behind him, both seen from behind, shoppers jumping aside. Pappu never leaves the frame: from the moment he runs until the end, he is always clearly visible a few steps ahead of Raju, in the middle of the frame, both of them seen from behind and both staying large. The shot ends with both still running hard down the middle of the lane: Pappu in yellow a few steps ahead, Raju in white right behind him, the camera close behind both. Only these two men are the main characters; shoppers stay at the sides. Film look: photorealistic live-action Indian feature film, shot on a cinema camera, warm evening light from hanging yellow bulbs, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs are plain colours without writing.",
+      "dialogue": "अरे! रुक! चोर… चोर!",
+      "language": "Hindi",
+      "sound": "Market ambience, a kettle clattering on the ground, running footsteps, Raju's loud angry male Hindi voice shouting early in the clip",
+      "aspect": "16:9 Landscape",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "still"
+    },
+    {
+      "id": "c1b-t3",
+      "kind": "scene",
+      "seed": 5121003,
+      "scene": "One continuous handheld shot in a narrow, crowded Indian vegetable-market lane in the evening that ends at a solid red brick wall far ahead. At his chai stall on the left, Raju (35, chai-stall owner: round face, thick black moustache, wheatish-brown skin, short black hair, stocky build, plain white kurta, orange gamchha over his left shoulder) pours tea. At the counter on the right, Pappu (22, thin: narrow clean-shaven face, dusky brown skin, bright yellow T-shirt, blue cap turned backwards) suddenly snatches the dented steel cash tin from the counter, hugs it to his chest and runs off down the lane towards the brick wall. In the first two seconds Raju looks up, shocked, and shouts after him. Raju drops the kettle, rushes out from behind the stall and chases him. The camera immediately runs right behind Raju, close and at shoulder height, so that both men stay big in the frame the whole time: Pappu in his yellow T-shirt running a few steps ahead, Raju in his white kurta right behind him, both seen from behind, shoppers jumping aside. Pappu never leaves the frame: from the moment he runs until the end, he is always clearly visible a few steps ahead of Raju, in the middle of the frame, both of them seen from behind and both staying large. The shot ends with both still running hard down the middle of the lane: Pappu in yellow a few steps ahead, Raju in white right behind him, the camera close behind both. Only these two men are the main characters; shoppers stay at the sides. Film look: photorealistic live-action Indian feature film, shot on a cinema camera, warm evening light from hanging yellow bulbs, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs are plain colours without writing.",
+      "dialogue": "अरे! रुक! चोर… चोर!",
+      "language": "Hindi",
+      "sound": "Market ambience, a kettle clattering on the ground, running footsteps, Raju's loud angry male Hindi voice shouting early in the clip",
+      "aspect": "16:9 Landscape",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "still"
+    },
+    {
+      "id": "c1b-t4",
+      "kind": "scene",
+      "seed": 5121004,
+      "scene": "One continuous handheld shot in a narrow, crowded Indian vegetable-market lane in the evening that ends at a solid red brick wall far ahead. At his chai stall on the left, Raju (35, chai-stall owner: round face, thick black moustache, wheatish-brown skin, short black hair, stocky build, plain white kurta, orange gamchha over his left shoulder) pours tea. At the counter on the right, Pappu (22, thin: narrow clean-shaven face, dusky brown skin, bright yellow T-shirt, blue cap turned backwards) suddenly snatches the dented steel cash tin from the counter, hugs it to his chest and runs off down the lane towards the brick wall. In the first two seconds Raju looks up, shocked, and shouts after him. Raju drops the kettle, rushes out from behind the stall and chases him. The camera immediately runs right behind Raju, close and at shoulder height, so that both men stay big in the frame the whole time: Pappu in his yellow T-shirt running a few steps ahead, Raju in his white kurta right behind him, both seen from behind, shoppers jumping aside. Pappu never leaves the frame: from the moment he runs until the end, he is always clearly visible a few steps ahead of Raju, in the middle of the frame, both of them seen from behind and both staying large. The shot ends with both still running hard down the middle of the lane: Pappu in yellow a few steps ahead, Raju in white right behind him, the camera close behind both. Only these two men are the main characters; shoppers stay at the sides. Film look: photorealistic live-action Indian feature film, shot on a cinema camera, warm evening light from hanging yellow bulbs, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs are plain colours without writing.",
+      "dialogue": "अरे! रुक! चोर… चोर!",
+      "language": "Hindi",
+      "sound": "Market ambience, a kettle clattering on the ground, running footsteps, Raju's loud angry male Hindi voice shouting early in the clip",
+      "aspect": "16:9 Landscape",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "still"
+    }
+  ]
+}
