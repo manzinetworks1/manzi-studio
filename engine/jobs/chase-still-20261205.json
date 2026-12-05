@@ -1,0 +1,26 @@
+{
+  "run_id": "chase-still-20261205",
+  "purpose": "Continuous-scene test (chai-tin chase): opening still, 4 takes; Manzi picks one.",
+  "inputs": [],
+  "frames": {},
+  "scene_time_limit_min": 40,
+  "scenes": [
+    {
+      "id": "chase-still",
+      "kind": "scene",
+      "seed": 5120601,
+      "scene": "Medium wide shot, eye level, of a small roadside chai stall at the side of a narrow, crowded Indian vegetable-market lane in the evening. On the left, behind the stall's wooden counter, stands Raju, a 35-year-old Indian chai-stall owner: round face, thick black moustache, dark-brown eyes, wheatish-brown skin, short black hair, stocky build, wearing a plain white kurta with an orange gamchha towel over his left shoulder; he faces right and calmly pours tea from a steel kettle into small glasses. On the right, at the counter, stands Pappu, a thin 22-year-old Indian man: narrow face, clean-shaven, quick dark eyes, dusky brown skin, wearing a bright yellow T-shirt and a blue cap turned backwards; he faces left towards Raju, calm, waiting for his tea. Both are seen from the waist up, both faces clearly visible in three-quarter view, looking at each other. On the counter: small tea glasses, a gas stove, and a battered dented steel cash tin. Behind and between them the lane stretches into the distance: vegetable crates, jute sacks, hanging yellow bulbs, a few shoppers far away, and the lane ends at a red brick wall that is clearly visible at the far end. Only these two people in the foreground. Nobody looks into the camera lens. The camera is almost still. Film look: Photorealistic live-action Indian feature film, shot on a cinema camera with anamorphic lenses, warm evening light from yellow bulbs, natural skin texture, shallow depth of field, subtle film grain. Upright, widescreen 16:9 film frame. No text, no captions, no logos, no signboards, no readable letters anywhere.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Evening market ambience, distant vendors and footsteps, a kettle hissing, no voices, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "3 s",
+      "preview": "544p",
+      "takes": 4,
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ]
+    }
+  ]
+}
