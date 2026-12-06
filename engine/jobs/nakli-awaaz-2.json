@@ -1,0 +1,381 @@
+{
+  "run_id": "nakli-awaaz-2",
+  "purpose": "AI voice scam Short, fixed: no spoken labels, phone voices separate, blank screens, clip length fits lines",
+  "inputs": [
+    {
+      "release": "engine-nakli-awaaz-20261206-1010",
+      "file": "img01_frame.png"
+    },
+    {
+      "release": "engine-nakli-awaaz-20261206-1010",
+      "file": "img02_frame.png"
+    },
+    {
+      "release": "engine-nakli-awaaz-20261206-1010",
+      "file": "img03_frame.png"
+    },
+    {
+      "release": "engine-nakli-awaaz-20261206-1010",
+      "file": "img04_frame.png"
+    },
+    {
+      "release": "engine-nakli-awaaz-20261206-1010",
+      "file": "img05_frame.png"
+    },
+    {
+      "release": "engine-nakli-awaaz-20261206-1010",
+      "file": "img06_frame.png"
+    },
+    {
+      "release": "engine-nakli-awaaz-20261206-1010",
+      "file": "img07_frame.png"
+    },
+    {
+      "release": "engine-nakli-awaaz-20261206-1010",
+      "file": "img08_frame.png"
+    },
+    {
+      "release": "engine-nakli-awaaz-20261206-1010",
+      "file": "img09_frame.png"
+    },
+    {
+      "release": "engine-nakli-awaaz-20261206-1010",
+      "file": "img10_frame.png"
+    },
+    {
+      "release": "engine-nakli-awaaz-20261206-1010",
+      "file": "img11_frame.png"
+    },
+    {
+      "release": "engine-nakli-awaaz-20261206-1010",
+      "file": "img12_frame.png"
+    }
+  ],
+  "frames": {
+    "img01": "img01_frame.png",
+    "img02": "img02_frame.png",
+    "img03": "img03_frame.png",
+    "img04": "img04_frame.png",
+    "img05": "img05_frame.png",
+    "img06": "img06_frame.png",
+    "img07": "img07_frame.png",
+    "img08": "img08_frame.png",
+    "img09": "img09_frame.png",
+    "img10": "img10_frame.png",
+    "img11": "img11_frame.png",
+    "img12": "img12_frame.png"
+  },
+  "scene_time_limit_min": 90,
+  "scenes": [
+    {
+      "id": "vid01",
+      "kind": "scene",
+      "seed": 7200010,
+      "scene": "Slow push-in from medium to close-up on Savitri's face as panic grows; she grips the phone tighter, her other hand on her chest. Soft afternoon window light, shallow depth of field. Savitri says the whole line quickly in one breath right at the start, with clear mouth movements; everyone else stays silent with closed mouths. Phone screens show no readable text. 9:16 vertical, photorealistic cinematic Indian TV-serial look.",
+      "dialogue": "रोहन? बेटा, क्या हुआ? तू रो क्यों रहा है?",
+      "language": "Hindi",
+      "sound": "Quiet room, the speaker's Hindi voice, no music",
+      "aspect": "9:16 Portrait",
+      "duration": "5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img01"
+    },
+    {
+      "id": "vid02",
+      "kind": "scene",
+      "seed": 7200020,
+      "scene": "Static close shot; Savitri listens in shock to the voice coming from the phone, lips trembling, a tear rolls down. The phone screen glows on her face. The voice comes only from the phone's loudspeaker; nobody in the room speaks: their mouths stay closed the whole time, no lip movement, only facial expressions. Phone screens show no readable text. 9:16 vertical, photorealistic cinematic Indian TV-serial look.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Quiet room, a distant ceiling fan, no voices, no music",
+      "aspect": "9:16 Portrait",
+      "duration": "10 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img02"
+    },
+    {
+      "id": "v-phone02",
+      "kind": "scene",
+      "seed": 7200025,
+      "takes": 2,
+      "scene": "Medium close-up of a 31-year-old Indian man speaking Hindi into a phone in a quiet room, crying, panicked, breathless, speaking fast, finishing the whole line quickly. Only this one person. Photorealistic.",
+      "dialogue": "माँ, मेरा एक्सीडेंट हो गया है, पुलिस पकड़ के ले गई है। अभी पचास हज़ार भेजो, और किसी को मत बताना, नेहा को भी नहीं!",
+      "language": "Hindi",
+      "sound": "A quiet room, only the spoken male voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "10 s",
+      "preview": "384p",
+      "preview_fallback": [
+        "384p"
+      ]
+    },
+    {
+      "id": "vid03",
+      "kind": "scene",
+      "seed": 7200030,
+      "scene": "Slow tilt from Savitri's frightened face down to her shaking thumb over the phone screen as she starts typing an amount. Savitri says the whole line quickly in one breath right at the start, with clear mouth movements; everyone else stays silent with closed mouths. Phone screens show no readable text. 9:16 vertical, photorealistic cinematic Indian TV-serial look.",
+      "dialogue": "हाँ बेटा, अभी भेजती हूँ, तू घबरा मत।",
+      "language": "Hindi",
+      "sound": "Quiet room, the speaker's Hindi voice, no music",
+      "aspect": "9:16 Portrait",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img03"
+    },
+    {
+      "id": "vid04",
+      "kind": "scene",
+      "seed": 7200040,
+      "scene": "Camera follows Neha as she walks in and stops, worried, looking at Savitri; she speaks gently. Neha says the whole line quickly in one breath right at the start, with clear mouth movements; everyone else stays silent with closed mouths. Phone screens show no readable text. 9:16 vertical, photorealistic cinematic Indian TV-serial look.",
+      "dialogue": "मम्मी जी, किसका फ़ोन है? आप काँप क्यों रही हो?",
+      "language": "Hindi",
+      "sound": "Quiet room, the speaker's Hindi voice, no music",
+      "aspect": "9:16 Portrait",
+      "duration": "6.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img04"
+    },
+    {
+      "id": "vid05",
+      "kind": "scene",
+      "seed": 7200050,
+      "scene": "Quick push-in on Savitri as she snaps at Neha with anger and fear; Neha flinches, hurt. Savitri says the whole line quickly in one breath right at the start, with clear mouth movements; everyone else stays silent with closed mouths. Phone screens show no readable text. 9:16 vertical, photorealistic cinematic Indian TV-serial look.",
+      "dialogue": "तू बीच में मत पड़! मेरा बेटा मुसीबत में है, और तुझे बस सवाल सूझते हैं।",
+      "language": "Hindi",
+      "sound": "Quiet room, the speaker's Hindi voice, no music",
+      "aspect": "9:16 Portrait",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img05"
+    },
+    {
+      "id": "vid06",
+      "kind": "scene",
+      "seed": 7200060,
+      "scene": "Slow dolly-in on Neha's determined face as she speaks clearly into the phone; Savitri's worried face is softly blurred behind her. Neha says the whole line quickly in one breath right at the start, with clear mouth movements; everyone else stays silent with closed mouths. Phone screens show no readable text. 9:16 vertical, photorealistic cinematic Indian TV-serial look.",
+      "dialogue": "रोहन, एक बात बताओ। शादी की रात तुमने मुझे कौनसी मिठाई खिलाई थी?",
+      "language": "Hindi",
+      "sound": "Quiet room, the speaker's Hindi voice, no music",
+      "aspect": "9:16 Portrait",
+      "duration": "6.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img06"
+    },
+    {
+      "id": "vid07",
+      "kind": "scene",
+      "seed": 7200070,
+      "scene": "Rack focus from the phone screen (showing only an unknown number with no name and no readable text) to Neha's eyes as she hears the answer and realises the truth; one eyebrow rises. The voice comes only from the phone's loudspeaker; nobody in the room speaks: their mouths stay closed the whole time, no lip movement, only facial expressions. Phone screens show no readable text. 9:16 vertical, photorealistic cinematic Indian TV-serial look.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Quiet room, a distant ceiling fan, no voices, no music",
+      "aspect": "9:16 Portrait",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img07"
+    },
+    {
+      "id": "v-phone07",
+      "kind": "scene",
+      "seed": 7200075,
+      "takes": 2,
+      "scene": "Medium close-up of a 31-year-old Indian man speaking Hindi into a phone in a quiet room, hesitant, then pushy and impatient, finishing the whole line quickly. Only this one person. Photorealistic.",
+      "dialogue": "अरे, वो, लड्डू! जल्दी पैसे भेजो!",
+      "language": "Hindi",
+      "sound": "A quiet room, only the spoken male voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "4.5 s",
+      "preview": "384p",
+      "preview_fallback": [
+        "384p"
+      ]
+    },
+    {
+      "id": "vid08",
+      "kind": "scene",
+      "seed": 7200080,
+      "scene": "Camera arcs slowly around the two women as Neha ends the call and explains firmly; Savitri's expression changes from confusion to shock. Neha says the whole line quickly in one breath right at the start, with clear mouth movements; everyone else stays silent with closed mouths. Phone screens show no readable text. 9:16 vertical, photorealistic cinematic Indian TV-serial look.",
+      "dialogue": "मम्मी जी, रोहन ने उस रात गुलाब जामुन खिलाए थे। ये रोहन नहीं, AI से बनाई नकली आवाज़ है।",
+      "language": "Hindi",
+      "sound": "Quiet room, the speaker's Hindi voice, no music",
+      "aspect": "9:16 Portrait",
+      "duration": "10 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img08"
+    },
+    {
+      "id": "vid09",
+      "kind": "scene",
+      "seed": 7200090,
+      "scene": "Slow push-in on Savitri's face as she sinks onto the sofa, trembling, tears falling. Savitri says the whole line quickly in one breath right at the start, with clear mouth movements; everyone else stays silent with closed mouths. Phone screens show no readable text. 9:16 vertical, photorealistic cinematic Indian TV-serial look.",
+      "dialogue": "हे भगवान! मैं तो अपनी पूरी जमा-पूँजी दे देती।",
+      "language": "Hindi",
+      "sound": "Quiet room, the speaker's Hindi voice, no music",
+      "aspect": "9:16 Portrait",
+      "duration": "5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img09"
+    },
+    {
+      "id": "vid10",
+      "kind": "scene",
+      "seed": 7200100,
+      "scene": "Static shot on the phone screen; Rohan waves and smiles reassuringly in the video call. Rohan on the video-call screen says the whole line quickly in one breath right at the start, with clear mouth movements; everyone else stays silent with closed mouths. Phone screens show no readable text. 9:16 vertical, photorealistic cinematic Indian TV-serial look.",
+      "dialogue": "माँ, मैं ऑफ़िस में हूँ, बिल्कुल ठीक हूँ!",
+      "language": "Hindi",
+      "sound": "Quiet room, the speaker's Hindi voice, no music",
+      "aspect": "9:16 Portrait",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img10"
+    },
+    {
+      "id": "vid11",
+      "kind": "scene",
+      "seed": 7200110,
+      "scene": "Slow circular camera move around the hugging women; Savitri holds Neha's face lovingly and speaks with tears. Savitri says the whole line quickly in one breath right at the start, with clear mouth movements; everyone else stays silent with closed mouths. Phone screens show no readable text. 9:16 vertical, photorealistic cinematic Indian TV-serial look.",
+      "dialogue": "आज तक तुझे बहू समझा, आज से तू मेरी बेटी है।",
+      "language": "Hindi",
+      "sound": "Quiet room, the speaker's Hindi voice, no music",
+      "aspect": "9:16 Portrait",
+      "duration": "6.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img11"
+    },
+    {
+      "id": "vid12",
+      "kind": "scene",
+      "seed": 7200120,
+      "scene": "Gentle push-in on Neha as she speaks softly but firmly to Savitri; warm golden light. Neha says the whole line quickly in one breath right at the start, with clear mouth movements; everyone else stays silent with closed mouths. Phone screens show no readable text. 9:16 vertical, photorealistic cinematic Indian TV-serial look.",
+      "dialogue": "बस मम्मी जी, अनजान कॉल पर कभी पैसे मत भेजना, पहले घर में पूछना।",
+      "language": "Hindi",
+      "sound": "Quiet room, the speaker's Hindi voice, no music",
+      "aspect": "9:16 Portrait",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img12"
+    }
+  ],
+  "checks": [
+    {
+      "id": "vid01",
+      "line": "रोहन? बेटा, क्या हुआ? तू रो क्यों रहा है?",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "v-phone02",
+      "line": "माँ, मेरा एक्सीडेंट हो गया है, पुलिस पकड़ के ले गई है। अभी पचास हज़ार भेजो, और किसी को मत बताना, नेहा को भी नहीं!",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "vid03",
+      "line": "हाँ बेटा, अभी भेजती हूँ, तू घबरा मत।",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "vid04",
+      "line": "मम्मी जी, किसका फ़ोन है? आप काँप क्यों रही हो?",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "vid05",
+      "line": "तू बीच में मत पड़! मेरा बेटा मुसीबत में है, और तुझे बस सवाल सूझते हैं।",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "vid06",
+      "line": "रोहन, एक बात बताओ। शादी की रात तुमने मुझे कौनसी मिठाई खिलाई थी?",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "v-phone07",
+      "line": "अरे, वो, लड्डू! जल्दी पैसे भेजो!",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "vid08",
+      "line": "मम्मी जी, रोहन ने उस रात गुलाब जामुन खिलाए थे। ये रोहन नहीं, AI से बनाई नकली आवाज़ है।",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "vid09",
+      "line": "हे भगवान! मैं तो अपनी पूरी जमा-पूँजी दे देती।",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "vid10",
+      "line": "माँ, मैं ऑफ़िस में हूँ, बिल्कुल ठीक हूँ!",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "vid11",
+      "line": "आज तक तुझे बहू समझा, आज से तू मेरी बेटी है।",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "vid12",
+      "line": "बस मम्मी जी, अनजान कॉल पर कभी पैसे मत भेजना, पहले घर में पूछना।",
+      "lang": "hi",
+      "takes": "auto"
+    }
+  ]
+}
