@@ -1,0 +1,349 @@
+{
+  "run_id": "gps-film-2",
+  "purpose": "मम्मी vs GPS: re-anchored chains (max 5 segments) to stop texture drift + dashboard insert",
+  "inputs": [
+    {
+      "release": "engine-gps-film-20261206-0201",
+      "file": "st-car_frame.png"
+    }
+  ],
+  "frames": {
+    "still": "st-car_frame.png"
+  },
+  "scene_time_limit_min": 300,
+  "scenes": [
+    {
+      "id": "g1",
+      "kind": "scene",
+      "seed": 6200001,
+      "scene": "Extreme close-up insert shot of a smartphone mounted on the dashboard of a moving car in the evening, its screen showing a colourful navigation map with a blue route line and an arrow turning; city lights blur past through the windscreen behind it. Object only; no people, no hands. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic, a soft navigation chime, no voices, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ]
+    },
+    {
+      "id": "c05",
+      "kind": "scene",
+      "seed": 6100827,
+      "scene": "One continuous shot, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Mummy waves her hand at the road ahead and turns to Papa. Mummy says the whole line quickly in one breath right at the start of the shot, with clear mouth movements, face in three-quarter view towards Papa; Papa listens and does not speak; Pinky stays silent. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "यहाँ से मत जाओ, यहाँ गड्ढे हैं।",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic, Mummy's female Hindi voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "still"
+    },
+    {
+      "id": "c06",
+      "kind": "scene",
+      "seed": 6100837,
+      "scene": "One continuous shot, continuing exactly from the previous moment, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Papa bursts out laughing, shoulders shaking, laughter only and no words; Mummy glares at the phone, offended. Nobody in the car speaks. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic outside, indicator ticking now and then, no voices, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "c05",
+      "overlap": 18
+    },
+    {
+      "id": "c07",
+      "kind": "scene",
+      "seed": 6100847,
+      "scene": "One continuous shot, continuing exactly from the previous moment, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Mummy points at the phone on the dashboard, outraged, looking at Papa. Mummy says the whole line quickly in one breath right at the start of the shot, with clear mouth movements, face in three-quarter view towards Papa; Papa listens and does not speak; Pinky stays silent. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "ये फ़ोन मुझसे बहस कर रहा है।",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic, Mummy's female Hindi voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "c06",
+      "overlap": 18
+    },
+    {
+      "id": "c08",
+      "kind": "scene",
+      "seed": 6100857,
+      "scene": "One continuous shot, continuing exactly from the previous moment, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Papa presses his lips together to stop laughing; Mummy's jaw drops, staring at the phone. Nobody in the car speaks. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic outside, indicator ticking now and then, no voices, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "c07",
+      "overlap": 18
+    },
+    {
+      "id": "c09",
+      "kind": "scene",
+      "seed": 6100867,
+      "scene": "One continuous shot, continuing exactly from the previous moment, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Mummy leans towards the phone, furious, tapping her chest. Mummy says the whole line quickly in one breath right at the start of the shot, with clear mouth movements, face in three-quarter view towards Papa; Papa listens and does not speak; Pinky stays silent. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "मैं पच्चीस साल से इसी शहर में हूँ!",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic, Mummy's female Hindi voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "c08",
+      "overlap": 18
+    },
+    {
+      "id": "c10",
+      "kind": "scene",
+      "seed": 6100877,
+      "scene": "One continuous shot, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Papa sits up straight, a proud smile spreading on his face; Mummy turns slowly to look at him. Nobody in the car speaks. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic outside, indicator ticking now and then, no voices, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "still"
+    },
+    {
+      "id": "c11",
+      "kind": "scene",
+      "seed": 6100887,
+      "scene": "One continuous shot, continuing exactly from the previous moment, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Papa raises his eyebrows at Mummy, smug, both hands on the wheel. Papa says the whole line quickly in one breath right at the start of the shot, with clear mouth movements, face in three-quarter view towards Mummy; Mummy listens and does not speak; Pinky stays silent. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "सुना ना!",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic, Papa's male Hindi voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "c10",
+      "overlap": 18
+    },
+    {
+      "id": "c12",
+      "kind": "scene",
+      "seed": 6100897,
+      "scene": "One continuous shot, continuing exactly from the previous moment, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Mummy folds her arms and turns to Papa, sarcastic. Mummy says the whole line quickly in one breath right at the start of the shot, with clear mouth movements, face in three-quarter view towards Papa; Papa listens and does not speak; Pinky stays silent. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "ये तो आपकी सगी बहन लग रही है!",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic, Mummy's female Hindi voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "c11",
+      "overlap": 18
+    },
+    {
+      "id": "c13",
+      "kind": "scene",
+      "seed": 6100907,
+      "scene": "One continuous shot, continuing exactly from the previous moment, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Papa's smile freezes, his eyes go wide behind his glasses; Mummy turns very, very slowly towards him. Nobody in the car speaks. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic outside, indicator ticking now and then, no voices, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "c12",
+      "overlap": 18
+    },
+    {
+      "id": "c14",
+      "kind": "scene",
+      "seed": 6100917,
+      "scene": "One continuous shot, continuing exactly from the previous moment, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Silence: Mummy stares at Papa with narrowed eyes; Papa stares straight ahead at the road, sweating, gulping. Nobody in the car speaks. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic outside, indicator ticking now and then, no voices, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "c13",
+      "overlap": 18
+    },
+    {
+      "id": "c15",
+      "kind": "scene",
+      "seed": 6100927,
+      "scene": "One continuous shot, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Papa and Mummy both turn and stare at the phone, stunned, mouths open. Nobody in the car speaks. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic outside, indicator ticking now and then, no voices, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "still"
+    },
+    {
+      "id": "c16",
+      "kind": "scene",
+      "seed": 6100937,
+      "scene": "One continuous shot, continuing exactly from the previous moment, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Mummy straightens up with a proud victorious smile; Papa lets out a long tired sigh. Nobody in the car speaks. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic outside, indicator ticking now and then, no voices, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "c15",
+      "overlap": 18
+    },
+    {
+      "id": "c17",
+      "kind": "scene",
+      "seed": 6100947,
+      "scene": "One continuous shot, continuing exactly from the previous moment, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Mummy adjusts her saree on her shoulder, proud, looking at the phone. Mummy says the whole line quickly in one breath right at the start of the shot, with clear mouth movements, face in three-quarter view towards Papa; Papa listens and does not speak; Pinky stays silent. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "अब आई अकल।",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic, Mummy's female Hindi voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "c16",
+      "overlap": 18
+    },
+    {
+      "id": "w2",
+      "kind": "scene",
+      "seed": 6100997,
+      "scene": "One continuous shot, continuing exactly from the previous moment, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. The car has stopped; wedding lights and marigold garlands glow outside. Papa looks out of his window, confused, then turns to Mummy. Papa says the whole line quickly in one breath right at the start, with clear mouth movements, face in three-quarter view towards Mummy. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "ये मेहरा जी की शादी नहीं है।",
+      "language": "Hindi",
+      "sound": "Wedding band music outside, happy crowd, Papa's Hindi voice",
+      "aspect": "16:9 Landscape",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "c17",
+      "overlap": 18
+    },
+    {
+      "id": "w3",
+      "kind": "scene",
+      "seed": 6101007,
+      "scene": "One continuous shot, continuing exactly from the previous moment, inside a small silver hatchback car driving through an Indian city in the evening, filmed from the front through the windscreen: Papa (Ramesh, 52, Indian man: round face, neat grey moustache, receding grey hair, thin metal glasses, wheatish skin, slightly plump, light-blue formal shirt) at the steering wheel on the left of the frame, Mummy (Sunita, 48, Indian woman: oval face, red bindi, sindoor in her hair parting, hair in a neat bun, bright maroon silk saree with a gold border, gold earrings) in the front passenger seat on the right of the frame, Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) in the back seat between them. A smartphone showing a navigation map is mounted on the dashboard. City lights and traffic pass by outside the windows. Mummy is already opening her door with a happy smile, sniffing the air. Mummy says the whole line quickly in one breath right at the start, with clear mouth movements, face in three-quarter view towards Papa. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "खाना अच्छा लग रहा है। बैठ जाओ।",
+      "language": "Hindi",
+      "sound": "Wedding band music outside, happy crowd, Mummy's Hindi voice",
+      "aspect": "16:9 Landscape",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "continue_clip": "w2",
+      "overlap": 18
+    }
+  ],
+  "checks": [
+    {
+      "id": "c05",
+      "line": "यहाँ से मत जाओ, यहाँ गड्ढे हैं।",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "c07",
+      "line": "ये फ़ोन मुझसे बहस कर रहा है।",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "c09",
+      "line": "मैं पच्चीस साल से इसी शहर में हूँ!",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "c11",
+      "line": "सुना ना!",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "c12",
+      "line": "ये तो आपकी सगी बहन लग रही है!",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "c17",
+      "line": "अब आई अकल।",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "w2",
+      "line": "ये मेहरा जी की शादी नहीं है।",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "w3",
+      "line": "खाना अच्छा लग रहा है। बैठ जाओ।",
+      "lang": "hi",
+      "takes": "auto"
+    }
+  ]
+}
