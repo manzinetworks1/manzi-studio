@@ -18,6 +18,7 @@ Two rounds, to save GPU (Manzi's choice, 21 Nov 2026):
 landmark/cases/<slug>/reuse.json (optional): {"release": "<engine release tag>", "clips": {"<beat id>": "<clip name in
 that release>"}}: clips already made and approved elsewhere (e.g. a test run); they are not made again.
 """
+import shutil
 import argparse, datetime, hashlib, json, os, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -69,6 +70,9 @@ def fetch_reuse(reuse, dest):
                     gh(f"releases/assets/{ids[f'{src}_{size}.mp4']}", "application/octet-stream"))
                 break
     log(f"re-used clips: {', '.join(reuse.get('clips', {}))}")
+    for beat, path in reuse.get("files", {}).items():     # clips fixed by hand, kept in the repo
+        shutil.copy(os.path.join(ROOT, path), os.path.join(dest, f"{beat}_544p.mp4"))
+        log(f"hand-fixed clip: {beat} <- {path}")
 
 
 def seed_for(sl, sid):
