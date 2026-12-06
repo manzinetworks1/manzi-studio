@@ -155,6 +155,34 @@ B = [
     {"type": "professor", "id": "p_outro", "chapter": "Closing", "line": "संविधान ज़िंदगी को सम्मान देता है, और उसके आख़िरी पल को भी।", "narration": []},
 ]
 
+
+# Spoken forms for the cloned voice (Chatterbox reads English words and digits badly in Hindi): narration only,
+# the cards keep the English terms.
+SAY = [("11 मार्च 2026", "ग्यारह मार्च दो हज़ार छब्बीस"), ("मार्च 2026", "मार्च दो हज़ार छब्बीस"),
+       ("20 अगस्त 2013", "बीस अगस्त दो हज़ार तेरह"), ("अगस्त 2024", "अगस्त दो हज़ार चौबीस"),
+       ("2011", "दो हज़ार ग्यारह"), ("2018", "दो हज़ार अठारह"), ("2023", "दो हज़ार तेईस"),
+       ("Harish Rana बनाम Union of India", "हरीश राणा बनाम यूनियन ऑफ़ इंडिया"), ("B.Tech", "बी टेक"),
+       ("paying guest", "पेइंग गेस्ट"), ("permanent vegetative state", "परमानेंट वेजिटेटिव स्टेट"),
+       ("Clinically Assisted Nutrition and Hydration", "क्लिनिकली असिस्टेड न्यूट्रिशन एंड हाइड्रेशन"),
+       ("CANH", "कैन"), ("ventilator", "वेंटिलेटर"), ("Active euthanasia", "एक्टिव यूथेनेशिया"),
+       ("Passive euthanasia", "पैसिव यूथेनेशिया"), ("passive euthanasia", "पैसिव यूथेनेशिया"),
+       ("Aruna Shanbaug", "अरुणा शानबाग"), ("Common Cause", "कॉमन कॉज़"), ("Article 21", "आर्टिकल इक्कीस"),
+       ("living will", "लिविंग विल"), ("Living will", "लिविंग विल"), ("medical boards", "मेडिकल बोर्ड"),
+       ("medical board", "मेडिकल बोर्ड"), ("medical treatment", "मेडिकल ट्रीटमेंट"), ("AIIMS", "एम्स"),
+       ("best interest", "बेस्ट इंटरेस्ट"), ("palliative care", "पैलिएटिव केयर"), ("CMO", "सी एम ओ"),
+       ("temporary constitutional bridge", "टेम्पररी कॉन्स्टिट्यूशनल ब्रिज"), ("Henry Ward Beecher", "हेनरी वार्ड बीचर"),
+       ("notary", "नोटरी"), ("gazetted officer", "गज़ेटेड ऑफ़िसर"), ("guardian", "गार्डियन"), ("attest", "अटेस्ट")]
+
+
+def spoken(t):
+    for a, b in SAY:
+        t = t.replace(a, b)
+    return t
+
+
+for b in B:
+    b["narration"] = [spoken(x) for x in b.get("narration", [])]
+
 story = {
     "slug": SLUG, "language": "hindi", "continuous": True, "voice_engine": "chatterbox_mtl",
     "case": "Harish Rana v. Union of India (2026)", "citation": "2026 INSC 222", "year": 2026,
