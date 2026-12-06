@@ -1,0 +1,48 @@
+{
+  "run_id": "hindi-voice-test",
+  "purpose": "Professor Hindi voice test: Chatterbox multilingual clone + H3 on-camera Hindi",
+  "inputs": [
+    {
+      "repo_file": "engine/cast/professor.png",
+      "file": "professor.png"
+    }
+  ],
+  "frames": {
+    "prof": "professor.png"
+  },
+  "scene_time_limit_min": 30,
+  "scenes": [
+    {
+      "id": "prof-hi",
+      "kind": "scene",
+      "seed": 8100001,
+      "scene": "The Professor, a young Indian male law lecturer in a navy blazer, stands in a bright classroom and speaks warmly to the students in Hindi with clear mouth movements, looking at the class, not into the camera lens. Photorealistic.",
+      "dialogue": "नमस्ते दोस्तों! आज हम सुप्रीम कोर्ट के एक ऐसे फ़ैसले की बात करेंगे, जिसने पूरे देश को भावुक कर दिया। तो चलिए, इस केस को आसान भाषा में समझते हैं।",
+      "language": "Hindi",
+      "sound": "Classroom room tone, the Professor's clear male Hindi voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "10 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "prof"
+    }
+  ],
+  "narration": {
+    "ref_audio_file": "engine/cast/professor_voiceA.wav",
+    "ref_audio": "professor_voiceA.wav",
+    "ref_text": "Hello students, welcome back! Today we'll make judicial review super simple, so let's begin.",
+    "speed": 1.0,
+    "language": "hi",
+    "engines": [
+      "chatterbox_mtl"
+    ],
+    "pieces": [
+      "नमस्ते दोस्तों! आज हम सुप्रीम कोर्ट के एक ऐसे फ़ैसले की बात करेंगे, जिसने पूरे देश को भावुक कर दिया।",
+      "Article 21 सिर्फ़ जीने का अधिकार नहीं देता, सम्मान से जीने और सम्मान से जाने का अधिकार भी देता है।",
+      "तो चलिए, इस केस को आसान भाषा में समझते हैं।"
+    ]
+  }
+}

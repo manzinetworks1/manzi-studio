@@ -219,6 +219,7 @@ if JOB.get("narration"):
         f.write(VOICE_STAGE)
     common = ["faster-whisper", "soundfile", "setuptools<80", "nvidia-cublas-cu12", "nvidia-cudnn-cu12==9.*"]
     packages = {"chatterbox": ["chatterbox-tts", *common],  # setuptools: Perth watermarker needs pkg_resources
+                "chatterbox_mtl": ["chatterbox-tts", *common],
                 "qwen3": ["qwen-tts", *common]}
     for engine in JOB["narration"].get("engines", ["chatterbox"]):
         if not ok:

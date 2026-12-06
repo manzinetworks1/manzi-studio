@@ -41,6 +41,7 @@ REF = os.path.join(OUT, NAR["ref_audio"])
 REF_TEXT = NAR["ref_text"]
 SPEED = float(NAR.get("speed", 1.0))  # extra pace on top of the reference take's pace
 PIECES = NAR["pieces"]
+LANG = NAR.get("language", "en")  # "hi": Hindi narration (Chatterbox multilingual)
 TAG = ENGINE
 REPORT = {"engine": ENGINE, "pieces": []}
 
@@ -51,7 +52,7 @@ def ffmpeg(*args):
 
 from faster_whisper import WhisperModel
 
-whisper = WhisperModel("small.en", device="cuda", compute_type="float16")
+whisper = WhisperModel("small.en" if LANG == "en" else "medium", device="cuda", compute_type="float16")
 
 
 # numbers are compared as numbers: the script says "nineteen seventy-three", Whisper writes "1973"
@@ -110,6 +111,8 @@ def _merge(tokens):
 
 
 def words(text):
+    if LANG != "en":  # keep Devanagari (and Latin) words, drop punctuation
+        return re.sub(r"[।॥,.!?\"'()\-:;…]+", " ", text.lower()).split()
     t = re.sub(r"(\d)(st|nd|rd|th)\b", r"\1", text.lower())          # 31st -> 31
     t = re.sub(r"(\d),(\d{3})", r"\1\2", t)                          # 1,000 -> 1000
     toks = re.sub(r"[^a-z0-9' ]+", " ", t).split()
@@ -119,7 +122,7 @@ def words(text):
 
 def listen(path):
     """(transcript, words per second of actual speech)."""
-    segments, _ = whisper.transcribe(path, language="en", beam_size=1, word_timestamps=True)
+    segments, _ = whisper.transcribe(path, language=LANG, beam_size=1, word_timestamps=True)
     ws = [w for s in segments for w in (s.words or [])]
     text = " ".join(w.word.strip() for w in ws)
     span = (ws[-1].end - ws[0].start) if len(ws) > 1 else 0.0
@@ -145,6 +148,15 @@ if ENGINE == "chatterbox":
     def speak(text, seed, path):
         torch.manual_seed(seed)
         wav = model.generate(text, audio_prompt_path=REF, exaggeration=0.5, cfg_weight=0.5)
+        sf.write(path, wav.squeeze(0).cpu().numpy(), model.sr)
+elif ENGINE == "chatterbox_mtl":
+    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+
+    model = ChatterboxMultilingualTTS.from_pretrained(device="cuda")
+
+    def speak(text, seed, path):
+        torch.manual_seed(seed)
+        wav = model.generate(text, language_id=LANG, audio_prompt_path=REF, exaggeration=0.5, cfg_weight=0.5)
         sf.write(path, wav.squeeze(0).cpu().numpy(), model.sr)
 elif ENGINE == "qwen3":
     from qwen_tts import Qwen3TTSModel
