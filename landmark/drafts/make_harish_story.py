@@ -206,6 +206,20 @@ story = {
               "Living will 2023: two witnesses + notary or gazetted officer"],
     "approved": False,
 }
+# When each card point should appear: a phrase from that card's narration (the Professor says it -> the point comes in)
+SAYCUE = {
+    "c01": ["हरीश राणा", "यूनियन ऑफ़ इंडिया", "ये सवाल"],
+    "c02": ["परिवार पहले", "हाई कोर्ट ने कहा", "अगस्त", "दोबारा", "दोबारा सुप्रीम कोर्ट आया"],
+    "c03": ["एक्टिव यूथेनेशिया", "पैसिव यूथेनेशिया"],
+    "c04": ["ग्यारह", "अठारह", "तेईस", "पूरी तरह लागू"],
+    "c05": ["शुरुआत"],
+    "c06": ["नली से", "बेस्ट इंटरेस्ट", "ज़िंदगी बचाने", "छोड़ देना"],
+    "c07": ["पहला केस", "पूरे देश", "मजिस्ट्रेट", "संसद"],
+    "c08": ["लिखिए", "गार्डियन", "दो गवाहों", "नोटरी", "कॉपी परिवार"],
+}
+for b in B:
+    for it, say in zip((b.get("card") or {}).get("items", []), SAYCUE.get(b["id"], [])):
+        it["say"] = say
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump(story, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 print(OUT, len(B), "beats,", sum(1 for b in B if b["type"] == "scene"), "scenes")

@@ -88,7 +88,8 @@ def _numbers(tokens):
 
 def _norm(s):
     """lower case, punctuation -> spaces, spoken numbers -> digits; returns (text, index map back to the original)."""
-    tokens = [(m.group(0).lower(), m.start()) for m in re.finditer(r"[A-Za-z0-9]+", s)]
+    s = s.replace("\u093c", "")                                   # nukta: फ़ैसला = फैसला
+    tokens = [(m.group(0).lower(), m.start()) for m in re.finditer(r"[A-Za-z0-9\u0900-\u097f]+", s)]
     tokens = _numbers(tokens)
     out, idx = [], []
     for w, i in tokens:
@@ -133,6 +134,10 @@ SMALL = set("a an the of to in on at by for with and or but is are was be as its
 def item_time(times, it, after):
     """When an item (a point, a cell, a corner...) is first talked about."""
     label, text = it.get("label") or "", _strip(it.get("text"))
+    if it.get("say"):                                            # an explicit cue from the narration wins
+        t = find(times, it["say"], after)
+        if t is not None:
+            return t
     cands = []
     nums = re.findall(r"\b\d{2,4}\b", label)
     cands += [n for n in nums]                                   # "Article 14" -> "14", "1967"
