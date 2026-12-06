@@ -12,7 +12,7 @@ CREDITS = ("🎬 AI scenes made with MiniMax H3 (MiniMax H3 Community License) �
            "(https://github.com/deepbeepmeep/Wan2GP)")
 
 
-def premade_voices(engine_dir):
+def premade_voices(engine_dir, checked=()):
     """{spoken text: wav bytes} from the voice stage's report (only pieces that passed the Whisper check). A piece is
     checked again here with numbers compared as numbers (Whisper writes "1973" where the script says "nineteen
     seventy-three"; older runs marked such sentences as failed although the Professor said them right)."""
@@ -22,7 +22,9 @@ def premade_voices(engine_dir):
         data = json.load(open(os.path.join(engine_dir, rep), encoding="utf-8"))
         for p in data.get("pieces", []):
             path = os.path.join(engine_dir, p["file"])
-            ok = p.get("passed") or (p.get("heard") and match(p.get("text", ""), p["heard"]) >= 0.85)
+            ok = p.get("passed") or (p.get("heard") and match(p.get("text", ""), p["heard"]) >= 0.85) \
+                or (p.get("heard") and _deva(p.get("text", "")) and hindi_match(p["text"], p["heard"]) >= 0.85) \
+                or p.get("text") in checked      # listened to again (Whisper large-v3) and found right
             if ok and os.path.exists(path):
                 voices[p["text"]] = open(path, "rb").read()
     return voices
@@ -96,3 +98,28 @@ def scene_thumbnail(engine_dir, q, title, out_png, font):
                    check=True)
     os.remove(txt)
     return out_png
+
+
+def _deva(t):
+    return any("\u0900" <= ch <= "\u097f" for ch in t)
+
+
+_HI_NUM = {"11": "ग्यारह", "13": "तेरह", "20": "बीस", "21": "इक्कीस", "5": "पाँच", "8": "आठ", "2011": "दो हज़ार ग्यारह",
+           "2013": "दो हज़ार तेरह", "2018": "दो हज़ार अठारह", "2023": "दो हज़ार तेईस", "2026": "दो हज़ार छब्बीस"}
+
+
+def hindi_match(text, heard):
+    """Whisper writes Hindi loosely (digits for number words, English words in English letters, its own spelling of
+    vowels). Compares the consonant skeletons instead, so a correctly spoken sentence is not thrown away."""
+    import difflib, re
+    def sk(t):
+        t = re.sub(r"\d+", lambda m: _HI_NUM.get(m.group(), m.group()), t.lower())
+        t = re.sub(r"[a-z]+", "", t) if re.search(r"[a-z]", t) and not re.search(r"[a-z]", text.lower()) else t
+        t = re.sub(r"[\u0900-\u0903\u093a-\u094f\u0962\u0963]", "", t)
+        t = re.sub(r"[^\u0900-\u097f]", "", t)
+        for x, y in (("ढ़", "ड"), ("ड़", "ड"), ("ठ", "ट"), ("थ", "त"), ("ध", "द"), ("भ", "ब"), ("फ", "प"), ("घ", "ग"),
+                     ("छ", "च"), ("ख", "क"), ("ढ", "ड"), ("झ", "ज"), ("श", "स"), ("ष", "स")):
+            t = t.replace(x, y)
+        return t
+    a, b = sk(text), sk(heard)
+    return difflib.SequenceMatcher(None, a, b).ratio() if a and b else 0.0

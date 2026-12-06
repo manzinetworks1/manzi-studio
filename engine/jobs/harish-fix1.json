@@ -1,0 +1,73 @@
+{
+  "run_id": "harish-fix1",
+  "purpose": "Harish Rana: remake s05 s06 s17 s18 s19",
+  "scenes": [
+    {
+      "id": "s05",
+      "kind": "scene",
+      "seed": 35375583,
+      "scene": "A hospital emergency corridor at night: staff in blue scrubs push a stretcher quickly away from the camera down the long corridor and through swinging doors at the far end; the camera stays in this same corridor for the whole shot and ends on the doors swinging shut; cool fluorescent light, motion blur. Nobody speaks. Everyone is clearly Indian, with brown skin. Film look: Warm, gentle Indian documentary realism, soft natural window light at home, cool clean hospital light, amber courtroom lamps, 35mm cinematic lens, muted earthy tones, tender and dignified, never graphic. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "",
+      "language": "Hindi",
+      "duration": "6.5 s",
+      "sound": "Hospital corridor bustle, wheels rolling, no clear voices, no voices.",
+      "preview": "544p",
+      "silent_history": true
+    },
+    {
+      "id": "s06",
+      "kind": "scene",
+      "seed": 682204590,
+      "scene": "Inside an ICU room, a heart monitor glows green beside a bed; the doctor stands at the foot of the bed studying a chart quietly; soft blue light. In the shot: the senior doctor: An Indian woman in her fifties, short grey hair, brown skin, white doctor's coat over a maroon blouse, reading glasses. Nobody speaks. Everyone is clearly Indian, with brown skin. Film look: Warm, gentle Indian documentary realism, soft natural window light at home, cool clean hospital light, amber courtroom lamps, 35mm cinematic lens, muted earthy tones, tender and dignified, never graphic. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "",
+      "language": "Hindi",
+      "duration": "6.5 s",
+      "sound": "Steady heart monitor beeps, ICU hum, no voices.",
+      "preview": "544p",
+      "silent_history": true
+    },
+    {
+      "id": "s17",
+      "kind": "scene",
+      "seed": 848709653,
+      "scene": "A bright, warm dining room in an Indian home: the elderly couple sit at the table with a few printed pages and a pen, reading the pages together and sharing quiet, warm smiles with closed lips; nobody talks, their lips stay closed. In the shot: the elderly couple: A cheerful Indian couple in their late sixties: the man in a white kurta with a grey moustache, the woman in an orange cotton saree with silver hair. Nobody speaks. Everyone is clearly Indian, with brown skin. Film look: Warm, gentle Indian documentary realism, soft natural window light at home, cool clean hospital light, amber courtroom lamps, 35mm cinematic lens, muted earthy tones, tender and dignified, never graphic. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "",
+      "language": "Hindi",
+      "duration": "6.5 s",
+      "sound": "Warm home ambience, birds outside, no voices.",
+      "preview": "544p",
+      "silent_history": true
+    },
+    {
+      "id": "s18",
+      "kind": "scene",
+      "seed": 170108743,
+      "scene": "One continuous shot, continuing exactly from the previous moment: The elderly man signs the page while two neighbours sit across the table watching as witnesses; a middle-aged notary in a plain white civilian shirt (no uniform, no badges, no tie) presses a rubber stamp on the page. Everyone keeps their lips closed; nobody talks. No readable text on any paper. In the shot: the elderly couple: A cheerful Indian couple in their late sixties: the man in a white kurta with a grey moustache, the woman in an orange cotton saree with silver hair. Nobody speaks. Everyone is clearly Indian, with brown skin. Film look: Warm, gentle Indian documentary realism, soft natural window light at home, cool clean hospital light, amber courtroom lamps, 35mm cinematic lens, muted earthy tones, tender and dignified, never graphic. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "",
+      "language": "Hindi",
+      "duration": "5 s",
+      "sound": "Soft room tone, no voices.",
+      "preview": "544p",
+      "silent_history": true,
+      "continue_clip": "s17",
+      "overlap": 18
+    },
+    {
+      "id": "s19",
+      "kind": "scene",
+      "seed": 734583629,
+      "scene": "One continuous shot, continuing exactly from the previous moment: The elderly woman hands a folded copy of the document to their grown-up daughter in a green salwar kameez, who hugs them both warmly; the witnesses and the notary stay seated quietly in the background. Lips closed, nobody talks. In the shot: the elderly couple: A cheerful Indian couple in their late sixties: the man in a white kurta with a grey moustache, the woman in an orange cotton saree with silver hair. Nobody speaks. Everyone is clearly Indian, with brown skin. Film look: Warm, gentle Indian documentary realism, soft natural window light at home, cool clean hospital light, amber courtroom lamps, 35mm cinematic lens, muted earthy tones, tender and dignified, never graphic. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "",
+      "language": "Hindi",
+      "duration": "5 s",
+      "sound": "Soft room tone, no voices.",
+      "preview": "544p",
+      "silent_history": true,
+      "continue_clip": "s18",
+      "overlap": 18
+    }
+  ],
+  "inputs": [],
+  "frames": {},
+  "scene_time_limit_min": 60
+}

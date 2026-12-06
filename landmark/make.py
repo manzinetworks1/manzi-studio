@@ -100,7 +100,7 @@ def dissolve_join(paths, tmp, tag, x=XF, hard=()):
 # ------------------------------------------------------------------ narration
 class Voices:
     def __init__(self, engine_dir, lcfg):
-        self.premade = ai_assemble.premade_voices(engine_dir) if os.path.isdir(engine_dir) else {}
+        self.premade = ai_assemble.premade_voices(engine_dir, lcfg.get("voice_checked", ())) if os.path.isdir(engine_dir) else {}
         self.lcfg, self.fallback = lcfg, []
         log(f"narration: {len(self.premade)} sentences in the Professor's voice")
 
@@ -584,7 +584,7 @@ def main():
     engine_dir = os.path.join(out_dir, "engine")
     tmp = os.path.join(out_dir, "build"); shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
     base = a.case
-    voices = Voices(engine_dir, lcfg)
+    voices = Voices(engine_dir, {**lcfg, "voice_checked": st.get("voice_checked", [])})
     # every sentence must be in the Professor's voice: stop (and say which) rather than use the Microsoft voice
     missing_voice = [x for b in st["beats"] for x in b.get("narration", []) if speakable(x) not in voices.premade]
     if missing_voice and not lcfg.get("allow_fallback_voice", False):

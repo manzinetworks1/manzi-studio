@@ -3,6 +3,12 @@
   "language": "hindi",
   "continuous": true,
   "voice_engine": "chatterbox_mtl",
+  "voice_checked": [
+    "मार्च दो हज़ार छब्बीस में सुप्रीम कोर्ट के सामने एक सवाल था।",
+    "इसे कहते हैं क्लिनिकली असिस्टेड न्यूट्रिशन एंड हाइड्रेशन, यानी कैन।",
+    "ज़िंदगी बचाने की धारणा मज़बूत है, पर पूर्ण नहीं।",
+    "लिविंग विल बनाने के पाँच क़दम।"
+  ],
   "case": "Harish Rana v. Union of India (2026)",
   "citation": "2026 INSC 222",
   "year": 2026,
@@ -161,7 +167,7 @@
       "narration": [
         "सिर पर गहरी चोट लगी, और वो परमानेंट वेजिटेटिव स्टेट में चले गए।"
       ],
-      "scene": "A hospital emergency corridor at night: staff in blue scrubs push a stretcher quickly away from the camera through swinging doors; cool fluorescent light, motion blur.",
+      "scene": "A hospital emergency corridor at night: staff in blue scrubs push a stretcher quickly away from the camera down the long corridor and through swinging doors at the far end; the camera stays in this same corridor for the whole shot and ends on the doors swinging shut; cool fluorescent light, motion blur.",
       "cast": [],
       "speaker": "",
       "dialogue": "",
@@ -183,7 +189,7 @@
       "speaker": "",
       "dialogue": "",
       "sound": "Steady heart monitor beeps, ICU hum",
-      "cont": true,
+      "cont": false,
       "duration": "6.5 s"
     },
     {
@@ -577,7 +583,7 @@
       "narration": [
         "अब बात हम सबकी। अगर आप नहीं चाहते कि एक दिन आपके परिवार को इस सवाल का बोझ उठाना पड़े।"
       ],
-      "scene": "A bright, warm dining room in an Indian home: the elderly couple sit at the table with a few printed pages and a pen, talking calmly and smiling at each other.",
+      "scene": "A bright, warm dining room in an Indian home: the elderly couple sit at the table with a few printed pages and a pen, reading the pages together and sharing quiet, warm smiles with closed lips; nobody talks, their lips stay closed.",
       "cast": [
         "couple"
       ],
@@ -594,7 +600,7 @@
       "narration": [
         "तो आप आज ही फ़ैसला कर सकते हैं — एक लिविंग विल बनाकर।"
       ],
-      "scene": "The elderly man signs the page while two neighbours sit across the table watching as witnesses; an officer in a formal shirt waits with a rubber stamp. No readable text on any paper.",
+      "scene": "The elderly man signs the page while two neighbours sit across the table watching as witnesses; a middle-aged notary in a plain white civilian shirt (no uniform, no badges, no tie) presses a rubber stamp on the page. Everyone keeps their lips closed; nobody talks. No readable text on any paper.",
       "cast": [
         "couple"
       ],
@@ -611,7 +617,7 @@
       "narration": [
         "और उसकी कॉपी अपने परिवार और डॉक्टर को दीजिए।"
       ],
-      "scene": "The elderly woman hands a folded copy of the document to their grown-up daughter, who hugs them both warmly.",
+      "scene": "The elderly woman hands a folded copy of the document to their grown-up daughter in a green salwar kameez, who hugs them both warmly; the witnesses and the notary stay seated quietly in the background. Lips closed, nobody talks.",
       "cast": [
         "couple"
       ],

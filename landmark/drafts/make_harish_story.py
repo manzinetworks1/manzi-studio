@@ -49,11 +49,11 @@ B = [
        "Night exterior of an old four-storey residential building with lit windows and an empty balcony, seen from the street below; a slow tilt down to the quiet road, a scooter parked nearby. Nobody in sight.",
        [], False, "8 s", "Night street ambience, distant traffic, crickets"),
     sc("s05", "The Accident", ["सिर पर गहरी चोट लगी, और वो permanent vegetative state में चले गए।"],
-       "A hospital emergency corridor at night: staff in blue scrubs push a stretcher quickly away from the camera through swinging doors; cool fluorescent light, motion blur.",
+       "A hospital emergency corridor at night: staff in blue scrubs push a stretcher quickly away from the camera down the long corridor and through swinging doors at the far end; the camera stays in this same corridor for the whole shot and ends on the doors swinging shut; cool fluorescent light, motion blur.",
        [], False, "6.5 s", "Hospital corridor bustle, wheels rolling, no clear voices"),
     sc("s06", "The Accident", ["यानी साँस चलती है, आँखें खुलती हैं, पर दिमाग़ कभी वापस होश में नहीं आता।"],
        "Inside an ICU room, a heart monitor glows green beside a bed; the doctor stands at the foot of the bed studying a chart quietly; soft blue light.",
-       ["doctor"], True, "6.5 s", "Steady heart monitor beeps, ICU hum"),
+       ["doctor"], False, "6.5 s", "Steady heart monitor beeps, ICU hum"),
     # Thirteen years of care
     sc("s07", "Years of Care", ["हरीश को एक नली से खाना और पानी दिया जाता था।", "इसे कहते हैं Clinically Assisted Nutrition and Hydration, यानी CANH।"],
        "Daylight in the same modest home bedroom years later: the mother carefully pours liquid food into a feeding syringe attached to the son's thin feeding tube while the father holds the bowl.",
@@ -136,13 +136,13 @@ B = [
           "stamps": [{"text": "FIRST TIME", "at": "पूरी तरह", "color": "green"}]}),
     # Living will — one take
     sc("s17", "For Every Family", ["अब बात हम सबकी। अगर आप नहीं चाहते कि एक दिन आपके परिवार को इस सवाल का बोझ उठाना पड़े।"],
-       "A bright, warm dining room in an Indian home: the elderly couple sit at the table with a few printed pages and a pen, talking calmly and smiling at each other.",
+       "A bright, warm dining room in an Indian home: the elderly couple sit at the table with a few printed pages and a pen, reading the pages together and sharing quiet, warm smiles with closed lips; nobody talks, their lips stay closed.",
        ["couple"], False, "6.5 s", "Warm home ambience, birds outside"),
     sc("s18", "For Every Family", ["तो आप आज ही फ़ैसला कर सकते हैं — एक living will बनाकर।"],
-       "The elderly man signs the page while two neighbours sit across the table watching as witnesses; an officer in a formal shirt waits with a rubber stamp. No readable text on any paper.",
+       "The elderly man signs the page while two neighbours sit across the table watching as witnesses; a middle-aged notary in a plain white civilian shirt (no uniform, no badges, no tie) presses a rubber stamp on the page. Everyone keeps their lips closed; nobody talks. No readable text on any paper.",
        ["couple"], True, "5 s"),
     sc("s19", "For Every Family", ["और उसकी कॉपी अपने परिवार और डॉक्टर को दीजिए।"],
-       "The elderly woman hands a folded copy of the document to their grown-up daughter, who hugs them both warmly.",
+       "The elderly woman hands a folded copy of the document to their grown-up daughter in a green salwar kameez, who hugs them both warmly; the witnesses and the notary stay seated quietly in the background. Lips closed, nobody talks.",
        ["couple"], True, "5 s"),
     card("c08", "For Every Family", ["Living will बनाने के पाँच क़दम।", "लिखिए कि आप कौनसा इलाज चाहते हैं या नहीं चाहते, किसी अपने को guardian बनाइए, दो गवाहों के सामने साइन कीजिए, notary या gazetted officer से attest करवाइए, और कॉपी परिवार और डॉक्टर को दीजिए।",
                                      "आप living will बनाएँगे या नहीं? कमेंट में ज़रूर बताइए।"],
@@ -185,6 +185,8 @@ for b in B:
 
 story = {
     "slug": SLUG, "language": "hindi", "continuous": True, "voice_engine": "chatterbox_mtl",
+    # checked by ear with Whisper large-v3 on 6 Dec (medium misspelt them): spoken right
+    "voice_checked": ["मार्च दो हज़ार छब्बीस में सुप्रीम कोर्ट के सामने एक सवाल था।", "इसे कहते हैं क्लिनिकली असिस्टेड न्यूट्रिशन एंड हाइड्रेशन, यानी कैन।", "ज़िंदगी बचाने की धारणा मज़बूत है, पर पूर्ण नहीं।", "लिविंग विल बनाने के पाँच क़दम।"],
     "case": "Harish Rana v. Union of India (2026)", "citation": "2026 INSC 222", "year": 2026,
     "court": "Supreme Court of India", "bench": "Justices J.B. Pardiwala and K.V. Viswanathan",
     "subject": "Constitutional Law", "topic": "Passive euthanasia and the right to die with dignity under Article 21",
