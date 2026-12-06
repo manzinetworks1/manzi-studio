@@ -1,0 +1,101 @@
+{
+  "run_id": "gps-pinky",
+  "purpose": "मम्मी vs GPS: Pinky cut-ins again (first version showed a stranger driving)",
+  "inputs": [],
+  "frames": {},
+  "scene_time_limit_min": 60,
+  "scenes": [
+    {
+      "id": "st-pinky2",
+      "kind": "scene",
+      "seed": 6300001,
+      "scene": "Close-up, chest up, of Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) sitting alone in the back seat of a small car in the evening, filmed from straight in front of her. Only her in the frame: no driver, no other people, the front seats are outside the frame; behind her the rear window with city lights passing. She grins, filming with her phone held up beside her face, looking slightly off to the side at the front seats. Nobody speaks. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic, no voices, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": "end"
+    },
+    {
+      "id": "p1",
+      "kind": "scene",
+      "seed": 6101179,
+      "scene": "Close-up, chest up, of Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) sitting alone in the back seat of a small car in the evening, filmed from straight in front of her. Only her in the frame: no driver, no other people, the front seats are outside the frame; behind her the rear window with city lights passing. She grins and says the whole line quickly in one breath right at the start, with clear mouth movements, looking at the front seats, not into the camera lens. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "मम्मी, ये वायरल होगा।",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic, a young woman's Hindi voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "st-pinky2",
+      "takes": 2
+    },
+    {
+      "id": "p2",
+      "kind": "scene",
+      "seed": 6101189,
+      "scene": "Close-up, chest up, of Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) sitting alone in the back seat of a small car in the evening, filmed from straight in front of her. Only her in the frame: no driver, no other people, the front seats are outside the frame; behind her the rear window with city lights passing. She grins and says the whole line quickly in one breath right at the start, with clear mouth movements, looking at the front seats, not into the camera lens. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "पापा, गए आप।",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic, a young woman's Hindi voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "st-pinky2",
+      "takes": 2
+    },
+    {
+      "id": "p3",
+      "kind": "scene",
+      "seed": 6101199,
+      "scene": "Close-up, chest up, of Pinky (20, Indian young woman: long straight black hair, small nose stud, pink kurti, holding up her smartphone to film) sitting alone in the back seat of a small car in the evening, filmed from straight in front of her. Only her in the frame: no driver, no other people, the front seats are outside the frame; behind her the rear window with city lights passing. She grins and says the whole line quickly in one breath right at the start, with clear mouth movements, looking at the front seats, not into the camera lens. Film look: photorealistic live-action Indian family comedy film, shot on a cinema camera, warm evening light, natural skin texture, subtle film grain. Upright, widescreen 16:9 film frame. Nobody looks into the camera lens. No text, no captions, no logos, no readable letters anywhere; shop signs and number plates are blank.",
+      "dialogue": "पापा, GPS रो रहा है!",
+      "language": "Hindi",
+      "sound": "Car engine hum, city traffic, a young woman's Hindi voice, no music",
+      "aspect": "16:9 Landscape",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "st-pinky2",
+      "takes": 2
+    }
+  ],
+  "checks": [
+    {
+      "id": "p1",
+      "line": "मम्मी, ये वायरल होगा।",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "p2",
+      "line": "पापा, गए आप।",
+      "lang": "hi",
+      "takes": "auto"
+    },
+    {
+      "id": "p3",
+      "line": "पापा, GPS रो रहा है!",
+      "lang": "hi",
+      "takes": "auto"
+    }
+  ]
+}
