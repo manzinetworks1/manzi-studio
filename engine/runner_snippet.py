@@ -186,6 +186,8 @@ def _mz_run_job():
                                 _MZ_GEN_EXTRA.update(_mz_continuation(_MZ_CLIPS[_sc["continue_clip"]],
                                                                       int(_sc.get("overlap", 18)),
                                                                       _sc.get("aspect", "16:9 Landscape")))
+                                if _sc.get("silent_history"):  # don't carry the last speaker's voice into a silent reaction
+                                    _MZ_GEN_EXTRA["input_waveform"] = np.zeros_like(_MZ_GEN_EXTRA["input_waveform"])
                                 _rec["continued_from"] = _sc["continue_clip"]
                                 _rec["overlap_frames"] = int(_sc.get("overlap", 18))
                             _path, _status, _name = make_preview(
