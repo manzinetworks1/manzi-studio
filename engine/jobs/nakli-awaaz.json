@@ -1,0 +1,483 @@
+{
+  "run_id": "nakli-awaaz",
+  "purpose": "Master-Prompt Masala Short (Idea 4, AI voice scam), followed exactly: characters, scene images, scene videos",
+  "inputs": [],
+  "frames": {},
+  "scene_time_limit_min": 150,
+  "scenes": [
+    {
+      "id": "char-savitri",
+      "kind": "scene",
+      "seed": 7100001,
+      "scene": "Character reference portrait, 16:9 frame, waist-up, plain softly lit Indian home background: a 58-year-old Indian woman, round face with soft wrinkles near the eyes, wheatish-brown skin, black-and-grey hair in a tight low bun, small red bindi, gold nose pin, slightly heavy build; wears a cream cotton saree with a thin maroon border, gold bangles and a gold chain; expressions range from stern and sharp-tongued to panic and tearful gratitude. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "16:9 Landscape",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": "end"
+    },
+    {
+      "id": "char-neha",
+      "kind": "scene",
+      "seed": 7100002,
+      "scene": "Character reference portrait, 16:9 frame, waist-up, plain softly lit Indian home background: a 28-year-old Indian woman, oval face, fair-wheatish skin, large dark expressive eyes, long black hair in a loose side braid, sindoor in her hair parting, mangalsutra, small gold earrings; wears a sky-blue cotton salwar kameez with a white dupatta; expressions range from patient and hurt to sharp, confident and caring. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "16:9 Landscape",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": "end"
+    },
+    {
+      "id": "char-rohan",
+      "kind": "scene",
+      "seed": 7100003,
+      "scene": "Character reference portrait, 16:9 frame, waist-up, plain softly lit Indian home background: a 31-year-old Indian man, clean-shaven, short neat black hair, dusky-wheatish skin, friendly face; wears a white formal shirt with a navy tie and an office ID card; expressions cheerful and relaxed. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "16:9 Landscape",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": "end"
+    },
+    {
+      "id": "img01",
+      "kind": "scene",
+      "seed": 7100013,
+      "scene": "Medium close-up of Savitri (58, Indian woman, soft wrinkles, grey-black hair in a low bun, red bindi, gold nose pin, cream saree with a maroon border, gold bangles) standing in a middle-class Indian living room in the afternoon: beige walls, a wooden sofa with floral cushions, a small temple shelf with a brass diya, family photos on the wall, warm window light, holding a smartphone to her ear, eyes wide with sudden fear. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Still moment, nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "9:16 Portrait",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": 1.5
+    },
+    {
+      "id": "vid01",
+      "kind": "scene",
+      "seed": 7100014,
+      "scene": "Slow push-in from medium to close-up on Savitri's face as panic grows; she grips the phone tighter, her other hand on her chest. Soft afternoon window light, shallow depth of field. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Dialogue (Hindi): सावित्री: रोहन? बेटा, क्या हुआ? तू रो क्यों रहा है?",
+      "dialogue": "रोहन? बेटा, क्या हुआ? तू रो क्यों रहा है?",
+      "language": "Hindi",
+      "sound": "",
+      "aspect": "9:16 Portrait",
+      "duration": "5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img01"
+    },
+    {
+      "id": "img02",
+      "kind": "scene",
+      "seed": 7100023,
+      "scene": "Close-up of Savitri (58, Indian woman, soft wrinkles, grey-black hair in a low bun, red bindi, gold nose pin, cream saree with a maroon border, gold bangles) holding a smartphone on loudspeaker near her face in a middle-class Indian living room in the afternoon: beige walls, a wooden sofa with floral cushions, a small temple shelf with a brass diya, family photos on the wall, warm window light, the call screen glowing, tears forming in her eyes. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Still moment, nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "9:16 Portrait",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": 1.5
+    },
+    {
+      "id": "vid02",
+      "kind": "scene",
+      "seed": 7100024,
+      "scene": "Static close shot; Savitri listens in shock to the voice coming from the phone, lips trembling, a tear rolls down. The phone screen glows on her face. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Dialogue (Hindi): फ़ोन से रोहन की आवाज़: माँ, मेरा एक्सीडेंट हो गया है, पुलिस पकड़ के ले गई है। अभी पचास हज़ार भेजो, और किसी को मत बताना, नेहा को भी नहीं!",
+      "dialogue": "माँ, मेरा एक्सीडेंट हो गया है, पुलिस पकड़ के ले गई है। अभी पचास हज़ार भेजो, और किसी को मत बताना, नेहा को भी नहीं!",
+      "language": "Hindi",
+      "sound": "",
+      "aspect": "9:16 Portrait",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img02"
+    },
+    {
+      "id": "img03",
+      "kind": "scene",
+      "seed": 7100033,
+      "scene": "Over-the-shoulder shot of Savitri (58, Indian woman, soft wrinkles, grey-black hair in a low bun, red bindi, gold nose pin, cream saree with a maroon border, gold bangles) in a middle-class Indian living room in the afternoon: beige walls, a wooden sofa with floral cushions, a small temple shelf with a brass diya, family photos on the wall, warm window light, nervously tapping a UPI payment app on her smartphone, her hands shaking. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Still moment, nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "9:16 Portrait",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": 1.5
+    },
+    {
+      "id": "vid03",
+      "kind": "scene",
+      "seed": 7100034,
+      "scene": "Slow tilt from Savitri's frightened face down to her shaking thumb over the phone screen as she starts typing an amount. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Dialogue (Hindi): सावित्री: हाँ बेटा, अभी भेजती हूँ, तू घबरा मत।",
+      "dialogue": "हाँ बेटा, अभी भेजती हूँ, तू घबरा मत।",
+      "language": "Hindi",
+      "sound": "",
+      "aspect": "9:16 Portrait",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img03"
+    },
+    {
+      "id": "img04",
+      "kind": "scene",
+      "seed": 7100043,
+      "scene": "Medium shot of Neha (28, Indian woman, long black side braid, sindoor, mangalsutra, sky-blue salwar kameez with a white dupatta) entering a middle-class Indian living room in the afternoon: beige walls, a wooden sofa with floral cushions, a small temple shelf with a brass diya, family photos on the wall, warm window light from the kitchen doorway, wiping her hands on her dupatta, looking with concern towards Savitri on the sofa. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Still moment, nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "9:16 Portrait",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": 1.5
+    },
+    {
+      "id": "vid04",
+      "kind": "scene",
+      "seed": 7100044,
+      "scene": "Camera follows Neha as she walks in and stops, worried, looking at Savitri; she speaks gently. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Dialogue (Hindi): नेहा: मम्मी जी, किसका फ़ोन है? आप काँप क्यों रही हो?",
+      "dialogue": "मम्मी जी, किसका फ़ोन है? आप काँप क्यों रही हो?",
+      "language": "Hindi",
+      "sound": "",
+      "aspect": "9:16 Portrait",
+      "duration": "5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img04"
+    },
+    {
+      "id": "img05",
+      "kind": "scene",
+      "seed": 7100053,
+      "scene": "Medium two-shot in a middle-class Indian living room in the afternoon: beige walls, a wooden sofa with floral cushions, a small temple shelf with a brass diya, family photos on the wall, warm window light: Savitri (58, Indian woman, soft wrinkles, grey-black hair in a low bun, red bindi, gold nose pin, cream saree with a maroon border, gold bangles) sitting on the sofa clutching her phone, angrily turning to Neha (28, Indian woman, long black side braid, sindoor, mangalsutra, sky-blue salwar kameez with a white dupatta) standing beside her. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Still moment, nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "9:16 Portrait",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": 1.5
+    },
+    {
+      "id": "vid05",
+      "kind": "scene",
+      "seed": 7100054,
+      "scene": "Quick push-in on Savitri as she snaps at Neha with anger and fear; Neha flinches, hurt. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Dialogue (Hindi): सावित्री: तू बीच में मत पड़! मेरा बेटा मुसीबत में है, और तुझे बस सवाल सूझते हैं।",
+      "dialogue": "तू बीच में मत पड़! मेरा बेटा मुसीबत में है, और तुझे बस सवाल सूझते हैं।",
+      "language": "Hindi",
+      "sound": "",
+      "aspect": "9:16 Portrait",
+      "duration": "6.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img05"
+    },
+    {
+      "id": "img06",
+      "kind": "scene",
+      "seed": 7100063,
+      "scene": "Close-up of Neha (28, Indian woman, long black side braid, sindoor, mangalsutra, sky-blue salwar kameez with a white dupatta) in a middle-class Indian living room in the afternoon: beige walls, a wooden sofa with floral cushions, a small temple shelf with a brass diya, family photos on the wall, warm window light, holding Savitri's smartphone on loudspeaker in front of her, eyes narrowed, calm and sharp. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Still moment, nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "9:16 Portrait",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": 1.5
+    },
+    {
+      "id": "vid06",
+      "kind": "scene",
+      "seed": 7100064,
+      "scene": "Slow dolly-in on Neha's determined face as she speaks clearly into the phone; Savitri's worried face is softly blurred behind her. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Dialogue (Hindi): नेहा: रोहन, एक बात बताओ। शादी की रात तुमने मुझे कौनसी मिठाई खिलाई थी?",
+      "dialogue": "रोहन, एक बात बताओ। शादी की रात तुमने मुझे कौनसी मिठाई खिलाई थी?",
+      "language": "Hindi",
+      "sound": "",
+      "aspect": "9:16 Portrait",
+      "duration": "6.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img06"
+    },
+    {
+      "id": "img07",
+      "kind": "scene",
+      "seed": 7100073,
+      "scene": "Extreme close-up of a smartphone on loudspeaker in Neha (28, Indian woman, long black side braid, sindoor, mangalsutra, sky-blue salwar kameez with a white dupatta)'s hand, the call screen showing an unknown number, Neha's suspicious eyes in the background. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Still moment, nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "9:16 Portrait",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": 1.5
+    },
+    {
+      "id": "vid07",
+      "kind": "scene",
+      "seed": 7100074,
+      "scene": "Rack focus from the phone screen to Neha's eyes as she hears the answer and realises the truth; one eyebrow rises. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Dialogue (Hindi): फ़ोन से आवाज़: अरे, वो, लड्डू! जल्दी पैसे भेजो!",
+      "dialogue": "अरे, वो, लड्डू! जल्दी पैसे भेजो!",
+      "language": "Hindi",
+      "sound": "",
+      "aspect": "9:16 Portrait",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img07"
+    },
+    {
+      "id": "img08",
+      "kind": "scene",
+      "seed": 7100083,
+      "scene": "Medium two-shot in a middle-class Indian living room in the afternoon: beige walls, a wooden sofa with floral cushions, a small temple shelf with a brass diya, family photos on the wall, warm window light: Neha (28, Indian woman, long black side braid, sindoor, mangalsutra, sky-blue salwar kameez with a white dupatta) cutting the call and turning to Savitri (58, Indian woman, soft wrinkles, grey-black hair in a low bun, red bindi, gold nose pin, cream saree with a maroon border, gold bangles), holding up the phone, confident; Savitri stunned. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Still moment, nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "9:16 Portrait",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": 1.5
+    },
+    {
+      "id": "vid08",
+      "kind": "scene",
+      "seed": 7100084,
+      "scene": "Camera arcs slowly around the two women as Neha ends the call and explains firmly; Savitri's expression changes from confusion to shock. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Dialogue (Hindi): नेहा: मम्मी जी, रोहन ने उस रात गुलाब जामुन खिलाए थे। ये रोहन नहीं, AI से बनाई नकली आवाज़ है।",
+      "dialogue": "मम्मी जी, रोहन ने उस रात गुलाब जामुन खिलाए थे। ये रोहन नहीं, AI से बनाई नकली आवाज़ है।",
+      "language": "Hindi",
+      "sound": "",
+      "aspect": "9:16 Portrait",
+      "duration": "8 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img08"
+    },
+    {
+      "id": "img09",
+      "kind": "scene",
+      "seed": 7100093,
+      "scene": "Close-up of Savitri (58, Indian woman, soft wrinkles, grey-black hair in a low bun, red bindi, gold nose pin, cream saree with a maroon border, gold bangles) in a middle-class Indian living room in the afternoon: beige walls, a wooden sofa with floral cushions, a small temple shelf with a brass diya, family photos on the wall, warm window light, hand over her mouth, eyes filled with tears of shock and relief. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Still moment, nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "9:16 Portrait",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": 1.5
+    },
+    {
+      "id": "vid09",
+      "kind": "scene",
+      "seed": 7100094,
+      "scene": "Slow push-in on Savitri's face as she sinks onto the sofa, trembling, tears falling. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Dialogue (Hindi): सावित्री: हे भगवान! मैं तो अपनी पूरी जमा-पूँजी दे देती।",
+      "dialogue": "हे भगवान! मैं तो अपनी पूरी जमा-पूँजी दे देती।",
+      "language": "Hindi",
+      "sound": "",
+      "aspect": "9:16 Portrait",
+      "duration": "5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img09"
+    },
+    {
+      "id": "img10",
+      "kind": "scene",
+      "seed": 7100103,
+      "scene": "Close-up of a smartphone screen showing a video call with Rohan (31, Indian man, clean-shaven, short black hair, white shirt, navy tie, office ID card) smiling at his office desk, held by Savitri's hand with gold bangles in a middle-class Indian living room in the afternoon: beige walls, a wooden sofa with floral cushions, a small temple shelf with a brass diya, family photos on the wall, warm window light. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Still moment, nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "9:16 Portrait",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": 1.5
+    },
+    {
+      "id": "vid10",
+      "kind": "scene",
+      "seed": 7100104,
+      "scene": "Static shot on the phone screen; Rohan waves and smiles reassuringly in the video call. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Dialogue (Hindi): रोहन (वीडियो कॉल): माँ, मैं ऑफ़िस में हूँ, बिल्कुल ठीक हूँ!",
+      "dialogue": "माँ, मैं ऑफ़िस में हूँ, बिल्कुल ठीक हूँ!",
+      "language": "Hindi",
+      "sound": "",
+      "aspect": "9:16 Portrait",
+      "duration": "4.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img10"
+    },
+    {
+      "id": "img11",
+      "kind": "scene",
+      "seed": 7100113,
+      "scene": "Medium two-shot in a middle-class Indian living room in the afternoon: beige walls, a wooden sofa with floral cushions, a small temple shelf with a brass diya, family photos on the wall, warm window light: Savitri (58, Indian woman, soft wrinkles, grey-black hair in a low bun, red bindi, gold nose pin, cream saree with a maroon border, gold bangles) hugging Neha (28, Indian woman, long black side braid, sindoor, mangalsutra, sky-blue salwar kameez with a white dupatta) tightly, both emotional, warm window light behind them. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Still moment, nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "9:16 Portrait",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": 1.5
+    },
+    {
+      "id": "vid11",
+      "kind": "scene",
+      "seed": 7100114,
+      "scene": "Slow circular camera move around the hugging women; Savitri holds Neha's face lovingly and speaks with tears. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Dialogue (Hindi): सावित्री: आज तक तुझे बहू समझा, आज से तू मेरी बेटी है।",
+      "dialogue": "आज तक तुझे बहू समझा, आज से तू मेरी बेटी है।",
+      "language": "Hindi",
+      "sound": "",
+      "aspect": "9:16 Portrait",
+      "duration": "5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img11"
+    },
+    {
+      "id": "img12",
+      "kind": "scene",
+      "seed": 7100123,
+      "scene": "Medium close-up of Neha (28, Indian woman, long black side braid, sindoor, mangalsutra, sky-blue salwar kameez with a white dupatta) in a middle-class Indian living room in the afternoon: beige walls, a wooden sofa with floral cushions, a small temple shelf with a brass diya, family photos on the wall, warm window light, holding Savitri's hands, smiling gently with moist eyes. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Photorealistic Indian human characters like real actors from a realistic Indian television serial, realistic Indian facial anatomy, natural Indian skin texture, realistic expressive eyes, natural realistic hair, believable age and body proportions, natural human posture, emotionally expressive face, cinematic live-action appearance, realistic Indian family-drama aesthetic. Never cartoon, anime, 3D cartoon or plastic AI look. Still moment, nobody speaks.",
+      "dialogue": "",
+      "language": "Hindi",
+      "sound": "silence",
+      "aspect": "9:16 Portrait",
+      "duration": "3 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "save_frame": true,
+      "frame_time": 1.5
+    },
+    {
+      "id": "vid12",
+      "kind": "scene",
+      "seed": 7100124,
+      "scene": "Gentle push-in on Neha as she speaks softly but firmly to Savitri; warm golden light. 9:16 vertical, photorealistic cinematic Indian TV-serial look. Dialogue (Hindi): नेहा: बस मम्मी जी, अनजान कॉल पर कभी पैसे मत भेजना, पहले घर में पूछना।",
+      "dialogue": "बस मम्मी जी, अनजान कॉल पर कभी पैसे मत भेजना, पहले घर में पूछना।",
+      "language": "Hindi",
+      "sound": "",
+      "aspect": "9:16 Portrait",
+      "duration": "6.5 s",
+      "preview": "544p",
+      "preview_fallback": [
+        "480p",
+        "384p"
+      ],
+      "start_image": "img12"
+    }
+  ]
+}
