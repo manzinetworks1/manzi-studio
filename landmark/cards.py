@@ -19,6 +19,11 @@ def css(w, h, portrait=False):
 @font-face {{ font-family: T; src: url('file://{FONTS}/Inter-Medium.otf'); font-weight: 500; }}
 @font-face {{ font-family: T; src: url('file://{FONTS}/Inter-SemiBold.otf'); font-weight: 600; }}
 @font-face {{ font-family: T; src: url('file://{FONTS}/Inter-Bold.otf'); font-weight: 700; }}
+@font-face {{ font-family: L; src: url('file://{FONTS}/Poppins-Medium.ttf'); font-weight: 400 700; unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }}
+@font-face {{ font-family: T; src: url('file://{FONTS}/Poppins-Medium.ttf'); font-weight: 500; unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }}
+@font-face {{ font-family: T; src: url('file://{FONTS}/Poppins-Bold.ttf'); font-weight: 600; unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }}
+@font-face {{ font-family: T; src: url('file://{FONTS}/Poppins-Bold.ttf'); font-weight: 700; unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }}
+@font-face {{ font-family: D; src: url('file://{FONTS}/Poppins-Bold.ttf'); font-weight: 800; unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }}
 @font-face {{ font-family: D; src: url('file://{FONTS}/InterDisplay-ExtraBold.otf'); font-weight: 800; }}
 * {{ box-sizing: border-box; margin: 0; padding: 0; }}
 html, body {{ width: {w}px; height: {h}px; overflow: hidden; }}

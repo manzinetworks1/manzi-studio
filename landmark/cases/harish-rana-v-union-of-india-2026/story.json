@@ -1,0 +1,708 @@
+{
+  "slug": "harish-rana-v-union-of-india-2026",
+  "language": "hindi",
+  "continuous": true,
+  "voice_engine": "chatterbox_mtl",
+  "case": "Harish Rana v. Union of India (2026)",
+  "citation": "2026 INSC 222",
+  "year": 2026,
+  "court": "Supreme Court of India",
+  "bench": "Justices J.B. Pardiwala and K.V. Viswanathan",
+  "subject": "Constitutional Law",
+  "topic": "Passive euthanasia and the right to die with dignity under Article 21",
+  "principle": "Clinically assisted nutrition and hydration is medical treatment; it may be withdrawn in the patient's best interests under the Common Cause framework, with palliative care, not abandonment.",
+  "look": "Warm, gentle Indian documentary realism, soft natural window light at home, cool clean hospital light, amber courtroom lamps, 35mm cinematic lens, muted earthy tones, tender and dignified, never graphic",
+  "cast": [
+    {
+      "id": "mother",
+      "label": "the mother",
+      "look": "An Indian woman in her late fifties, slim, wheatish-brown skin, grey-streaked black hair in a low bun, small red bindi, simple pale-green cotton saree, tired kind eyes"
+    },
+    {
+      "id": "father",
+      "label": "the father",
+      "look": "An Indian man in his early sixties, thin, brown skin, short grey hair, grey stubble, rimless glasses, light-brown half-sleeve shirt"
+    },
+    {
+      "id": "son",
+      "label": "the son (the patient)",
+      "look": "An Indian man in his early thirties lying still in bed with his eyes half open, thin face, short black hair, light-blue cotton kurta, a thin feeding tube taped to his cheek"
+    },
+    {
+      "id": "doctor",
+      "label": "the senior doctor",
+      "look": "An Indian woman in her fifties, short grey hair, brown skin, white doctor's coat over a maroon blouse, reading glasses"
+    },
+    {
+      "id": "judge",
+      "label": "the presiding judge",
+      "look": "A dignified Indian man in his early sixties, brown skin, salt-and-pepper hair, rectangular glasses, black judicial robe with a white band"
+    },
+    {
+      "id": "couple",
+      "label": "the elderly couple",
+      "look": "A cheerful Indian couple in their late sixties: the man in a white kurta with a grey moustache, the woman in an orange cotton saree with silver hair"
+    }
+  ],
+  "beats": [
+    {
+      "type": "scene",
+      "id": "s01",
+      "chapter": "Thirteen Years",
+      "narration": [
+        "तेरह साल। एक बेटा, जो न बोल सकता है, न किसी को पहचान सकता है।"
+      ],
+      "scene": "A dim, quiet bedroom in a modest Indian home in the evening. Slow push-in: the mother sits on a stool beside the bed and gently wipes the son's forehead with a soft cloth; a bedside lamp glows warmly.",
+      "cast": [
+        "mother",
+        "son"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Soft evening room tone, a distant ceiling fan",
+      "cont": false,
+      "duration": "6.5 s"
+    },
+    {
+      "type": "scene",
+      "id": "s02",
+      "chapter": "Thirteen Years",
+      "narration": [
+        "और उसके माँ-बाप, जिन्होंने तेरह साल तक एक दिन भी उसका साथ नहीं छोड़ा।"
+      ],
+      "scene": "The camera drifts slowly to the window where the father stands, tired, looking out at the dusk, then turns his head back towards his wife and son.",
+      "cast": [
+        "father",
+        "mother",
+        "son"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Soft room tone",
+      "cont": true,
+      "duration": "6.5 s"
+    },
+    {
+      "type": "scene",
+      "id": "s03",
+      "chapter": "Thirteen Years",
+      "narration": [
+        "मार्च 2026 में सुप्रीम कोर्ट के सामने एक सवाल था।",
+        "क्या क़ानून इस परिवार को अपने बेटे को सम्मान के साथ जाने देने की इजाज़त दे सकता है?"
+      ],
+      "scene": "Close on the bed: the mother holds her son's hand in both of hers; the father comes and places his hand on her shoulder. They stay still together, eyes moist.",
+      "cast": [
+        "mother",
+        "father",
+        "son"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Soft room tone",
+      "cont": true,
+      "duration": "8 s"
+    },
+    {
+      "type": "professor",
+      "id": "p_intro",
+      "chapter": "Introduction",
+      "line": "नमस्ते! आज बात भारत के पहले passive euthanasia केस की।",
+      "narration": []
+    },
+    {
+      "type": "card",
+      "id": "c01",
+      "chapter": "Introduction",
+      "narration": [
+        "ये है Harish Rana बनाम Union of India।",
+        "ये सवाल सिर्फ़ क़ानून के छात्रों का नहीं, हर परिवार का है।"
+      ],
+      "card": {
+        "style": "title",
+        "heading": "Harish Rana v. Union of India",
+        "items": [
+          {
+            "label": "फ़ैसला",
+            "text": "**11 मार्च 2026**"
+          },
+          {
+            "label": "बेंच",
+            "text": "Justice **J.B. Pardiwala** और Justice **K.V. Viswanathan**"
+          },
+          {
+            "label": "सवाल",
+            "text": "क्या **सम्मान से जाने** का अधिकार लागू होगा?"
+          }
+        ],
+        "sub": "2026 INSC 222 · Supreme Court of India",
+        "prop": "",
+        "stamps": []
+      }
+    },
+    {
+      "type": "scene",
+      "id": "s04",
+      "chapter": "The Accident",
+      "narration": [
+        "20 अगस्त 2013। पंजाब यूनिवर्सिटी में B.Tech के बीस साल के छात्र हरीश राणा अपने paying guest के चौथे फ़्लोर से गिर गए।"
+      ],
+      "scene": "Night exterior of an old four-storey residential building with lit windows and an empty balcony, seen from the street below; a slow tilt down to the quiet road, a scooter parked nearby. Nobody in sight.",
+      "cast": [],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Night street ambience, distant traffic, crickets",
+      "cont": false,
+      "duration": "8 s"
+    },
+    {
+      "type": "scene",
+      "id": "s05",
+      "chapter": "The Accident",
+      "narration": [
+        "सिर पर गहरी चोट लगी, और वो permanent vegetative state में चले गए।"
+      ],
+      "scene": "A hospital emergency corridor at night: staff in blue scrubs push a stretcher quickly away from the camera through swinging doors; cool fluorescent light, motion blur.",
+      "cast": [],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Hospital corridor bustle, wheels rolling, no clear voices",
+      "cont": false,
+      "duration": "6.5 s"
+    },
+    {
+      "type": "scene",
+      "id": "s06",
+      "chapter": "The Accident",
+      "narration": [
+        "यानी साँस चलती है, आँखें खुलती हैं, पर दिमाग़ कभी वापस होश में नहीं आता।"
+      ],
+      "scene": "Inside an ICU room, a heart monitor glows green beside a bed; the doctor stands at the foot of the bed studying a chart quietly; soft blue light.",
+      "cast": [
+        "doctor"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Steady heart monitor beeps, ICU hum",
+      "cont": true,
+      "duration": "6.5 s"
+    },
+    {
+      "type": "scene",
+      "id": "s07",
+      "chapter": "Years of Care",
+      "narration": [
+        "हरीश को एक नली से खाना और पानी दिया जाता था।",
+        "इसे कहते हैं Clinically Assisted Nutrition and Hydration, यानी CANH।"
+      ],
+      "scene": "Daylight in the same modest home bedroom years later: the mother carefully pours liquid food into a feeding syringe attached to the son's thin feeding tube while the father holds the bowl.",
+      "cast": [
+        "mother",
+        "father",
+        "son"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Soft room tone",
+      "cont": false,
+      "duration": "8 s"
+    },
+    {
+      "type": "scene",
+      "id": "s08",
+      "chapter": "Years of Care",
+      "narration": [
+        "साल बीतते गए, माँ-बाप बूढ़े होते गए।"
+      ],
+      "scene": "The father sits at a small table by the bed sorting stacks of medicine boxes and thick medical files, rubbing his tired eyes; afternoon light shifts across the wall.",
+      "cast": [
+        "father",
+        "son"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Soft room tone",
+      "cont": true,
+      "duration": "5 s"
+    },
+    {
+      "type": "scene",
+      "id": "s09",
+      "chapter": "Years of Care",
+      "narration": [
+        "उनकी सबसे बड़ी चिंता थी — हमारे बाद इसकी देखभाल कौन करेगा?"
+      ],
+      "scene": "The mother sits on the edge of the bed holding an old framed family photograph without any writing, looking from the photo to her sleeping son, worried.",
+      "cast": [
+        "mother",
+        "son"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Soft room tone",
+      "cont": true,
+      "duration": "6.5 s"
+    },
+    {
+      "type": "card",
+      "id": "c02",
+      "chapter": "The Legal Road",
+      "narration": [
+        "परिवार पहले दिल्ली हाई कोर्ट गया। हाई कोर्ट ने कहा कि हरीश किसी मशीन या ventilator पर नहीं हैं, इसलिए राहत नहीं।",
+        "अगस्त 2024 में सुप्रीम कोर्ट ने भी तब इजाज़त नहीं दी, पर उत्तर प्रदेश सरकार से इलाज और घर पर देखभाल का ख़र्च उठाने को कहा।",
+        "फिर परिवार दोबारा सुप्रीम कोर्ट आया।"
+      ],
+      "card": {
+        "style": "timeline",
+        "heading": "क़ानूनी लड़ाई",
+        "items": [
+          {
+            "label": "2013",
+            "text": "हादसा — **permanent vegetative state**"
+          },
+          {
+            "label": "2024",
+            "text": "**Delhi High Court**: ventilator पर नहीं, राहत नहीं"
+          },
+          {
+            "label": "Aug 2024",
+            "text": "**Supreme Court**: अभी नहीं — UP सरकार इलाज का ख़र्च उठाए"
+          },
+          {
+            "label": "2025",
+            "text": "परिवार की **नई अर्ज़ी**"
+          },
+          {
+            "label": "Mar 2026",
+            "text": "**फ़ैसला**"
+          }
+        ],
+        "prop": "",
+        "stamps": [],
+        "sub": ""
+      }
+    },
+    {
+      "type": "scene",
+      "id": "s10",
+      "chapter": "The Legal Road",
+      "narration": [
+        "तेरह साल बाद भी, ये परिवार हर सुनवाई में अपने बेटे के लिए खड़ा रहा।"
+      ],
+      "scene": "Daytime outside a grand Indian court building with white columns and wide steps (no signboards): the father and mother slowly climb the steps holding a cloth bag of files.",
+      "cast": [
+        "father",
+        "mother"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Outdoor city ambience, pigeons, distant traffic",
+      "cont": false,
+      "duration": "6.5 s"
+    },
+    {
+      "type": "card",
+      "id": "c03",
+      "chapter": "The Law",
+      "narration": [
+        "पहले दो शब्द समझिए। Active euthanasia, यानी किसी को दवा देकर जीवन ख़त्म करना, भारत में ग़ैरक़ानूनी है।",
+        "Passive euthanasia, यानी ऐसा इलाज रोकना या हटाना जो सिर्फ़ ज़िंदगी को खींच रहा है, ताकि प्रकृति अपना काम करे।"
+      ],
+      "card": {
+        "style": "law",
+        "heading": "दो शब्द, बड़ा फ़र्क़",
+        "items": [
+          {
+            "label": "Active euthanasia",
+            "text": "दवा देकर जीवन ख़त्म करना — **ग़ैरक़ानूनी**"
+          },
+          {
+            "label": "Passive euthanasia",
+            "text": "बेकार इलाज **रोकना या हटाना**, ताकि प्रकृति अपना काम करे"
+          }
+        ],
+        "stamps": [
+          {
+            "text": "ILLEGAL",
+            "at": "ग़ैरक़ानूनी",
+            "color": "red"
+          }
+        ],
+        "prop": "",
+        "sub": ""
+      }
+    },
+    {
+      "type": "card",
+      "id": "c04",
+      "chapter": "The Law",
+      "narration": [
+        "2011 में Aruna Shanbaug केस में passive euthanasia को पहली बार सिद्धांत में माना गया।",
+        "2018 में Common Cause केस में पाँच जजों की बेंच ने कहा कि सम्मान से मरने का अधिकार भी Article 21 का हिस्सा है, और living will को मान्यता दी।",
+        "2023 में ये प्रक्रिया आसान की गई। लेकिन आठ साल तक ये गाइडलाइन्स किसी एक केस में पूरी तरह लागू ही नहीं हुईं।"
+      ],
+      "card": {
+        "style": "timeline",
+        "heading": "इस केस से पहले",
+        "items": [
+          {
+            "label": "2011",
+            "text": "**Aruna Shanbaug** — passive euthanasia सिद्धांत में माना"
+          },
+          {
+            "label": "2018",
+            "text": "**Common Cause** — सम्मान से मरना भी **Article 21**"
+          },
+          {
+            "label": "2023",
+            "text": "**Common Cause** — living will की प्रक्रिया आसान"
+          },
+          {
+            "label": "2026",
+            "text": "**Harish Rana** — पहली बार पूरी तरह लागू"
+          }
+        ],
+        "prop": "",
+        "stamps": [],
+        "sub": ""
+      }
+    },
+    {
+      "type": "scene",
+      "id": "s11",
+      "chapter": "Two Medical Boards",
+      "narration": [
+        "सुप्रीम कोर्ट ने दो medical boards बनाए — पहला ग़ाज़ियाबाद में, दूसरा AIIMS दिल्ली के विशेषज्ञों का।"
+      ],
+      "scene": "A hospital meeting room: the doctor and three other Indian doctors in white coats sit around a table studying brain scans on a lightbox, serious and quiet.",
+      "cast": [
+        "doctor"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Quiet meeting room, papers rustling",
+      "cont": false,
+      "duration": "8 s"
+    },
+    {
+      "type": "scene",
+      "id": "s12",
+      "chapter": "Two Medical Boards",
+      "narration": [
+        "दोनों का निष्कर्ष एक ही था — इलाज जारी रखना हरीश के best interest में नहीं है।"
+      ],
+      "scene": "The doctor slowly takes off her reading glasses, looks at her colleagues, and they nod gravely; she closes the thick report file.",
+      "cast": [
+        "doctor"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Soft room tone",
+      "cont": true,
+      "duration": "6.5 s"
+    },
+    {
+      "type": "scene",
+      "id": "s13",
+      "chapter": "The Judgment",
+      "narration": [
+        "11 मार्च 2026 को जस्टिस पारदीवाला और जस्टिस विश्वनाथन की बेंच ने फ़ैसला सुनाया।"
+      ],
+      "scene": "A grand Supreme Court courtroom with carved wooden panelling and amber lamps; slow push-in towards the bench where the presiding judge reads quietly from the judgment.",
+      "cast": [
+        "judge"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Hushed courtroom, pages turning",
+      "cont": false,
+      "duration": "6.5 s"
+    },
+    {
+      "type": "scene",
+      "id": "s14",
+      "chapter": "The Judgment",
+      "narration": [
+        "अदालत में सन्नाटा था।"
+      ],
+      "scene": "The camera turns slowly to the front row of the courtroom where the mother and father sit holding each other's hands, listening anxiously.",
+      "cast": [
+        "mother",
+        "father"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Soft room tone",
+      "cont": true,
+      "duration": "5 s"
+    },
+    {
+      "type": "card",
+      "id": "c05",
+      "chapter": "The Judgment",
+      "narration": [
+        "फ़ैसले की शुरुआत Henry Ward Beecher की एक पंक्ति से होती है।"
+      ],
+      "card": {
+        "style": "quote",
+        "heading": "God asks no man whether he will accept life.",
+        "items": [
+          {
+            "label": "शुरुआत",
+            "text": "फ़ैसला एक **सवाल** से खुलता है: ज़िंदगी और उसकी गरिमा"
+          }
+        ],
+        "prop": "JUDGMENT",
+        "sub": "Justice J.B. Pardiwala's judgment opens with Henry Ward Beecher",
+        "stamps": []
+      }
+    },
+    {
+      "type": "card",
+      "id": "c06",
+      "chapter": "The Judgment",
+      "narration": [
+        "कोर्ट ने कहा — नली से दिया जाने वाला खाना सिर्फ़ खाना नहीं, एक medical treatment है, इसलिए medical board उसे हटाने का फ़ैसला ले सकता है।",
+        "best interest का मतलब सिर्फ़ मेडिकल रिपोर्ट नहीं — ये भी देखा जाएगा कि मरीज़ ख़ुद क्या चाहता।",
+        "ज़िंदगी बचाने की धारणा मज़बूत है, पर पूर्ण नहीं।",
+        "और इलाज हटाने का मतलब मरीज़ को छोड़ देना नहीं है।"
+      ],
+      "card": {
+        "style": "holding",
+        "heading": "सुप्रीम कोर्ट ने क्या कहा",
+        "items": [
+          {
+            "label": "CANH",
+            "text": "नली से खाना **medical treatment** है"
+          },
+          {
+            "label": "Best interests",
+            "text": "मेडिकल तथ्य + **मरीज़ ख़ुद क्या चाहता**"
+          },
+          {
+            "label": "जीवन की धारणा",
+            "text": "मज़बूत, पर **पूर्ण नहीं**"
+          },
+          {
+            "label": "Palliative care",
+            "text": "इलाज हटाना **छोड़ देना नहीं** है"
+          }
+        ],
+        "prop": "",
+        "stamps": [],
+        "sub": ""
+      }
+    },
+    {
+      "type": "scene",
+      "id": "s15",
+      "chapter": "Not Abandonment",
+      "narration": [
+        "हरीश को AIIMS के palliative care में रखा जाएगा, ताकि उन्हें कोई दर्द न हो और उनकी गरिमा बनी रहे।"
+      ],
+      "scene": "A calm, sunlit hospital palliative-care room with white curtains: a nurse gently adjusts the son's pillow while the mother sits beside the bed.",
+      "cast": [
+        "son",
+        "mother"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Calm hospital room, soft birdsong outside",
+      "cont": false,
+      "duration": "8 s"
+    },
+    {
+      "type": "scene",
+      "id": "s16",
+      "chapter": "Not Abandonment",
+      "narration": [
+        "जस्टिस विश्वनाथन ने एक संस्कृत सुभाषित याद दिलाया — चिता तो मरे हुए को जलाती है, पर चिंता जीते-जी इंसान को जलाती है।"
+      ],
+      "scene": "The father enters quietly, sits beside the mother and puts his arm around her; both look at their son with calm, sad acceptance.",
+      "cast": [
+        "father",
+        "mother",
+        "son"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Soft room tone",
+      "cont": true,
+      "duration": "8 s"
+    },
+    {
+      "type": "card",
+      "id": "c07",
+      "chapter": "Why It Matters",
+      "narration": [
+        "ये भारत का पहला केस है जिसमें ये गाइडलाइन्स पूरी तरह लागू हुईं, और अब ये पूरे देश में लागू होंगी।",
+        "अस्पताल मजिस्ट्रेट को सूचना देंगे, और ज़िले के CMO डॉक्टरों का पैनल तैयार रखेंगे।",
+        "कोर्ट ने इन गाइडलाइन्स को एक temporary constitutional bridge कहा — जब तक संसद क़ानून नहीं बनाती।"
+      ],
+      "card": {
+        "style": "law",
+        "heading": "ये फ़ैसला क्यों बड़ा है",
+        "items": [
+          {
+            "label": "पहली बार",
+            "text": "Common Cause गाइडलाइन्स **पूरी तरह लागू**"
+          },
+          {
+            "label": "पूरा देश",
+            "text": "गाइडलाइन्स **pan-India** लागू"
+          },
+          {
+            "label": "प्रक्रिया",
+            "text": "अस्पताल **मजिस्ट्रेट** को सूचना देंगे, CMO पैनल बनाएँगे"
+          },
+          {
+            "label": "संसद",
+            "text": "**end-of-life law** बनाने की अपील"
+          }
+        ],
+        "stamps": [
+          {
+            "text": "FIRST TIME",
+            "at": "पूरी तरह",
+            "color": "green"
+          }
+        ],
+        "prop": "",
+        "sub": ""
+      }
+    },
+    {
+      "type": "scene",
+      "id": "s17",
+      "chapter": "For Every Family",
+      "narration": [
+        "अब बात हम सबकी। अगर आप नहीं चाहते कि एक दिन आपके परिवार को इस सवाल का बोझ उठाना पड़े।"
+      ],
+      "scene": "A bright, warm dining room in an Indian home: the elderly couple sit at the table with a few printed pages and a pen, talking calmly and smiling at each other.",
+      "cast": [
+        "couple"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Warm home ambience, birds outside",
+      "cont": false,
+      "duration": "6.5 s"
+    },
+    {
+      "type": "scene",
+      "id": "s18",
+      "chapter": "For Every Family",
+      "narration": [
+        "तो आप आज ही फ़ैसला कर सकते हैं — एक living will बनाकर।"
+      ],
+      "scene": "The elderly man signs the page while two neighbours sit across the table watching as witnesses; an officer in a formal shirt waits with a rubber stamp. No readable text on any paper.",
+      "cast": [
+        "couple"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Soft room tone",
+      "cont": true,
+      "duration": "5 s"
+    },
+    {
+      "type": "scene",
+      "id": "s19",
+      "chapter": "For Every Family",
+      "narration": [
+        "और उसकी कॉपी अपने परिवार और डॉक्टर को दीजिए।"
+      ],
+      "scene": "The elderly woman hands a folded copy of the document to their grown-up daughter, who hugs them both warmly.",
+      "cast": [
+        "couple"
+      ],
+      "speaker": "",
+      "dialogue": "",
+      "sound": "Soft room tone",
+      "cont": true,
+      "duration": "5 s"
+    },
+    {
+      "type": "card",
+      "id": "c08",
+      "chapter": "For Every Family",
+      "narration": [
+        "Living will बनाने के पाँच क़दम।",
+        "लिखिए कि आप कौनसा इलाज चाहते हैं या नहीं चाहते, किसी अपने को guardian बनाइए, दो गवाहों के सामने साइन कीजिए, notary या gazetted officer से attest करवाइए, और कॉपी परिवार और डॉक्टर को दीजिए।",
+        "आप living will बनाएँगे या नहीं? कमेंट में ज़रूर बताइए।"
+      ],
+      "card": {
+        "style": "exam",
+        "heading": "Living will — 5 क़दम",
+        "items": [
+          {
+            "label": "1",
+            "text": "कौनसा इलाज **चाहिए / नहीं चाहिए** — लिखिए"
+          },
+          {
+            "label": "2",
+            "text": "किसी अपने को **guardian** बनाइए"
+          },
+          {
+            "label": "3",
+            "text": "**दो गवाहों** के सामने साइन"
+          },
+          {
+            "label": "4",
+            "text": "**Notary** या **gazetted officer** से attest"
+          },
+          {
+            "label": "5",
+            "text": "कॉपी **परिवार और डॉक्टर** को"
+          }
+        ],
+        "prop": "",
+        "stamps": [],
+        "sub": ""
+      }
+    },
+    {
+      "type": "professor",
+      "id": "p_outro",
+      "chapter": "Closing",
+      "line": "संविधान ज़िंदगी को सम्मान देता है, और उसके आख़िरी पल को भी।",
+      "narration": []
+    }
+  ],
+  "thumbnail": {
+    "scene": "s03",
+    "text": "13 साल बाद… इजाज़त"
+  },
+  "shorts": [
+    {
+      "title": "भारत का पहला Passive Euthanasia फ़ैसला",
+      "start": "s13",
+      "end": "c06"
+    }
+  ],
+  "title": "Harish Rana v. Union of India (2026) | भारत का पहला Passive Euthanasia फ़ैसला | Article 21 | Living Will",
+  "summary": "13 साल से permanent vegetative state में रहे हरीश राणा के माता-पिता की अर्ज़ी पर सुप्रीम कोर्ट ने 11 मार्च 2026 को पहली बार passive euthanasia की इजाज़त दी। जानिए CANH, best interests, Common Cause गाइडलाइन्स और living will बनाने का तरीक़ा — आसान हिंदी में।",
+  "tags": [
+    "Harish Rana",
+    "passive euthanasia",
+    "right to die with dignity",
+    "Article 21",
+    "Common Cause",
+    "living will",
+    "Supreme Court 2026",
+    "euthanasia India",
+    "Aruna Shanbaug",
+    "The LLB Guide",
+    "हिंदी",
+    "इच्छा मृत्यु"
+  ],
+  "pinned_comment": "आप living will बनाएँगे या नहीं? कमेंट में बताइए 👇",
+  "check": [
+    "Judgment date 11 March 2026; citation 2026 INSC 222; bench Pardiwala J (judgment) and Viswanathan J (concurring)",
+    "Accident 20 August 2013; B.Tech student, Panjab University; fell from the 4th floor of his PG",
+    "Delhi HC refused (not on mechanical life support); SC Aug 2024 declined and directed UP government to bear expenses and home care",
+    "Medical boards: primary Ghaziabad, secondary AIIMS New Delhi; both: continuing treatment not in best interests",
+    "Holdings: CANH is medical treatment; best interests includes what the patient would have wanted; presumption for life not absolute; palliative care at AIIMS; pan-India; JMFC intimation; CMO panels; legislation urged; 'temporary constitutional bridge'",
+    "Living will 2023: two witnesses + notary or gazetted officer"
+  ],
+  "approved": false
+}

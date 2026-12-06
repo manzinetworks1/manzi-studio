@@ -498,6 +498,10 @@ def spotlight(quote, name, role, keys, times, portrait=False):
 @font-face {{ font-family: L; src: url('file://{FONTS}/Lora-Italic-Variable.ttf'); font-weight: 400 700; font-style: italic; }}
 @font-face {{ font-family: L2; src: url('file://{FONTS}/Lora-Variable.ttf'); font-weight: 400 700; }}
 @font-face {{ font-family: T; src: url('file://{FONTS}/Inter-SemiBold.otf'); font-weight: 600; }}
+@font-face {{ font-family: L; src: url('file://{FONTS}/Poppins-Medium.ttf'); font-weight: 400 700; unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }}
+@font-face {{ font-family: L2; src: url('file://{FONTS}/Poppins-Medium.ttf'); font-weight: 400 700; unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }}
+@font-face {{ font-family: T; src: url('file://{FONTS}/Poppins-Bold.ttf'); font-weight: 600; unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }}
+@font-face {{ font-family: D; src: url('file://{FONTS}/Poppins-Bold.ttf'); font-weight: 800; unicode-range: U+0900-097F, U+1CD0-1CFF, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FF; }}
 @font-face {{ font-family: D; src: url('file://{FONTS}/InterDisplay-ExtraBold.otf'); font-weight: 800; }}
 html, body {{ margin: 0; width: {w}px; height: {h}px; background: transparent; overflow: hidden; }}
 .q {{ position: absolute; left: {q_side}px; right: {q_side}px; top: {q_top}px; text-align: center; }}

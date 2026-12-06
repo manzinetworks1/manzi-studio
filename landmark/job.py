@@ -109,6 +109,12 @@ def build_job(st, lcfg, mode="draft", reuse=None, draft_have=None, approved=None
     ok_ids = approved.get("approved", [])
     remake = approved.get("remake", {}) or {}
     scenes, pieces, prev, inputs, frames = [], [], None, [], {}
+    HI = st.get("language") == "hindi"
+    CONT = bool(st.get("continuous"))            # continuous takes: H3 continuation instead of a start picture
+    if HI:   # the Professor speaks Hindi (same seed and size, so the same face)
+        prof = dict(prof, scene=prof["scene"].replace(
+            "speaks English with a natural, clearly Indian accent (Indian English, as spoken by an educated Delhi professor)",
+            "speaks Hindi clearly and naturally, like an educated Delhi professor"))
     for b in beats:
         if b["id"] in rclips:
             prev = b["id"] if b["type"] == "scene" else prev
@@ -122,7 +128,8 @@ def build_job(st, lcfg, mode="draft", reuse=None, draft_have=None, approved=None
                            "preview": "384p", "duration": "5 s", "output": "720p", "preset": "Fast"})
         elif b["type"] == "scene":
             sc = {"id": b["id"], "kind": "scene", "seed": seed_for(sl, b["id"]), "scene": scene_prompt(st, b),
-                  "dialogue": b.get("dialogue", ""), "language": "English", "duration": "5 s",
+                  "dialogue": b.get("dialogue", ""), "language": "Hindi" if HI else "English",
+                  "duration": b.get("duration") or "5 s",
                   "sound": (b.get("sound") or "Quiet room tone").strip().rstrip(".") +
                            (", the speaker's clear Indian-accented voice." if b.get("dialogue") else ", no voices."),
                   "output": lcfg.get("scene_output", "720p"), "preset": lcfg.get("scene_preset", "Fast")}
@@ -130,15 +137,24 @@ def build_job(st, lcfg, mode="draft", reuse=None, draft_have=None, approved=None
                 sc.update(preview="544p", min_end_silence=0.4, retries=1)
             else:
                 sc["preview"] = "384p"
-            if b.get("cont") and prev:
+            if CONT:
+                sc["preview"] = "544p"         # one size for the whole take (continuation needs the same size)
+                if not b.get("dialogue"):
+                    sc["silent_history"] = True
+            if CONT and b.get("cont") and prev:
+                sc.update(continue_clip=prev, overlap=18)   # carries on from the previous clip's last frames
+                sc["scene"] = "One continuous shot, continuing exactly from the previous moment: " + sc["scene"]
+            elif b.get("cont") and prev:
                 sc["start_image"] = prev       # continues from the previous scene's last picture
                 if prev in rclips:             # ... which was made in another run
                     f = f"{rclips[prev]}_frame.png"
                     frames[prev] = f; inputs.append({"release": reuse["release"], "file": f})
-            if b["id"] in next_continues:
+            if b["id"] in next_continues and not CONT:
                 sc.update(save_frame=True, frame_time="end")
             if mode == "draft":
-                sc.pop("output", None); sc.pop("preset", None); sc["keep_latents"] = True
+                sc.pop("output", None); sc.pop("preset", None)
+                if not CONT:
+                    sc["keep_latents"] = True
             else:
                 draft = f"{b['id']}_{sc['preview']}"
                 if b["id"] not in remake and (ok_ids == "all" or b["id"] in ok_ids) and f"{draft}.pt" in draft_have:
@@ -173,7 +189,10 @@ def build_job(st, lcfg, mode="draft", reuse=None, draft_have=None, approved=None
            "scene_time_limit_min": min(330, sum(per(sc) for sc in scenes) + 15)}
     if pieces:
         job["narration"] = {"ref_audio_file": "engine/cast/professor_voiceA.wav", "ref_audio": "professor_voiceA.wav",
-                            "ref_text": prof["dialogue"], "speed": 1.0, "engines": ["qwen3"], "pieces": pieces}
+                            "ref_text": prof["dialogue"], "speed": 1.0,
+                            "engines": [st.get("voice_engine") or ("chatterbox_mtl" if HI else "qwen3")], "pieces": pieces}
+        if HI:
+            job["narration"]["language"] = "hi"
     return job
 
 

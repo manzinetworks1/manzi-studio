@@ -42,6 +42,7 @@ REF_TEXT = NAR["ref_text"]
 SPEED = float(NAR.get("speed", 1.0))  # extra pace on top of the reference take's pace
 PIECES = NAR["pieces"]
 LANG = NAR.get("language", "en")  # "hi": Hindi narration (Chatterbox multilingual)
+PASS = 0.85 if LANG == "en" else 0.75  # Hindi: Whisper spells many words differently
 TAG = ENGINE
 REPORT = {"engine": ENGINE, "pieces": []}
 
@@ -111,8 +112,9 @@ def _merge(tokens):
 
 
 def words(text):
-    if LANG != "en":  # keep Devanagari (and Latin) words, drop punctuation
-        return re.sub(r"[।॥,.!?\"'()\-:;…]+", " ", text.lower()).split()
+    if LANG != "en":  # keep Devanagari (and Latin) words, drop punctuation; spelling variants count as the same
+        t = text.lower().replace("\u093c", "").replace("\u0901", "\u0902")   # nukta; chandrabindu -> anusvara
+        return re.sub(r"[।॥,.!?\"'()\-:;…]+", " ", t).split()
     t = re.sub(r"(\d)(st|nd|rd|th)\b", r"\1", text.lower())          # 31st -> 31
     t = re.sub(r"(\d),(\d{3})", r"\1\2", t)                          # 1,000 -> 1000
     toks = re.sub(r"[^a-z0-9' ]+", " ", t).split()
@@ -184,7 +186,7 @@ for i, text in enumerate(PIECES, 1):
         info = dict(file=raw, heard=heard, score=round(score, 3), wps=round(wps, 2), seconds=round(time.time() - t0, 1))
         if best is None or score > best["score"]:
             best = info
-        if score >= 0.85:
+        if score >= PASS:
             break
     for attempt_file in [f for f in os.listdir(OUT) if f.startswith(f"nar_{TAG}_{i:02d}_try")]:
         if os.path.join(OUT, attempt_file) != best["file"]:
@@ -196,7 +198,7 @@ for i, text in enumerate(PIECES, 1):
     else:
         ffmpeg("-i", best["file"], "-ar", "24000", "-ac", "1", final)
     os.remove(best["file"])
-    best.update(file=os.path.basename(final), tempo=round(tempo, 3), passed=best["score"] >= 0.85, text=text)
+    best.update(file=os.path.basename(final), tempo=round(tempo, 3), passed=best["score"] >= PASS, text=text)
     REPORT["pieces"].append(best)
     parts.append(final)
     print(f"{'✅' if best['passed'] else '⚠️'} piece {i}: match {best['score']:.2f}, {best['wps']} w/s, tempo x{tempo:.2f}",

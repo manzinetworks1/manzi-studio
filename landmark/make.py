@@ -72,7 +72,7 @@ def exact_duration(path):
                                 capture_output=True, text=True).stdout or 0)
 
 
-def dissolve_join(paths, tmp, tag, x=XF):
+def dissolve_join(paths, tmp, tag, x=XF, hard=()):
     """Parts -> ffmpeg input args + graph that joins them with short dissolves, labels [cv][ca].
     Each dissolve is made separately as a small clip (the last `x` seconds of one part over the first `x` of the
     next), so the final join only plays the pieces one after another and needs little memory.
@@ -80,7 +80,7 @@ def dissolve_join(paths, tmp, tag, x=XF):
     durs = [exact_duration(p) for p in paths]
     args, n = [], 0
     for k, (p, d) in enumerate(zip(paths, durs)):
-        if k:
+        if k and k not in hard:
             mix = os.path.join(tmp, f"{tag}_x{k:03d}.mp4")
             run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{durs[k - 1] - x:.3f}", "-i", paths[k - 1],
                  "-t", f"{x:.3f}", "-i", p, "-filter_complex",
@@ -90,11 +90,11 @@ def dissolve_join(paths, tmp, tag, x=XF):
                  f"[p][q]acrossfade=d={x - 0.02:.3f}:c1=tri:c2=tri,apad=whole_dur={x:.3f}[s]",
                  "-map", "[v]", "-map", "[s]", "-t", f"{x:.3f}", *V_OUT, mix])
             args += ["-i", mix]; n += 1
-        start = x if k else 0.0
-        end = d - x if k < len(paths) - 1 else d
+        start = x if k and k not in hard else 0.0                 # a hard cut: one continuous take goes on
+        end = d - x if k < len(paths) - 1 and (k + 1) not in hard else d
         args += ["-ss", f"{start:.3f}", "-t", f"{max(0.05, end - start):.3f}", "-i", p]; n += 1
     graph = "".join(f"[{i}:v][{i}:a]" for i in range(n)) + f"concat=n={n}:v=1:a=1[cv][ca]"
-    return args, graph, sum(durs) - x * (len(paths) - 1), n
+    return args, graph, sum(durs) - x * (len(paths) - 1 - len([k for k in hard if 0 < k < len(paths)])), n
 
 
 # ------------------------------------------------------------------ narration
@@ -146,13 +146,13 @@ def seg_still(png, nar_wav, dur, out, fade=False):
     return dur
 
 
-def seg_scene(clip, nar_wav, dur, out, tmp, slow_max=1.3):
+def seg_scene(clip, nar_wav, dur, out, tmp, slow_max=1.3, trim=0, zoom_on=True):
     """The scene under its narration. If the narration fits the clip (slowed down up to 1.3x), the clip simply plays.
     If the narration is longer, the clip plays forward, eases to a stop, plays slowly backward, eases to a stop,
     forward again... until the narration ends (passes of about 9 s, never faster than normal speed), so the people
     never stop moving. A slow zoom runs on top. Only the narration is heard."""
-    clen = ai_assemble.duration(clip) or 5.0
-    zoom = min(0.16, 0.04 + 0.006 * dur)            # longer beats travel further, but stay gentle
+    clen = (ai_assemble.duration(clip) or 5.0) - trim / 24.0
+    zoom = min(0.16, 0.04 + 0.006 * dur) if zoom_on else 0.0   # continuous takes: no zoom (it would jump at each cut)
     frames = int(round(dur * FPS)) + 2
     zp = (f"scale={W * 2}:{H * 2}:force_original_aspect_ratio=increase:flags=lanczos,crop={W * 2}:{H * 2},"
           f"zoompan=z='1+{zoom:.4f}*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},"
@@ -160,7 +160,8 @@ def seg_scene(clip, nar_wav, dur, out, tmp, slow_max=1.3):
     if dur <= clen * slow_max:
         f = max(dur / clen, 1.0)
         inputs = ["-i", clip]
-        graph = [f"[0:v]setpts={f:.4f}*PTS,fps={FPS},tpad=stop_mode=clone:stop_duration=0.5,{zp}[v]"]
+        cut = f"trim=start_frame={trim},setpts=PTS-STARTPTS," if trim else ""
+        graph = [f"[0:v]{cut}setpts={f:.4f}*PTS,fps={FPS},tpad=stop_mode=clone:stop_duration=0.5,{zp}[v]"]
     else:
         src = os.path.join(tmp, "bounce_src"); seq = os.path.join(tmp, "bounce_seq")
         for d in (src, seq):
@@ -613,7 +614,8 @@ def main():
         card_jobs.append((*job[:3], pcard[bid], True))
     pcard["__end__"] = os.path.join(tmp, "end_short.png")
     short_case = re.sub(r"\s*\(.*?\)", "", st["case"])
-    card_jobs.append(({"style": "chapter", "heading": "Watch the full case", "sub": f"{short_case} · on the channel"},
+    card_jobs.append(({"style": "chapter", "heading": "पूरा केस देखें" if st.get("language") == "hindi" else "Watch the full case",
+                       "sub": f"{short_case} · on the channel"},
                       "", "", pcard["__end__"], True))
     log(f"cards: {len(card_jobs)} ({len(missing)} in place of missing scenes, upright versions for the Shorts)")
     render_cards(card_jobs)
@@ -626,6 +628,9 @@ def main():
     pvid = {}                                   # moving upright cards for the Shorts
     pspot, spot_start = {}, {}                  # upright spotlight parts of speaking scenes, and where they start
     segs, cues, marks, beat_times, t = [], [], [], {}, 0.0
+    hard = set()                                # segment indexes joined with a hard cut (one continuous take)
+    CONT = bool(st.get("continuous"))
+    prev_scene_seg = None                       # (beat id, index in segs) of the last plain scene segment
     beat_segs = {}                              # beat id -> [(segment file, its start in the timeline)]
     for i, b in enumerate(st["beats"]):
         start = t
@@ -648,10 +653,19 @@ def main():
                 beat_times[b["id"]] = (start, t); continue
             wav = os.path.join(tmp, f"nar{i:03d}.wav")
             is_scene = b["type"] == "scene" and b["id"] not in missing and not b.get("dialogue")
-            dur, times = voices.beat(b.get("narration", []), wav, min_len=4.5 if is_scene else 3.5)
+            chained = CONT and is_scene and b.get("cont") and prev_scene_seg is not None \
+                and prev_scene_seg[1] == len(segs) - 1
+            min_len = 4.5 if is_scene else 3.5
+            if CONT and is_scene:      # the whole clip plays, so the next piece of the take starts where it ends
+                min_len = max(min_len, (ai_assemble.duration(ai_assemble.clip(engine_dir, b["id"])) or 5.0)
+                              - (18 / 24.0 if b.get("cont") else 0.0))
+            dur, times = voices.beat(b.get("narration", []), wav, min_len=min_len)
             out = os.path.join(tmp, f"seg{i:03d}.mp4")
             if is_scene:
-                seg_scene(ai_assemble.clip(engine_dir, b["id"]), wav, dur, out, tmp)
+                if chained:
+                    t += XF; hard.add(len(segs))
+                seg_scene(ai_assemble.clip(engine_dir, b["id"]), wav, dur, out, tmp,
+                          trim=18 if (CONT and b.get("cont")) else 0, zoom_on=not CONT)
             elif b["type"] == "scene" and b.get("dialogue") and b["id"] not in missing:
                 who, role = spot_who(st, b)
                 spot_start[b["id"]] = t
@@ -673,6 +687,8 @@ def main():
                     else "    moving card")
             else:
                 seg_still(card_png[b["id"]], wav, dur, out)
+            if is_scene:
+                prev_scene_seg = (b["id"], len(segs))
             segs.append(out); beat_segs[b["id"]].append((out, t))
             cues += [(s, t + x, t + y) for s, x, y in times]
             t += exact_duration(out) - XF
@@ -681,7 +697,7 @@ def main():
 
     # 3. join (the concat filter keeps sound and picture in step), music, loudness
     long_mp4 = os.path.join(out_dir, base + ".mp4")
-    inputs, graph, _, n = dissolve_join(segs, tmp, "long")
+    inputs, graph, _, n = dissolve_join(segs, tmp, "long", hard=hard)
     graph += ";[cv]null[v];[ca]anull[j]"
     if lcfg.get("music", True):
         from render import make_music
@@ -702,7 +718,8 @@ def main():
 
     # 4. captions, thumbnails, Shorts
     cap = captions(cues)
-    srt = os.path.join(out_dir, base + ".en.srt"); write_srt(cap, srt); files.append(srt)
+    HI = st.get("language") == "hindi"
+    srt = os.path.join(out_dir, base + (".hi.srt" if HI else ".en.srt")); write_srt(cap, srt); files.append(srt)
     title_png = next((card_png[b["id"]] for b in st["beats"] if b["type"] == "card" and b["card"].get("style") == "title"), None)
     thumbs = thumbnails(st, engine_dir, title_png, out_dir, base, tmp); files += thumbs
     shorts = []
