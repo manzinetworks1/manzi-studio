@@ -219,10 +219,13 @@ def seg_card(card, case, chapter, times, nar_wav, dur, out, tmp, tag, portrait=F
     return total
 
 
-def seg_dialogue(clip, out):
-    """A scene with a spoken line: shown at normal speed with its own sound."""
+def seg_dialogue(clip, out, trim=0):
+    """A scene with a spoken line: shown at normal speed with its own sound. trim: frames at the start that repeat
+    the previous piece of a continuous take (H3 continuation output starts with them), cut with their sound."""
+    cut = f"trim=start_frame={trim},setpts=PTS-STARTPTS," if trim else ""
+    acut = f"atrim=start={trim / 24.0:.4f},asetpts=PTS-STARTPTS," if trim else ""
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-filter_complex",
-         f"[0:v]{SCALE},fps={FPS},format=yuv420p[v];[0:a]aresample=48000,aformat=channel_layouts=stereo[a]",
+         f"[0:v]{cut}{SCALE},fps={FPS},format=yuv420p[v];[0:a]{acut}aresample=48000,aformat=channel_layouts=stereo[a]",
          "-map", "[v]", "-map", "[a]", *V_OUT, out])
     return ai_assemble.duration(out)
 
@@ -645,8 +648,14 @@ def main():
             cues.append((b["line"], t + 0.3, t + d - 0.3)); t += d - XF
         else:
             if b["type"] == "scene" and b.get("dialogue") and b["id"] not in missing:
-                out = os.path.join(tmp, f"seg{i:03d}a.mp4"); seg_dialogue(ai_assemble.clip(engine_dir, b["id"]), out)
+                # a speaking piece can carry on a continuous take too: hard cut, repeated frames cut off
+                dchain = CONT and b.get("cont") and prev_scene_seg is not None and prev_scene_seg[1] == len(segs) - 1
+                out = os.path.join(tmp, f"seg{i:03d}a.mp4")
+                seg_dialogue(ai_assemble.clip(engine_dir, b["id"]), out, trim=18 if (CONT and b.get("cont")) else 0)
                 d = exact_duration(out)
+                if dchain:
+                    t += XF; hard.add(len(segs))
+                prev_scene_seg = (b["id"], len(segs))
                 segs.append(out); beat_segs[b["id"]].append((out, t))
                 cues.append((b["dialogue"], t + 0.4, t + d - 0.3)); t += d - XF
             if b["type"] == "scene" and b.get("dialogue") and not b.get("narration"):
