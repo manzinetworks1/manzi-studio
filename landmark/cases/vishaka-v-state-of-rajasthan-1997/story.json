@@ -1,0 +1,645 @@
+{
+  "slug": "vishaka-v-state-of-rajasthan-1997",
+  "language": "english",
+  "case": "Vishaka v. State of Rajasthan",
+  "citation": "AIR 1997 SC 3011",
+  "year": 1997,
+  "court": "Supreme Court of India",
+  "bench": "3 judges",
+  "subject": "Constitutional Law",
+  "topic": "Sexual Harassment at Workplace Guidelines",
+  "principle": "In the absence of domestic law, international conventions can be read into fundamental rights to fill legislative gaps.",
+  "look": "Muted 1990s realistic film look, soft natural light, warm film grain, deep shadows, authentic rural and courtroom atmospheric detail.",
+  "cast": [
+    {
+      "id": "activist_leader",
+      "label": "the activist leader",
+      "look": "A determined Indian woman activist in her late 30s, simple blue cotton saree, tied hair, brown skin, solemn expression."
+    },
+    {
+      "id": "survivor_woman",
+      "label": "the rural worker",
+      "look": "A brave rural Indian social worker in her 40s, traditional yellow cotton attire, pulled back hair, expressive emotional face."
+    },
+    {
+      "id": "senior_counsel",
+      "label": "the senior counsel",
+      "look": "A distinguished male Indian advocate in his 50s, wearing a classic black advocate coat and white collar bands."
+    },
+    {
+      "id": "female_judge",
+      "label": "the female judge",
+      "look": "A poised female Supreme Court judge in her late 50s, black robe, white neckband, wise and attentive face."
+    }
+  ],
+  "beats": [
+    {
+      "type": "professor",
+      "id": "p_intro",
+      "chapter": "Introduction",
+      "line": "How did a village social worker's struggle create workplace guidelines across India?",
+      "narration": []
+    },
+    {
+      "type": "scene",
+      "id": "s01",
+      "chapter": "The Incident",
+      "narration": [
+        "In a quiet Rajasthan village in 1992, a social worker tried to stop a child marriage.",
+        "Her brave act angered powerful local men who sought revenge."
+      ],
+      "scene": "Wide static shot of a dusty village alley in Rajasthan under harsh sunlight, where the rural worker walks carrying files with a serious expression.",
+      "cast": [],
+      "speaker": "survivor_woman",
+      "dialogue": "",
+      "sound": "Dry rural wind blowing softly with distant goat bells ringing",
+      "cont": false
+    },
+    {
+      "type": "card",
+      "id": "c01",
+      "chapter": "The Incident",
+      "narration": [
+        "In 1997, the Supreme Court delivered a momentous judgment in Vishaka v. State of Rajasthan.",
+        "A three judge bench led by Chief Justice Verma addressed a deep legal void regarding safety at work.",
+        "The key focus was the prevention of sexual harassment in all workplaces across the nation.",
+        "This landmark legal battle arose following a brutal assault on a social worker in rural Rajasthan."
+      ],
+      "card": {
+        "style": "title",
+        "heading": "Vishaka v. State of Rajasthan",
+        "items": [
+          {
+            "label": "Bench",
+            "text": "3 judges led by Chief Justice J.S. **Verma**"
+          },
+          {
+            "label": "Key Focus",
+            "text": "Prevention of **sexual harassment** at work"
+          },
+          {
+            "label": "Context",
+            "text": "Brutal assault on a **social worker** in Rajasthan"
+          }
+        ],
+        "sub": "1997 · Supreme Court of India"
+      }
+    },
+    {
+      "type": "scene",
+      "id": "s02",
+      "chapter": "The Incident",
+      "narration": [
+        "The opposition was cruel and relentless.",
+        "The social worker faced a brutal retaliatory assault while performing her official duties."
+      ],
+      "scene": "Medium close-up of the rural worker holding a plain brown file, her hands trembling slightly as shadows fall across her face.",
+      "cast": [],
+      "speaker": "survivor_woman",
+      "dialogue": "",
+      "sound": "Low atmospheric tension rumble with soft ambient dust sound",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s03",
+      "chapter": "The Incident",
+      "narration": [
+        "She sought justice at the local police station.",
+        "Instead of support, she faced apathy, humiliation, and endless procedural delays."
+      ],
+      "scene": "Interior 1990s police station, slow push-in on the rural worker standing before a desk with dusty registers.",
+      "cast": [],
+      "speaker": "survivor_woman",
+      "dialogue": "",
+      "sound": "Ceiling fan whirring loudly with distant typewriter clatter",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s04",
+      "chapter": "The Incident",
+      "narration": [
+        "The criminal justice system failed to provide immediate safety or dignity.",
+        "Her ordeal highlighted a massive gap in Indian workplace protection."
+      ],
+      "scene": "Close-up shot of handwritten police report paper lying on a wooden desk, illuminated by warm afternoon window light.",
+      "cast": [],
+      "speaker": "survivor_woman",
+      "dialogue": "",
+      "sound": "Paper rustic rustle with soft rustling wind",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s05",
+      "chapter": "Public Outrage",
+      "narration": [
+        "News of the injustice spread rapidly across the state.",
+        "Women rights activists gathered to support her cause and voice protest."
+      ],
+      "scene": "Wide shot of women activists gathered in an open courtyard, the activist leader speaking passionately among them.",
+      "cast": [],
+      "speaker": "activist_leader",
+      "dialogue": "",
+      "sound": "Subdued murmurs of a gathering crowd in background",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s06",
+      "chapter": "Public Outrage",
+      "narration": [
+        "Five non-governmental organizations joined hands to file a class action petition.",
+        "They took the case directly to the highest court of the nation."
+      ],
+      "scene": "Medium shot of the activist leader reviewing legal documents with fellow activists around a wooden table.",
+      "cast": [],
+      "speaker": "activist_leader",
+      "dialogue": "",
+      "sound": "Paper pages flipping with soft rustling noise",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s07",
+      "chapter": "Public Outrage",
+      "narration": [
+        "They filed the writ petition under the collective name of Vishaka.",
+        "Their goal was to protect all working women across India."
+      ],
+      "scene": "Close-up of hands typing carefully on a classic 1990s mechanical typewriter printing legal text.",
+      "cast": [],
+      "speaker": "activist_leader",
+      "dialogue": "",
+      "sound": "Mechanical typewriter rhythmic metallic clicking sound",
+      "cont": false
+    },
+    {
+      "type": "card",
+      "id": "c02",
+      "chapter": "Approaching Court",
+      "narration": [
+        "The legal foundation of this case rests upon core constitutional provisions.",
+        "Article 14 guarantees the fundamental right to equality before the law for all citizens.",
+        "Article 15 prohibits any state discrimination based strictly on sex or gender.",
+        "Article 21 expands the right to life to include living with basic human dignity."
+      ],
+      "card": {
+        "style": "law",
+        "heading": "Constitutional Safeguards",
+        "items": [
+          {
+            "label": "Article 14",
+            "text": "Right to **equality** before the law"
+          },
+          {
+            "label": "Article 15",
+            "text": "Prohibition of **discrimination** based on sex"
+          },
+          {
+            "label": "Article 21",
+            "text": "Right to **life** and personal liberty"
+          },
+          {
+            "label": "Article 19(1)(g)",
+            "text": "Right to **practise** any profession"
+          }
+        ],
+        "prop": "PETITION",
+        "stamps": [
+          {
+            "text": "FILED",
+            "at": "equality",
+            "color": "green"
+          }
+        ]
+      }
+    },
+    {
+      "type": "scene",
+      "id": "s08",
+      "chapter": "Approaching Court",
+      "narration": [
+        "The petitioners approached the court through Article 32.",
+        "They argued that workplace safety is essential to fundamental rights."
+      ],
+      "scene": "Supreme Court corridor shot, camera slow push-in behind the senior counsel walking with heavy leather briefcase.",
+      "cast": [],
+      "speaker": "senior_counsel",
+      "dialogue": "",
+      "sound": "Echoing footsteps in grand tall marble hallway",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s09",
+      "chapter": "Approaching Court",
+      "narration": [
+        "The senior advocate presented the reality faced by women daily.",
+        "He stressed that fear destroys fundamental workplace rights."
+      ],
+      "scene": "Courtroom view, close-up over shoulder of senior counsel addressing judges, gesturing calmly with legal brief.",
+      "cast": [],
+      "speaker": "senior_counsel",
+      "dialogue": "",
+      "sound": "Subdued ambient courtroom hum and hushed murmurs",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s10",
+      "chapter": "Approaching Court",
+      "narration": [
+        "The state counsel conceded that specific statutes were entirely missing.",
+        "There was no legislation defining workplace harassment at that time."
+      ],
+      "scene": "Medium shot of female judge listening attentively on the bench, taking notes on top of white paper.",
+      "cast": [],
+      "speaker": "female_judge",
+      "dialogue": "",
+      "sound": "Soft fountain pen nib gliding across heavy paper",
+      "cont": false
+    },
+    {
+      "type": "card",
+      "id": "c03",
+      "chapter": "The Legal Void",
+      "narration": [
+        "The court interpreted these constitutional rights through a unified lens of protection.",
+        "Article 14 ensures true gender equality within all professional environments.",
+        "Article 19 guarantees a safe environment where individuals can work without fear.",
+        "Article 21 guarantees that every citizen enjoys a dignified life while performing their official duties."
+      ],
+      "card": {
+        "style": "triangle",
+        "heading": "Golden Triangle of Rights",
+        "items": [
+          {
+            "label": "Article 14",
+            "text": "**Gender equality** in workplaces"
+          },
+          {
+            "label": "Article 19",
+            "text": "**Safe environment** for labor"
+          },
+          {
+            "label": "Article 21",
+            "text": "**Dignified life** at work"
+          }
+        ]
+      }
+    },
+    {
+      "type": "scene",
+      "id": "s11",
+      "chapter": "The Legal Void",
+      "narration": [
+        "The Supreme Court faced a delicate constitutional question.",
+        "Could judges make guidelines when Parliament had not passed a law?"
+      ],
+      "scene": "Wide perspective of the Supreme Court bench from side angle, judicial robes visible against wooden paneling.",
+      "cast": [],
+      "speaker": "female_judge",
+      "dialogue": "",
+      "sound": "Quiet majestic room ambiance with subtle clock ticking",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s12",
+      "chapter": "The Legal Void",
+      "narration": [
+        "The bench recognized an urgent need to protect constitutional rights.",
+        "Rights would remain meaningful only if enforcement mechanisms existed."
+      ],
+      "scene": "Close-up of female judge turning a thick leather bound volume of law reports on judicial desk.",
+      "cast": [],
+      "speaker": "female_judge",
+      "dialogue": "",
+      "sound": "Heavy book paper page turning softly",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s13",
+      "chapter": "The Legal Void",
+      "narration": [
+        "The court observed that gender equality includes protection from harassment.",
+        "A safe work environment is part of the right to life."
+      ],
+      "scene": "Medium shot of female judge looking directly ahead, speaking with quiet authority in high ceiling court.",
+      "cast": [],
+      "speaker": "female_judge",
+      "dialogue": "",
+      "sound": "Clear authoritative echo of quiet room",
+      "cont": false
+    },
+    {
+      "type": "card",
+      "id": "c04",
+      "chapter": "International Law",
+      "narration": [
+        "The journey toward mandatory workplace safety unfolded over two decades.",
+        "In 1992, a horrific assault on a rural social worker exposed severe gaps in Indian law.",
+        "In 1993, India ratified the international CEDAW convention to uphold women rights.",
+        "In 1997, the Supreme Court laid down mandatory guidelines under Article 32."
+      ],
+      "card": {
+        "style": "timeline",
+        "heading": "Path to Guidelines",
+        "items": [
+          {
+            "label": "1992",
+            "text": "**Assault** on social worker occurs"
+          },
+          {
+            "label": "1993",
+            "text": "**CEDAW** ratified by India"
+          },
+          {
+            "label": "1997",
+            "text": "**Guidelines** issued by Supreme Court"
+          },
+          {
+            "label": "2013",
+            "text": "**POSH Act** enacted by Parliament"
+          }
+        ]
+      }
+    },
+    {
+      "type": "scene",
+      "id": "s14",
+      "chapter": "International Law",
+      "narration": [
+        "To fill the statutory void, the court looked beyond national boundaries.",
+        "It turned to international treaties signed by the Republic of India."
+      ],
+      "scene": "Close-up of a treaty document titled International Law Treaties lying open under warm library lamp.",
+      "cast": [],
+      "speaker": "senior_counsel",
+      "dialogue": "",
+      "sound": "Soft rustle of clean document pages",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s15",
+      "chapter": "International Law",
+      "narration": [
+        "The court highlighted the Convention on Elimination of All Forms of Discrimination against Women.",
+        "Since India ratified CEDAW, its commitments had to be respected."
+      ],
+      "scene": "Medium shot of senior counsel pointing to a specific clause inside a hardcover international law text.",
+      "cast": [],
+      "speaker": "senior_counsel",
+      "dialogue": "",
+      "sound": "Finger tapping gently on heavy paper",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s16",
+      "chapter": "International Law",
+      "narration": [
+        "The court held that international norms can be read into domestic law.",
+        "This applies when there is no inconsistency and a void exists."
+      ],
+      "scene": "Static medium shot of the bench listening intently as sunlight filters through tall courtroom windows.",
+      "cast": [],
+      "speaker": "female_judge",
+      "dialogue": "",
+      "sound": "Serene quiet room echo with faint birds outside",
+      "cont": false
+    },
+    {
+      "type": "card",
+      "id": "c05",
+      "chapter": "The Verdict",
+      "narration": [
+        "The Supreme Court established strict binding directives for all employers.",
+        "It made employer responsibility central to preventing sexual harassment in every establishment.",
+        "Employers must create a complaints committee headed by a woman to resolve disputes.",
+        "The court also extended protection to third party contractual workers in the workplace."
+      ],
+      "card": {
+        "style": "holding",
+        "heading": "Court Directions",
+        "items": [
+          {
+            "label": "Primary Duty",
+            "text": "**Employer responsibility** to prevent harassment"
+          },
+          {
+            "label": "Redress Mechanism",
+            "text": "**Complaints committee** headed by a woman"
+          },
+          {
+            "label": "Third Party",
+            "text": "**Protection** for third party employees"
+          },
+          {
+            "label": "Awareness",
+            "text": "**Prominent display** of rules"
+          }
+        ]
+      }
+    },
+    {
+      "type": "scene",
+      "id": "s17",
+      "chapter": "The Verdict",
+      "narration": [
+        "The Supreme Court invoked its power under Article 32.",
+        "It laid down binding Vishaka guidelines enforceable across India."
+      ],
+      "scene": "Close-up shot of judicial pen signing the final judgment document on dark polished mahogany table.",
+      "cast": [],
+      "speaker": "female_judge",
+      "dialogue": "",
+      "sound": "Pen fountain nib writing firmly on parchment",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s18",
+      "chapter": "The Verdict",
+      "narration": [
+        "These guidelines operated as law until Parliament enacted formal legislation.",
+        "Every employer was legally bound to enforce these safety measures."
+      ],
+      "scene": "Medium close-up of female judge delivering the holding in court with firm calm expression.",
+      "cast": [],
+      "speaker": "female_judge",
+      "dialogue": "",
+      "sound": "Clear judge voice resonance in quiet court",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s19",
+      "chapter": "The Verdict",
+      "narration": [
+        "The activist leader and rural worker heard the decision with deep emotion.",
+        "Years of struggle resulted in a historic victory for all Indian women."
+      ],
+      "scene": "Medium shot of activist leader and rural worker standing outside court building, quiet emotional relieved expressions.",
+      "cast": [],
+      "speaker": "activist_leader",
+      "dialogue": "",
+      "sound": "Soft outdoor gentle wind with subtle city distant sound",
+      "cont": false
+    },
+    {
+      "type": "card",
+      "id": "c06",
+      "chapter": "The Guidelines",
+      "narration": [
+        "Chief Justice Verma highlighted a vital judicial principle during this historic ruling.",
+        "In the absence of legislative measures, international conventions can be read into fundamental rights when domestic law is silent.",
+        "This judicial innovation bridged the statutory gap and created immediate legal protection."
+      ],
+      "card": {
+        "style": "quote",
+        "heading": "International conventions can be read into fundamental rights when domestic law is silent.",
+        "items": [
+          {
+            "label": "Principle",
+            "text": "Harmonious construction of international treaties with fundamental rights"
+          }
+        ],
+        "sub": "Chief Justice J.S. Verma"
+      }
+    },
+    {
+      "type": "scene",
+      "id": "s20",
+      "chapter": "The Guidelines",
+      "narration": [
+        "The judgment transformed workplace culture across government and private sectors.",
+        "Complaints committees were formed in offices nationwide."
+      ],
+      "scene": "Interior 1990s office scene, female office staff sitting around a meeting table discussing document quietly.",
+      "cast": [],
+      "speaker": "activist_leader",
+      "dialogue": "",
+      "sound": "Soft office ceiling fan humming and ambient murmurs",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s21",
+      "chapter": "The Guidelines",
+      "narration": [
+        "In 2013, Parliament enacted the POSH Act.",
+        "This statutory law codified and expanded the original Vishaka guidelines."
+      ],
+      "scene": "Close-up of printed official gazette document with headline reading Sexual Harassment of Women at Workplace Act.",
+      "cast": [],
+      "speaker": "senior_counsel",
+      "dialogue": "",
+      "sound": "Paper document soft rustle on desk",
+      "cont": false
+    },
+    {
+      "type": "scene",
+      "id": "s22",
+      "chapter": "The Guidelines",
+      "narration": [
+        "Vishaka remains a classic example of judicial activism in India.",
+        "It proved that rights are lived realities, not mere legal promises."
+      ],
+      "scene": "Wide exterior shot of the Supreme Court of India dome under warm sunlight, grand and serene.",
+      "cast": [],
+      "speaker": "senior_counsel",
+      "dialogue": "",
+      "sound": "Gentle outdoor breeze with distant birds chirp",
+      "cont": false
+    },
+    {
+      "type": "card",
+      "id": "c07",
+      "chapter": "Exam Recap",
+      "narration": [
+        "Let us quickly review the core points for your examinations.",
+        "On facts, the brutal attack on a social worker prompted a class action writ petition.",
+        "The legal issue was the complete absence of legislation covering workplace harassment.",
+        "The Supreme Court held that Vishaka guidelines operate as law under Article 32 until legislation is enacted."
+      ],
+      "card": {
+        "style": "exam",
+        "heading": "Exam Recap",
+        "items": [
+          {
+            "label": "Facts",
+            "text": "Gang rape of **Bhanwari Devi** led to class action"
+          },
+          {
+            "label": "Issue",
+            "text": "Lack of statutory **workplace harassment** law"
+          },
+          {
+            "label": "Held",
+            "text": "Enforceable **Vishaka guidelines** under Article 32"
+          },
+          {
+            "label": "Principle",
+            "text": "Use of **international law** to fill domestic statutory gaps"
+          },
+          {
+            "label": "Impact",
+            "text": "Paved way for **POSH Act 2013**"
+          }
+        ]
+      }
+    },
+    {
+      "type": "professor",
+      "id": "p_outro",
+      "chapter": "Recap",
+      "line": "Comment the next landmark case you want explained. See you next time!",
+      "narration": []
+    }
+  ],
+  "thumbnail": {
+    "scene": "s02",
+    "text": "LANDMARK WORKPLACE SAFETY CASE"
+  },
+  "shorts": [
+    {
+      "title": "How Vishaka v State of Rajasthan Changed Workplace Rights",
+      "start": "s08",
+      "end": "c03"
+    },
+    {
+      "title": "International Law in Indian Courts: The Vishaka Ruling",
+      "start": "s14",
+      "end": "c05"
+    }
+  ],
+  "title": "Vishaka v. State of Rajasthan (1997) | Article 21 & Workplace Harassment | Constitutional Law",
+  "summary": "Detailed explanation of Vishaka v. State of Rajasthan (1997) for LLB students. Understand how the Supreme Court used international conventions like CEDAW to formulate mandatory workplace harassment guidelines under Article 32.",
+  "tags": [
+    "Vishaka case 1997",
+    "Vishaka v State of Rajasthan",
+    "Constitutional Law",
+    "Article 21",
+    "Article 14",
+    "Article 32",
+    "POSH Act 2013",
+    "CEDAW convention",
+    "Judicial Activism",
+    "Landmark Judgments India",
+    "LLB Exam Notes",
+    "Supreme Court of India",
+    "Workplace Harassment Guidelines"
+  ],
+  "pinned_comment": "Which international convention did the Supreme Court rely on in Vishaka v. State of Rajasthan? Answer below!",
+  "check": [
+    "Verify citation AIR 1997 SC 3011",
+    "Verify bench composition of 3 judges headed by CJI J.S. Verma",
+    "Verify spelling and articles mentioned: Article 14, 15, 19, 21, 32"
+  ],
+  "approved": false
+}
