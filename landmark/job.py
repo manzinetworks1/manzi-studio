@@ -143,15 +143,16 @@ def build_job(st, lcfg, mode="draft", reuse=None, draft_have=None, approved=None
             pass
         elif b["type"] == "professor":
             scenes.append({"id": b["id"], "kind": "professor", "seed": prof["seed"], "scene": prof["scene"],
-                           "dialogue": b["line"], "sound": prof["sound"],
+                           "dialogue": b["line"], "sound": "No background sound at all, only the professor's clear Indian-accented voice.",
                            # 384p like the approved takes: the same seed at another size would give another face
                            "preview": "384p", "duration": "5 s", "output": "720p", "preset": "Fast"})
         elif b["type"] == "scene":
             sc = {"id": b["id"], "kind": "scene", "seed": seed_for(sl, b["id"]), "scene": scene_prompt(st, b),
                   "dialogue": b.get("dialogue", ""), "language": "Hindi" if HI else "English",
                   "duration": b.get("duration") or "5 s",
-                  "sound": (b.get("sound") or "Quiet room tone").strip().rstrip(".") +
-                           (", the speaker's clear Indian-accented voice." if b.get("dialogue") else ", no voices."),
+                  # rule 48 (Manzi, 10 Dec 2026): no background sounds at all, only the spoken line
+                  "sound": ("No background sound at all, only the speaker's clear Indian-accented voice." if b.get("dialogue")
+                            else "Complete silence, no background sound, no voices."),
                   "output": lcfg.get("scene_output", "720p"), "preset": lcfg.get("scene_preset", "Fast")}
             if b.get("dialogue"):  # house rules from the lip-sync tests
                 sc.update(preview="544p", min_end_silence=0.4, retries=1)
