@@ -182,7 +182,15 @@
       "dialogue": "",
       "sound": "Quiet restaurant late at night, soft cutlery clinks",
       "cont": false,
-      "duration": "6.5 s"
+      "duration": "6.5 s",
+      "blur": [
+        [
+          904,
+          88,
+          56,
+          84
+        ]
+      ]
     },
     {
       "type": "scene",
@@ -198,7 +206,27 @@
       "dialogue": "सर, सर्विस चार्ज बिल में जुड़ा है।",
       "sound": "Restaurant murmur",
       "cont": false,
-      "duration": "5 s"
+      "duration": "5 s",
+      "blur": [
+        [
+          748,
+          120,
+          212,
+          90
+        ],
+        [
+          810,
+          210,
+          150,
+          92
+        ],
+        [
+          408,
+          328,
+          86,
+          32
+        ]
+      ]
     },
     {
       "type": "scene",
@@ -217,7 +245,15 @@
       "dialogue": "",
       "sound": "Restaurant murmur",
       "cont": true,
-      "duration": "5 s"
+      "duration": "5 s",
+      "blur": [
+        [
+          904,
+          88,
+          56,
+          84
+        ]
+      ]
     },
     {
       "type": "card",
