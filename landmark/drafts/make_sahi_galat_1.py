@@ -76,10 +76,10 @@ B = [
        "A quiet, almost empty Indian restaurant late at night, filmed from a corner booth close to the table with a wall behind the camera; only two other diners sit far away in the background and nobody walks around: Rahul and his friend sit at a table with empty plates, smiling; the waiter walks up from the side and places a closed black bill folder on the table. Nobody speaks.",
        ["rahul", "friend", "waiter"], False, "6.5 s", "Quiet restaurant late at night, soft cutlery clinks"),
     sc("s04", "सर्विस चार्ज", [],
-       "The waiter, standing by the table, leans slightly towards Rahul and says his line politely while Rahul opens the bill folder. Nobody walks in front of the camera; the view of the table stays clear the whole time.",
-       ["waiter", "rahul", "friend"], True, "5 s", "Restaurant murmur", "waiter", "सर, सर्विस चार्ज बिल में जुड़ा है।"),
+       "Close-up from behind Rahul's shoulder in the same quiet restaurant: the waiter, standing by the table, leans slightly towards Rahul and says his line politely, then stays still. Nobody else moves; the background is calm.",
+       ["waiter", "rahul"], False, "5 s", "Restaurant murmur", "waiter", "सर, सर्विस चार्ज बिल में जुड़ा है।"),
     sc("s05", "सर्विस चार्ज", ["बिल में सर्विस चार्ज पहले से जुड़ा है। क्या रेस्टोरेंट ऐसा कर सकता है?"],
-       "Rahul looks up from the open bill folder at his friend with raised eyebrows; the friend shrugs; the waiter waits quietly beside the table; nobody walks in front of the camera. " + QUIET,
+       "Rahul opens the bill folder, reads it, then looks up at his friend with raised eyebrows; the friend shrugs; the waiter waits quietly beside the table; nobody walks in front of the camera. " + QUIET,
        ["rahul", "friend", "waiter"], True, "5 s", "Restaurant murmur"),
     ask("q1", 1, "सर्विस चार्ज", "रेस्टोरेंट ने बिल में ख़ुद सर्विस चार्ज जोड़ दिया", first=True),
     verdict("v1", "सर्विस चार्ज", False, "सर्विस चार्ज: ज़बरदस्ती नहीं",
@@ -217,7 +217,7 @@ B = [
 ]
 
 story = {
-    "slug": SLUG, "language": "hindi", "continuous": True, "voice_engine": "chatterbox_mtl", "voice_checked": ["रुकिए। सोचिए, और कमेंट में लिखिए: सही या गलत।", "तीन, दो, एक।", "और कंज़्यूमर प्रोटेक्शन एक्ट में ये अनुचित व्यापार है। ठंडा करने का चार्ज भी नहीं चलेगा।", "वही बोतल, मेन्यू में एम आर पी से ज़्यादा दाम। इस बार?", "इसलिए टेबल पर परोसी गई चीज़ पर एम आर पी वाला नियम वैसे लागू नहीं होता।", "कोड ऑन वेजेज़ की धारा सत्रह के तहत, जो इक्कीस नवंबर दो हज़ार पच्चीस से लागू है,", "सिक्योरिटी डिपॉज़िट इसी लिए होता है: बाक़ी किराया या असली नुक़सान, जो आम टूट-फूट से ज़्यादा हो।"],  # heard right by Whisper large-v3, 10 Dec
+    "slug": SLUG, "language": "hindi", "continuous": True, "voice_engine": "chatterbox_mtl", "voice_checked": ["कंज़्यूमर कमीशन ने कहा है कि बिल पर छपी ऐसी एकतरफ़ा शर्तें अनुचित व्यापार हैं।", "न मानें तो ज़िले के कंज़्यूमर कमीशन में जाइए, या ई दाख़िल वेबसाइट पर ऑनलाइन शिकायत कीजिए।", "रुकिए। सोचिए, और कमेंट में लिखिए: सही या गलत।", "तीन, दो, एक।", "और कंज़्यूमर प्रोटेक्शन एक्ट में ये अनुचित व्यापार है। ठंडा करने का चार्ज भी नहीं चलेगा।", "वही बोतल, मेन्यू में एम आर पी से ज़्यादा दाम। इस बार?", "इसलिए टेबल पर परोसी गई चीज़ पर एम आर पी वाला नियम वैसे लागू नहीं होता।", "कोड ऑन वेजेज़ की धारा सत्रह के तहत, जो इक्कीस नवंबर दो हज़ार पच्चीस से लागू है,", "सिक्योरिटी डिपॉज़िट इसी लिए होता है: बाक़ी किराया या असली नुक़सान, जो आम टूट-फूट से ज़्यादा हो।"],  # heard right by Whisper large-v3, 10 Dec
     "case": "कानूनन सही या गलत? भाग 1", "citation": "Consumer & everyday law", "year": 2026,
     "court": "Consumer Protection Act 2019 · Legal Metrology · Code on Wages", "bench": "",
     "subject": "Everyday Law", "topic": "Six everyday situations: service charge, MRP, final salary, security deposit, no-exchange",
@@ -237,6 +237,12 @@ story = {
               "'Goods once sold will not be taken back' held unfair trade practice by consumer commissions (e.g. Ernakulam DCDRC 2024); defective goods"],
     "approved": False,
 }
+# Hand fixes after looking at the takes (10 Dec): gibberish boards blurred, a passer-by trimmed off
+FIX = {"s06": {"cut": [2.4, None]},
+       **{k: {"blur": [[84, 172, 122, 64], [594, 176, 104, 56]]} for k in ("s09", "s10", "s11")},
+       **{k: {"blur": [[32, 152, 100, 66], [488, 178, 188, 50]]} for k in ("s18", "s19", "s20")}}
+for b in B:
+    b.update(FIX.get(b["id"], {}))
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump(story, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 print(OUT, len(B), "beats,", sum(1 for b in B if b["type"] == "scene"), "scenes,",

@@ -57,8 +57,13 @@ def case_file(sl, name):
 
 
 def fetch_reuse(reuse, dest):
-    """Copies re-used clips into the engine folder under this case's beat ids (720p if there, else the preview)."""
+    """Copies re-used clips into the engine folder under this case's beat ids (720p if there, else the preview).
+    "more": further {release, clips, voices} entries, for fixes spread over several runs."""
     if not reuse:
+        return
+    for m in reuse.get("more", []):
+        fetch_reuse(m, dest)
+    if not reuse.get("release"):
         return
     rel = release_by_tag(reuse["release"])
     ids = {a["name"]: a["id"] for a in rel["assets"]}
@@ -118,7 +123,7 @@ def build_job(st, lcfg, mode="draft", reuse=None, draft_have=None, approved=None
     next_continues = {scene_ids[i - 1] for i, sid in enumerate(scene_ids)
                       if i and next(b for b in beats if b["id"] == sid).get("cont")}
     reuse = reuse or {"clips": {}}
-    rclips = reuse.get("clips", {})
+    rclips = {**reuse.get("clips", {}), **{k: v for m in reuse.get("more", []) for k, v in m.get("clips", {}).items()}}
     draft_have = draft_have or {}                 # {asset name: release tag} of the draft run
     approved = approved or {}
     ok_ids = approved.get("approved", [])

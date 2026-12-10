@@ -223,6 +223,17 @@ def blur_signs(st, engine_dir):
     """AI scenes sometimes paint gibberish lettering on boards in the background. A beat's "blur" lists boxes
     [x, y, w, h] in the 960x544 draft frame; those boxes are blurred into plain boards in the clip, in place."""
     for b in st["beats"]:
+        # "cut": [start, end] seconds of the clip to keep (e.g. to drop a passer-by walking through the frame)
+        clip = b.get("cut") and ai_assemble.clip(engine_dir, b["id"])
+        if clip:
+            a0, a1 = b["cut"][0] or 0, b["cut"][1]
+            span = f"start={a0}" + (f":end={a1}" if a1 else "")
+            out = clip + ".cut.mp4"
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-filter_complex",
+                 f"[0:v]trim={span},setpts=PTS-STARTPTS[v];[0:a]atrim={span},asetpts=PTS-STARTPTS[a]",
+                 "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-c:a", "aac", out])
+            os.replace(out, clip)
+            log(f"{b['id']} trimmed to {b['cut']}")
         clip = b.get("blur") and ai_assemble.clip(engine_dir, b["id"])
         if not clip:
             continue

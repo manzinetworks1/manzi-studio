@@ -4,6 +4,8 @@
   "continuous": true,
   "voice_engine": "chatterbox_mtl",
   "voice_checked": [
+    "कंज़्यूमर कमीशन ने कहा है कि बिल पर छपी ऐसी एकतरफ़ा शर्तें अनुचित व्यापार हैं।",
+    "न मानें तो ज़िले के कंज़्यूमर कमीशन में जाइए, या ई दाख़िल वेबसाइट पर ऑनलाइन शिकायत कीजिए।",
     "रुकिए। सोचिए, और कमेंट में लिखिए: सही या गलत।",
     "तीन, दो, एक।",
     "और कंज़्यूमर प्रोटेक्शन एक्ट में ये अनुचित व्यापार है। ठंडा करने का चार्ज भी नहीं चलेगा।",
@@ -187,16 +189,15 @@
       "id": "s04",
       "chapter": "सर्विस चार्ज",
       "narration": [],
-      "scene": "The waiter, standing by the table, leans slightly towards Rahul and says his line politely while Rahul opens the bill folder. Nobody walks in front of the camera; the view of the table stays clear the whole time.",
+      "scene": "Close-up from behind Rahul's shoulder in the same quiet restaurant: the waiter, standing by the table, leans slightly towards Rahul and says his line politely, then stays still. Nobody else moves; the background is calm.",
       "cast": [
         "waiter",
-        "rahul",
-        "friend"
+        "rahul"
       ],
       "speaker": "waiter",
       "dialogue": "सर, सर्विस चार्ज बिल में जुड़ा है।",
       "sound": "Restaurant murmur",
-      "cont": true,
+      "cont": false,
       "duration": "5 s"
     },
     {
@@ -206,7 +207,7 @@
       "narration": [
         "बिल में सर्विस चार्ज पहले से जुड़ा है। क्या रेस्टोरेंट ऐसा कर सकता है?"
       ],
-      "scene": "Rahul looks up from the open bill folder at his friend with raised eyebrows; the friend shrugs; the waiter waits quietly beside the table; nobody walks in front of the camera. Lips closed, nobody talks.",
+      "scene": "Rahul opens the bill folder, reads it, then looks up at his friend with raised eyebrows; the friend shrugs; the waiter waits quietly beside the table; nobody walks in front of the camera. Lips closed, nobody talks.",
       "cast": [
         "rahul",
         "friend",
@@ -297,7 +298,11 @@
       "dialogue": "",
       "sound": "Street ambience, scooters passing, heat",
       "cont": false,
-      "duration": "6.5 s"
+      "duration": "6.5 s",
+      "cut": [
+        2.4,
+        null
+      ]
     },
     {
       "type": "scene",
@@ -411,7 +416,21 @@
       "dialogue": "",
       "sound": "Restaurant ambience, soft music",
       "cont": false,
-      "duration": "6.5 s"
+      "duration": "6.5 s",
+      "blur": [
+        [
+          84,
+          172,
+          122,
+          64
+        ],
+        [
+          594,
+          176,
+          104,
+          56
+        ]
+      ]
     },
     {
       "type": "scene",
@@ -427,7 +446,21 @@
       "dialogue": "ये तो एम आर पी से ज़्यादा है।",
       "sound": "Restaurant ambience",
       "cont": true,
-      "duration": "5 s"
+      "duration": "5 s",
+      "blur": [
+        [
+          84,
+          172,
+          122,
+          64
+        ],
+        [
+          594,
+          176,
+          104,
+          56
+        ]
+      ]
     },
     {
       "type": "scene",
@@ -445,7 +478,21 @@
       "dialogue": "",
       "sound": "Restaurant ambience",
       "cont": true,
-      "duration": "5 s"
+      "duration": "5 s",
+      "blur": [
+        [
+          84,
+          172,
+          122,
+          64
+        ],
+        [
+          594,
+          176,
+          104,
+          56
+        ]
+      ]
     },
     {
       "type": "card",
@@ -755,7 +802,21 @@
       "dialogue": "",
       "sound": "Shop ambience, street noise outside",
       "cont": false,
-      "duration": "6.5 s"
+      "duration": "6.5 s",
+      "blur": [
+        [
+          32,
+          152,
+          100,
+          66
+        ],
+        [
+          488,
+          178,
+          188,
+          50
+        ]
+      ]
     },
     {
       "type": "scene",
@@ -771,7 +832,21 @@
       "dialogue": "बिल पर लिखा है, नो एक्सचेंज।",
       "sound": "Shop ambience",
       "cont": true,
-      "duration": "5 s"
+      "duration": "5 s",
+      "blur": [
+        [
+          32,
+          152,
+          100,
+          66
+        ],
+        [
+          488,
+          178,
+          188,
+          50
+        ]
+      ]
     },
     {
       "type": "scene",
@@ -789,7 +864,21 @@
       "dialogue": "",
       "sound": "Shop ambience",
       "cont": true,
-      "duration": "5 s"
+      "duration": "5 s",
+      "blur": [
+        [
+          32,
+          152,
+          100,
+          66
+        ],
+        [
+          488,
+          178,
+          188,
+          50
+        ]
+      ]
     },
     {
       "type": "card",
