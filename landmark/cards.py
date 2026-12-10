@@ -12,6 +12,12 @@ W, H = 1920, 1080
 PW, PH = 1080, 1920          # upright cards for the Shorts
 GOLD, INK, PAPER, MUTED = "#d9ab4f", "#0e1a2b", "#f4efe4", "#a9b4c4"
 
+# Letter-spacing (used for small English labels) splits Hindi words into loose letters: switch it off wherever the
+# text is Devanagari.
+DEVA_FIX = ("<script>for (const e of document.querySelectorAll('*')) { if (/[\\u0900-\\u097F]/.test(e.textContent) && "
+            "getComputedStyle(e).letterSpacing !== 'normal') e.style.letterSpacing = '0'; }</script>")
+
+
 def css(w, h, portrait=False):
     return f"""
 @font-face {{ font-family: L; src: url('file://{FONTS}/Lora-Variable.ttf'); font-weight: 400 700; }}
@@ -183,7 +189,7 @@ def card_html(card, case, chapter, portrait=False):
                           f"{' · ' if i.get('label') and i.get('text') else ''}{_bold(i['text'])}</div></div>"
                           for n, i in enumerate(items[:5], 1)) + "</div>")
     return (f"<!doctype html><html><head><meta charset='utf-8'><style>{css(w, h, portrait)}</style></head><body>"
-            f"<div class='frame'></div>{top}<div class='main'>{body}</div></body></html>")
+            f"<div class='frame'></div>{top}<div class='main'>{body}</div>{DEVA_FIX}</body></html>")
 
 
 def render_cards(jobs):

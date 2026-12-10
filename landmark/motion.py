@@ -217,7 +217,8 @@ window.shake = (t) => anim(document.querySelector('.main'), [{transform: 'transl
 window.stamp = (parent, text, color, css, t, hold) => {
   const s = document.createElement('div');
   s.textContent = text;
-  s.style.cssText = `position:absolute;font:800 40px D;letter-spacing:4px;color:${color};border:6px solid ${color};
+  const ls = /[\u0900-\u097F]/.test(text) ? 0 : 4;   // spaced letters break Hindi words apart
+  s.style.cssText = `position:absolute;font:800 40px D;letter-spacing:${ls}px;color:${color};border:6px solid ${color};
     border-radius:10px;padding:6px 18px;white-space:nowrap;mix-blend-mode:screen;z-index:5;${css}`;
   parent.appendChild(s);
   const r = css.match(/rotate\((-?[0-9.]+)deg\)/); const rot = r ? r[1] : 0;
