@@ -219,6 +219,31 @@ def seg_card(card, case, chapter, times, nar_wav, dur, out, tmp, tag, portrait=F
     return total
 
 
+def blur_signs(st, engine_dir):
+    """AI scenes sometimes paint gibberish lettering on boards in the background. A beat's "blur" lists boxes
+    [x, y, w, h] in the 960x544 draft frame; those boxes are blurred into plain boards in the clip, in place."""
+    for b in st["beats"]:
+        clip = b.get("blur") and ai_assemble.clip(engine_dir, b["id"])
+        if not clip:
+            continue
+        w = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width",
+                                "-of", "csv=p=0", clip], capture_output=True, text=True).stdout.strip() or 960)
+        k = w / 960.0
+        boxes = [[int(round(v * k)) // 2 * 2 for v in bx] for bx in b["blur"]]
+        fc = [f"[0:v]split={len(boxes) + 1}[base]" + "".join(f"[a{i}]" for i in range(len(boxes)))]
+        for i, (x, y, bw, bh) in enumerate(boxes):
+            r = max(4, min(bw, bh) // 4)
+            fc.append(f"[a{i}]crop={bw}:{bh}:{x}:{y},boxblur=luma_radius={r}:luma_power=3:chroma_radius={max(2, r // 2)}:chroma_power=3[b{i}]")
+        last = "base"
+        for i, (x, y, bw, bh) in enumerate(boxes):
+            fc.append(f"[{last}][b{i}]overlay={x}:{y}[o{i}]"); last = f"o{i}"
+        out = clip + ".blur.mp4"
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-filter_complex", ";".join(fc), "-map", f"[{last}]",
+             "-map", "0:a?", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-c:a", "copy", out])
+        os.replace(out, clip)
+        log(f"signs blurred in {b['id']}: {len(boxes)} boxes")
+
+
 def seg_dialogue(clip, out, trim=0):
     """A scene with a spoken line: shown at normal speed with its own sound. trim: frames at the start that repeat
     the previous piece of a continuous take (H3 continuation output starts with them), cut with their sound."""
@@ -588,6 +613,7 @@ def main():
     tmp = os.path.join(out_dir, "build"); shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
     base = a.case
     voices = Voices(engine_dir, {**lcfg, "voice_checked": st.get("voice_checked", [])})
+    blur_signs(st, engine_dir)
     # every sentence must be in the Professor's voice: stop (and say which) rather than use the Microsoft voice
     missing_voice = [x for b in st["beats"] for x in b.get("narration", []) if speakable(x) not in voices.premade]
     if missing_voice and not lcfg.get("allow_fallback_voice", False):

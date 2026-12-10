@@ -1,0 +1,50 @@
+{
+  "run_id": "sahi-galat-fix2",
+  "purpose": "सही या गलत: quiet restaurant s03-s05",
+  "scenes": [
+    {
+      "id": "s03",
+      "kind": "scene",
+      "seed": 209450142,
+      "scene": "A quiet, almost empty Indian restaurant late at night, filmed from a corner booth close to the table with a wall behind the camera; only two other diners sit far away in the background and nobody walks around: Rahul and his friend sit at a table with empty plates, smiling; the waiter walks up from the side and places a closed black bill folder on the table. Nobody speaks. The people in the shot, each one different: Rahul: An Indian man aged 28, slim build, wheatish-brown skin, short neat black hair with a side parting, thin black moustache, clean-shaven chin, round friendly face, blue-and-white checked half-sleeve shirt, dark-grey trousers; Rahul's friend: An Indian man aged 29, stocky, dark-brown skin, short curly hair, full trimmed beard, plain maroon T-shirt; the waiter: An Indian man in his forties, thin, brown skin, neat grey-streaked hair, white shirt with a black waistcoat and bow tie. Nobody speaks. Everyone is clearly Indian, with brown skin. Film look: Bright, warm Indian slice-of-life realism, natural daylight and warm evening lamps, everyday Indian city places, 35mm cinematic lens, gentle colours, light and relatable, a little humour in the reactions. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "",
+      "language": "Hindi",
+      "duration": "6.5 s",
+      "sound": "Quiet restaurant late at night, soft cutlery clinks, no voices.",
+      "preview": "544p",
+      "silent_history": true
+    },
+    {
+      "id": "s04",
+      "kind": "scene",
+      "seed": 286890055,
+      "scene": "One continuous shot, continuing exactly from the previous moment: The waiter, standing by the table, leans slightly towards Rahul and says his line politely while Rahul opens the bill folder. Nobody walks in front of the camera; the view of the table stays clear the whole time. The people in the shot, each one different: the waiter: An Indian man in his forties, thin, brown skin, neat grey-streaked hair, white shirt with a black waistcoat and bow tie; Rahul: An Indian man aged 28, slim build, wheatish-brown skin, short neat black hair with a side parting, thin black moustache, clean-shaven chin, round friendly face, blue-and-white checked half-sleeve shirt, dark-grey trousers; Rahul's friend: An Indian man aged 29, stocky, dark-brown skin, short curly hair, full trimmed beard, plain maroon T-shirt. Only the waiter speaks, clearly, with crisp, well-articulated mouth movements and no long pauses; everyone else stays silent. Everyone is clearly Indian, with brown skin. Film look: Bright, warm Indian slice-of-life realism, natural daylight and warm evening lamps, everyday Indian city places, 35mm cinematic lens, gentle colours, light and relatable, a little humour in the reactions. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "सर, सर्विस चार्ज बिल में जुड़ा है।",
+      "language": "Hindi",
+      "duration": "5 s",
+      "sound": "Restaurant murmur, the speaker's clear Indian-accented voice.",
+      "preview": "544p",
+      "min_end_silence": 0.4,
+      "retries": 1,
+      "continue_clip": "s03",
+      "overlap": 18
+    },
+    {
+      "id": "s05",
+      "kind": "scene",
+      "seed": 119372755,
+      "scene": "One continuous shot, continuing exactly from the previous moment: Rahul looks up from the open bill folder at his friend with raised eyebrows; the friend shrugs; the waiter waits quietly beside the table; nobody walks in front of the camera. Lips closed, nobody talks. The people in the shot, each one different: Rahul: An Indian man aged 28, slim build, wheatish-brown skin, short neat black hair with a side parting, thin black moustache, clean-shaven chin, round friendly face, blue-and-white checked half-sleeve shirt, dark-grey trousers; Rahul's friend: An Indian man aged 29, stocky, dark-brown skin, short curly hair, full trimmed beard, plain maroon T-shirt; the waiter: An Indian man in his forties, thin, brown skin, neat grey-streaked hair, white shirt with a black waistcoat and bow tie. Nobody speaks. Everyone is clearly Indian, with brown skin. Film look: Bright, warm Indian slice-of-life realism, natural daylight and warm evening lamps, everyday Indian city places, 35mm cinematic lens, gentle colours, light and relatable, a little humour in the reactions. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "",
+      "language": "Hindi",
+      "duration": "5 s",
+      "sound": "Restaurant murmur, no voices.",
+      "preview": "544p",
+      "silent_history": true,
+      "continue_clip": "s04",
+      "overlap": 18
+    }
+  ],
+  "inputs": [],
+  "frames": {},
+  "scene_time_limit_min": 45
+}

@@ -73,8 +73,8 @@ B = [
 
     # 1. Service charge
     sc("s03", "सर्विस चार्ज", ["पहली स्थिति। राहुल दोस्त के साथ डिनर पर है।"],
-       "A cosy mid-range Indian restaurant at night: Rahul and his friend sit at a table with empty plates, laughing quietly; the waiter walks up and places a closed black bill folder on the table. Nobody speaks.",
-       ["rahul", "friend", "waiter"], False, "6.5 s", "Restaurant murmur, cutlery clinks"),
+       "A quiet, almost empty Indian restaurant late at night, filmed from a corner booth close to the table with a wall behind the camera; only two other diners sit far away in the background and nobody walks around: Rahul and his friend sit at a table with empty plates, smiling; the waiter walks up from the side and places a closed black bill folder on the table. Nobody speaks.",
+       ["rahul", "friend", "waiter"], False, "6.5 s", "Quiet restaurant late at night, soft cutlery clinks"),
     sc("s04", "सर्विस चार्ज", [],
        "The waiter, standing by the table, leans slightly towards Rahul and says his line politely while Rahul opens the bill folder. Nobody walks in front of the camera; the view of the table stays clear the whole time.",
        ["waiter", "rahul", "friend"], True, "5 s", "Restaurant murmur", "waiter", "सर, सर्विस चार्ज बिल में जुड़ा है।"),
