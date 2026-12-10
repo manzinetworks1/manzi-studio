@@ -3,7 +3,15 @@
   "language": "hindi",
   "continuous": true,
   "voice_engine": "chatterbox_mtl",
-  "voice_checked": [],
+  "voice_checked": [
+    "रुकिए। सोचिए, और कमेंट में लिखिए: सही या गलत।",
+    "तीन, दो, एक।",
+    "और कंज़्यूमर प्रोटेक्शन एक्ट में ये अनुचित व्यापार है। ठंडा करने का चार्ज भी नहीं चलेगा।",
+    "वही बोतल, मेन्यू में एम आर पी से ज़्यादा दाम। इस बार?",
+    "इसलिए टेबल पर परोसी गई चीज़ पर एम आर पी वाला नियम वैसे लागू नहीं होता।",
+    "कोड ऑन वेजेज़ की धारा सत्रह के तहत, जो इक्कीस नवंबर दो हज़ार पच्चीस से लागू है,",
+    "सिक्योरिटी डिपॉज़िट इसी लिए होता है: बाक़ी किराया या असली नुक़सान, जो आम टूट-फूट से ज़्यादा हो।"
+  ],
   "case": "कानूनन सही या गलत? भाग 1",
   "citation": "Consumer & everyday law",
   "year": 2026,
@@ -80,7 +88,7 @@
       "narration": [
         "पर इनमें से कौन-सी बात क़ानूनन सही है, और कौन-सी गलत?"
       ],
-      "scene": "Rahul drops the bills on the bed, leans back against the wall, sighs silently and stares at the ceiling, puzzled. Lips closed, nobody talks.",
+      "scene": "Rahul drops the bills on the bed, leans back against the wall and stares up at the ceiling, puzzled, his lips pressed together the whole time. Lips closed, nobody talks.",
       "cast": [
         "rahul"
       ],
@@ -179,7 +187,7 @@
       "id": "s04",
       "chapter": "सर्विस चार्ज",
       "narration": [],
-      "scene": "The waiter, standing by the table, leans slightly towards Rahul and says his line politely while Rahul opens the bill folder.",
+      "scene": "The waiter, standing by the table, leans slightly towards Rahul and says his line politely while Rahul opens the bill folder. Nobody walks in front of the camera; the view of the table stays clear the whole time.",
       "cast": [
         "waiter",
         "rahul",
@@ -198,7 +206,7 @@
       "narration": [
         "बिल में सर्विस चार्ज पहले से जुड़ा है। क्या रेस्टोरेंट ऐसा कर सकता है?"
       ],
-      "scene": "Rahul looks up from the open bill folder at his friend with raised eyebrows; the friend shrugs; the waiter waits quietly beside the table. Lips closed, nobody talks.",
+      "scene": "Rahul looks up from the open bill folder at his friend with raised eyebrows; the friend shrugs; the waiter waits quietly beside the table; nobody walks in front of the camera. Lips closed, nobody talks.",
       "cast": [
         "rahul",
         "friend",
@@ -235,7 +243,7 @@
         "सीसीपीए की गाइडलाइन्स के मुताबिक़ कोई भी रेस्टोरेंट बिल में अपने आप सर्विस चार्ज नहीं जोड़ सकता।",
         "मार्च दो हज़ार पच्चीस में दिल्ली हाई कोर्ट ने कहा, सर्विस चार्ज देना आपकी मर्ज़ी है।",
         "रेस्टोरेंट्स की अपील चल रही है, पर कोर्ट ने कोई रोक नहीं लगाई, इसलिए ये नियम लागू है।",
-        "सर्विस चार्ज हटाने को कहिए, और न मानें तो नेशनल कंज़्यूमर हेल्पलाइन, एक नौ एक पाँच पर शिकायत कीजिए।"
+        "सर्विस चार्ज हटाने को कहिए, और न मानें तो नेशनल कंज़्यूमर हेल्पलाइन, एक, नौ, एक, पाँच, पर शिकायत कीजिए।"
       ],
       "card": {
         "style": "law",
@@ -280,7 +288,7 @@
       "narration": [
         "दूसरी स्थिति। गर्मी की दोपहर, राहुल को प्यास लगी है।"
       ],
-      "scene": "A hot, sunny afternoon at a small Indian roadside shop with a glass-door drinks fridge: Rahul wipes his forehead and points at the fridge; the shopkeeper takes out a cold plain unbranded glass bottle of soft drink and hands it to him. Nobody speaks.",
+      "scene": "A hot, sunny afternoon at a small Indian roadside shop with a glass-door drinks fridge, Rahul's face clearly visible in three-quarter view (his thin black moustache, clean-shaven chin and short side-parted hair): Rahul wipes his forehead and points at the fridge; the shopkeeper takes out a cold plain unbranded glass bottle of soft drink and hands it to him. Nobody speaks.",
       "cast": [
         "rahul",
         "shopkeeper"
@@ -349,7 +357,7 @@
         "जवाब है: गलत।",
         "एम आर पी यानी अधिकतम खुदरा मूल्य। पैक्ड सामान इससे ज़्यादा में बेचना लीगल मेट्रोलॉजी नियमों के ख़िलाफ़ है।",
         "और कंज़्यूमर प्रोटेक्शन एक्ट में ये अनुचित व्यापार है। ठंडा करने का चार्ज भी नहीं चलेगा।",
-        "उपभोक्ता आयोगों ने कुछ रुपये ज़्यादा लेने पर भी दुकानों पर भारी जुर्माना लगाया है।"
+        "कंज़्यूमर कमीशन ने कुछ रुपये ज़्यादा लेने पर भी दुकानों पर भारी जुर्माना लगाया है।"
       ],
       "card": {
         "style": "law",
@@ -428,7 +436,7 @@
       "narration": [
         "वही बोतल, मेन्यू में एम आर पी से ज़्यादा दाम। इस बार?"
       ],
-      "scene": "The waiter smiles politely and waits; Rahul leans back with his arms crossed, sure he has won. Lips closed, nobody talks.",
+      "scene": "The waiter smiles politely with closed lips and waits; Rahul leans back with his arms crossed and a smug, tight-lipped smile, sure he has won, his mouth closed the whole time. Lips closed, nobody talks.",
       "cast": [
         "rahul",
         "waiter2"
@@ -805,10 +813,10 @@
       "chapter": "नो एक्सचेंज",
       "narration": [
         "जवाब है: गलत।",
-        "उपभोक्ता आयोगों ने कहा है कि बिल पर छपी ऐसी एकतरफ़ा शर्तें अनुचित व्यापार हैं।",
+        "कंज़्यूमर कमीशन ने कहा है कि बिल पर छपी ऐसी एकतरफ़ा शर्तें अनुचित व्यापार हैं।",
         "ख़राब सामान पर आपका हक़ है: मरम्मत, बदलना या पैसे वापस।",
         "हाँ, सही चल रहा सामान सिर्फ़ मन बदलने पर लौटाना दुकानदार की मर्ज़ी है।",
-        "न मानें तो ज़िला उपभोक्ता आयोग जाइए, या ई-दाख़िल पर ऑनलाइन शिकायत कीजिए।"
+        "न मानें तो ज़िले के कंज़्यूमर कमीशन में जाइए, या ई दाख़िल वेबसाइट पर ऑनलाइन शिकायत कीजिए।"
       ],
       "card": {
         "style": "law",
@@ -831,8 +839,8 @@
           },
           {
             "label": "क्या करें",
-            "text": "ज़िला उपभोक्ता आयोग · **e-Daakhil**",
-            "say": "ई-दाख़िल"
+            "text": "ज़िला कंज़्यूमर कमीशन · **e-Daakhil**",
+            "say": "ई दाख़िल"
           }
         ],
         "stamps": [

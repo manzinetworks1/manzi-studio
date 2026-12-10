@@ -70,6 +70,17 @@ def fetch_reuse(reuse, dest):
                     gh(f"releases/assets/{ids[f'{src}_{size}.mp4']}", "application/octet-stream"))
                 break
     log(f"re-used clips: {', '.join(reuse.get('clips', {}))}")
+    if reuse.get("voices"):                               # narration re-voiced in the fix run: its report + recordings
+        for name, aid in ids.items():
+            if name.startswith("voice_") and name.endswith(".json"):
+                rep = json.loads(gh(f"releases/assets/{aid}", "application/octet-stream"))
+                for pc in rep.get("pieces", []):
+                    f = os.path.basename(pc["file"])
+                    if f in ids:
+                        open(os.path.join(dest, "fix_" + f), "wb").write(gh(f"releases/assets/{ids[f]}", "application/octet-stream"))
+                    pc["file"] = "fix_" + f
+                json.dump(rep, open(os.path.join(dest, "voice_zz_fix_" + name[6:]), "w", encoding="utf-8"), ensure_ascii=False)
+                log(f"re-voiced lines from the fix run: {len(rep.get('pieces', []))}")
     for beat, path in reuse.get("files", {}).items():     # clips fixed by hand, kept in the repo
         shutil.copy(os.path.join(ROOT, path), os.path.join(dest, f"{beat}_544p.mp4"))
         log(f"hand-fixed clip: {beat} <- {path}")

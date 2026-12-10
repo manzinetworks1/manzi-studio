@@ -1,0 +1,136 @@
+{
+  "run_id": "sahi-galat-fix1",
+  "purpose": "सही या गलत: remake s02 s04 s05 s06-s08 s11",
+  "scenes": [
+    {
+      "id": "s02",
+      "kind": "scene",
+      "seed": 667016821,
+      "scene": "One continuous shot, continuing exactly from the previous moment: Rahul drops the bills on the bed, leans back against the wall and stares up at the ceiling, puzzled, his lips pressed together the whole time. Lips closed, nobody talks. In the shot: Rahul: An Indian man aged 28, slim build, wheatish-brown skin, short neat black hair with a side parting, thin black moustache, clean-shaven chin, round friendly face, blue-and-white checked half-sleeve shirt, dark-grey trousers. Nobody speaks. Everyone is clearly Indian, with brown skin. Film look: Bright, warm Indian slice-of-life realism, natural daylight and warm evening lamps, everyday Indian city places, 35mm cinematic lens, gentle colours, light and relatable, a little humour in the reactions. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "",
+      "language": "Hindi",
+      "duration": "5 s",
+      "sound": "Soft room tone, no voices.",
+      "preview": "544p",
+      "silent_history": true,
+      "overlap": 18,
+      "continue_file": "s01_544p.mp4"
+    },
+    {
+      "id": "s04",
+      "kind": "scene",
+      "seed": 286889955,
+      "scene": "One continuous shot, continuing exactly from the previous moment: The waiter, standing by the table, leans slightly towards Rahul and says his line politely while Rahul opens the bill folder. Nobody walks in front of the camera; the view of the table stays clear the whole time. The people in the shot, each one different: the waiter: An Indian man in his forties, thin, brown skin, neat grey-streaked hair, white shirt with a black waistcoat and bow tie; Rahul: An Indian man aged 28, slim build, wheatish-brown skin, short neat black hair with a side parting, thin black moustache, clean-shaven chin, round friendly face, blue-and-white checked half-sleeve shirt, dark-grey trousers; Rahul's friend: An Indian man aged 29, stocky, dark-brown skin, short curly hair, full trimmed beard, plain maroon T-shirt. Only the waiter speaks, clearly, with crisp, well-articulated mouth movements and no long pauses; everyone else stays silent. Everyone is clearly Indian, with brown skin. Film look: Bright, warm Indian slice-of-life realism, natural daylight and warm evening lamps, everyday Indian city places, 35mm cinematic lens, gentle colours, light and relatable, a little humour in the reactions. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "सर, सर्विस चार्ज बिल में जुड़ा है।",
+      "language": "Hindi",
+      "duration": "5 s",
+      "sound": "Restaurant murmur, the speaker's clear Indian-accented voice.",
+      "preview": "544p",
+      "min_end_silence": 0.4,
+      "retries": 1,
+      "overlap": 18,
+      "continue_file": "s03_544p.mp4"
+    },
+    {
+      "id": "s05",
+      "kind": "scene",
+      "seed": 119372655,
+      "scene": "One continuous shot, continuing exactly from the previous moment: Rahul looks up from the open bill folder at his friend with raised eyebrows; the friend shrugs; the waiter waits quietly beside the table; nobody walks in front of the camera. Lips closed, nobody talks. The people in the shot, each one different: Rahul: An Indian man aged 28, slim build, wheatish-brown skin, short neat black hair with a side parting, thin black moustache, clean-shaven chin, round friendly face, blue-and-white checked half-sleeve shirt, dark-grey trousers; Rahul's friend: An Indian man aged 29, stocky, dark-brown skin, short curly hair, full trimmed beard, plain maroon T-shirt; the waiter: An Indian man in his forties, thin, brown skin, neat grey-streaked hair, white shirt with a black waistcoat and bow tie. Nobody speaks. Everyone is clearly Indian, with brown skin. Film look: Bright, warm Indian slice-of-life realism, natural daylight and warm evening lamps, everyday Indian city places, 35mm cinematic lens, gentle colours, light and relatable, a little humour in the reactions. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "",
+      "language": "Hindi",
+      "duration": "5 s",
+      "sound": "Restaurant murmur, no voices.",
+      "preview": "544p",
+      "silent_history": true,
+      "continue_clip": "s04",
+      "overlap": 18
+    },
+    {
+      "id": "s06",
+      "kind": "scene",
+      "seed": 87080715,
+      "scene": "A hot, sunny afternoon at a small Indian roadside shop with a glass-door drinks fridge, Rahul's face clearly visible in three-quarter view (his thin black moustache, clean-shaven chin and short side-parted hair): Rahul wipes his forehead and points at the fridge; the shopkeeper takes out a cold plain unbranded glass bottle of soft drink and hands it to him. Nobody speaks. The people in the shot, each one different: Rahul: An Indian man aged 28, slim build, wheatish-brown skin, short neat black hair with a side parting, thin black moustache, clean-shaven chin, round friendly face, blue-and-white checked half-sleeve shirt, dark-grey trousers; the shopkeeper: A plump Indian man in his fifties, brown skin, balding with a grey fringe, thick black moustache, cream kurta, a small tilak on his forehead. Nobody speaks. Everyone is clearly Indian, with brown skin. Film look: Bright, warm Indian slice-of-life realism, natural daylight and warm evening lamps, everyday Indian city places, 35mm cinematic lens, gentle colours, light and relatable, a little humour in the reactions. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "",
+      "language": "Hindi",
+      "duration": "6.5 s",
+      "sound": "Street ambience, scooters passing, heat, no voices.",
+      "preview": "544p",
+      "silent_history": true
+    },
+    {
+      "id": "s07",
+      "kind": "scene",
+      "seed": 206688187,
+      "scene": "One continuous shot, continuing exactly from the previous moment: The shopkeeper, behind his counter, holds out his palm for the money and says his line with a cheeky smile. The people in the shot, each one different: the shopkeeper: A plump Indian man in his fifties, brown skin, balding with a grey fringe, thick black moustache, cream kurta, a small tilak on his forehead; Rahul: An Indian man aged 28, slim build, wheatish-brown skin, short neat black hair with a side parting, thin black moustache, clean-shaven chin, round friendly face, blue-and-white checked half-sleeve shirt, dark-grey trousers. Only the shopkeeper speaks, clearly, with crisp, well-articulated mouth movements and no long pauses; everyone else stays silent. Everyone is clearly Indian, with brown skin. Film look: Bright, warm Indian slice-of-life realism, natural daylight and warm evening lamps, everyday Indian city places, 35mm cinematic lens, gentle colours, light and relatable, a little humour in the reactions. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "ठंडी चाहिए तो पाँच रुपये ज़्यादा।",
+      "language": "Hindi",
+      "duration": "5 s",
+      "sound": "Street ambience, the speaker's clear Indian-accented voice.",
+      "preview": "544p",
+      "min_end_silence": 0.4,
+      "retries": 1,
+      "continue_clip": "s06",
+      "overlap": 18
+    },
+    {
+      "id": "s08",
+      "kind": "scene",
+      "seed": 877891395,
+      "scene": "One continuous shot, continuing exactly from the previous moment: Rahul turns the cold bottle in his hand, looks at its label closely, then looks back at the shopkeeper with narrowed eyes. Lips closed, nobody talks. The people in the shot, each one different: Rahul: An Indian man aged 28, slim build, wheatish-brown skin, short neat black hair with a side parting, thin black moustache, clean-shaven chin, round friendly face, blue-and-white checked half-sleeve shirt, dark-grey trousers; the shopkeeper: A plump Indian man in his fifties, brown skin, balding with a grey fringe, thick black moustache, cream kurta, a small tilak on his forehead. Nobody speaks. Everyone is clearly Indian, with brown skin. Film look: Bright, warm Indian slice-of-life realism, natural daylight and warm evening lamps, everyday Indian city places, 35mm cinematic lens, gentle colours, light and relatable, a little humour in the reactions. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "",
+      "language": "Hindi",
+      "duration": "5 s",
+      "sound": "Street ambience, no voices.",
+      "preview": "544p",
+      "silent_history": true,
+      "continue_clip": "s07",
+      "overlap": 18
+    },
+    {
+      "id": "s11",
+      "kind": "scene",
+      "seed": 848860374,
+      "scene": "One continuous shot, continuing exactly from the previous moment: The waiter smiles politely with closed lips and waits; Rahul leans back with his arms crossed and a smug, tight-lipped smile, sure he has won, his mouth closed the whole time. Lips closed, nobody talks. The people in the shot, each one different: Rahul: An Indian man aged 28, slim build, wheatish-brown skin, short neat black hair with a side parting, thin black moustache, clean-shaven chin, round friendly face, blue-and-white checked half-sleeve shirt, dark-grey trousers; the restaurant waiter: A young Indian woman in her twenties, brown skin, hair in a neat bun, black restaurant uniform with a white apron. Nobody speaks. Everyone is clearly Indian, with brown skin. Film look: Bright, warm Indian slice-of-life realism, natural daylight and warm evening lamps, everyday Indian city places, 35mm cinematic lens, gentle colours, light and relatable, a little humour in the reactions. Realistic and cinematic. No text, no captions, no logos, no watermarks, no signboards, no shop signs, no posters, no banners, no name plates, no readable letters anywhere in the picture.",
+      "dialogue": "",
+      "language": "Hindi",
+      "duration": "5 s",
+      "sound": "Restaurant ambience, no voices.",
+      "preview": "544p",
+      "silent_history": true,
+      "overlap": 18,
+      "continue_file": "s10_544p.mp4"
+    }
+  ],
+  "inputs": [
+    {
+      "release": "engine-landmark-kanoonan-sahi-ya-galat-1-20261210-0933",
+      "file": "s01_544p.mp4"
+    },
+    {
+      "release": "engine-landmark-kanoonan-sahi-ya-galat-1-20261210-0933",
+      "file": "s03_544p.mp4"
+    },
+    {
+      "release": "engine-landmark-kanoonan-sahi-ya-galat-1-20261210-0933",
+      "file": "s10_544p.mp4"
+    }
+  ],
+  "frames": {},
+  "scene_time_limit_min": 60,
+  "narration": {
+    "ref_audio_file": "engine/cast/professor_voiceA.wav",
+    "ref_audio": "professor_voiceA.wav",
+    "ref_text": "Hello students, welcome back! Today we'll make judicial review super simple, so let's begin.",
+    "speed": 1.0,
+    "engines": [
+      "chatterbox_mtl"
+    ],
+    "pieces": [
+      "सर्विस चार्ज हटाने को कहिए, और न मानें तो नेशनल कंज़्यूमर हेल्पलाइन, एक, नौ, एक, पाँच, पर शिकायत कीजिए।",
+      "कंज़्यूमर कमीशन ने कुछ रुपये ज़्यादा लेने पर भी दुकानों पर भारी जुर्माना लगाया है।",
+      "कंज़्यूमर कमीशन ने कहा है कि बिल पर छपी ऐसी एकतरफ़ा शर्तें अनुचित व्यापार हैं।",
+      "न मानें तो ज़िले के कंज़्यूमर कमीशन में जाइए, या ई दाख़िल वेबसाइट पर ऑनलाइन शिकायत कीजिए।"
+    ],
+    "language": "hi"
+  }
+}
