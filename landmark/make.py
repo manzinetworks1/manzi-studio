@@ -243,7 +243,7 @@ def blur_signs(st, engine_dir):
         boxes = [[int(round(v * k)) for v in bx] for bx in b["blur"]]
         # soft-edged mask (feathered, drawn by ffmpeg), so the blur fades into the picture like a lens out of focus
         boxes_f = ",".join(f"drawbox=x={x}:y={y}:w={bw}:h={bh}:color=white:t=fill" for x, y, bw, bh in boxes)
-        feather, sig = max(6, int(12 * k)), max(8, int(18 * k))
+        feather, sig = max(6, int(12 * k)), max(12, int(26 * k))
         out = clip + ".blur.mp4"
         run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-filter_complex",
              f"color=c=black:s={w}x{h}:r=24,format=gray,{boxes_f},gblur=sigma={feather}[mk0];"
