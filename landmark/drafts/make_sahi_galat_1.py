@@ -240,9 +240,9 @@ story = {
 # Hand fixes after looking at the takes (10 Dec): gibberish boards blurred, a passer-by trimmed off
 FIX = {"s06": {"cut": [2.4, None]},
        "s03": {"blur": [[904, 88, 56, 84]]}, "s05": {"blur": [[904, 88, 56, 84]]},
-       "s04": {"blur": [[760, 118, 200, 86]]},
-       **{k: {"blur": [[84, 172, 122, 64], [594, 176, 104, 56]]} for k in ("s09", "s10", "s11")},
-       **{k: {"blur": [[32, 152, 100, 66], [488, 178, 188, 50]]} for k in ("s18", "s19", "s20")}}
+       "s04": {"blur": [[700, 56, 260, 112], [832, 168, 128, 140], [402, 326, 96, 36]]},
+       **{k: {"blur": [[78, 166, 132, 74], [588, 170, 114, 66]]} for k in ("s09", "s10", "s11")},
+       **{k: {"blur": [[22, 146, 122, 80], [480, 172, 210, 64]]} for k in ("s18", "s19", "s20")}}
 for b in B:
     b.update(FIX.get(b["id"], {}))
 os.makedirs(os.path.dirname(OUT), exist_ok=True)

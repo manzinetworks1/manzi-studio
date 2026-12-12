@@ -241,20 +241,16 @@ def blur_signs(st, engine_dir):
                              "-of", "csv=p=0", clip], capture_output=True, text=True).stdout.strip().split(",")
         w, h = int(wh[0]), int(wh[1]); k = w / 960.0
         boxes = [[int(round(v * k)) for v in bx] for bx in b["blur"]]
-        # soft-edged mask (feathered), so the blur fades into the picture like a lens out of focus, never a patch
-        from PIL import Image, ImageDraw, ImageFilter
-        m = Image.new("L", (w, h), 0); dm = ImageDraw.Draw(m)
-        for x, y, bw, bh in boxes:
-            dm.rectangle([x, y, x + bw, y + bh], fill=255)
-        m = m.filter(ImageFilter.GaussianBlur(max(6, int(14 * k))))
-        mask = clip + ".mask.png"; m.save(mask)
-        sig = max(4, int(9 * k))
+        # soft-edged mask (feathered, drawn by ffmpeg), so the blur fades into the picture like a lens out of focus
+        boxes_f = ",".join(f"drawbox=x={x}:y={y}:w={bw}:h={bh}:color=white:t=fill" for x, y, bw, bh in boxes)
+        feather, sig = max(6, int(12 * k)), max(8, int(18 * k))
         out = clip + ".blur.mp4"
-        run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-loop", "1", "-i", mask, "-filter_complex",
-             f"[0:v]split[a][b];[b]gblur=sigma={sig}[bl];[1:v]format=gray,scale={w}:{h}[mk];[bl][mk]alphamerge[blm];"
-             "[a][blm]overlay=0:0:shortest=1,format=yuv420p[v]",
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-filter_complex",
+             f"color=c=black:s={w}x{h}:r=24,format=gray,{boxes_f},gblur=sigma={feather}[mk0];"
+             f"[0:v]split[a][b];[b]gblur=sigma={sig},format=yuv420p[bl];[mk0][a]scale2ref[mk][a2];"
+             "[bl][mk]alphamerge[blm];[a2][blm]overlay=0:0:shortest=1,format=yuv420p[v]",
              "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-c:a", "copy", out])
-        os.replace(out, clip); os.remove(mask)
+        os.replace(out, clip)
         log(f"signs blurred in {b['id']}: {len(boxes)} boxes")
 
 
