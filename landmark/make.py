@@ -237,21 +237,24 @@ def blur_signs(st, engine_dir):
         clip = b.get("blur") and ai_assemble.clip(engine_dir, b["id"])
         if not clip:
             continue
-        w = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width",
-                                "-of", "csv=p=0", clip], capture_output=True, text=True).stdout.strip() or 960)
-        k = w / 960.0
-        boxes = [[int(round(v * k)) // 2 * 2 for v in bx] for bx in b["blur"]]
-        fc = [f"[0:v]split={len(boxes) + 1}[base]" + "".join(f"[a{i}]" for i in range(len(boxes)))]
-        for i, (x, y, bw, bh) in enumerate(boxes):
-            r = max(4, min(bw, bh) // 4)
-            fc.append(f"[a{i}]crop={bw}:{bh}:{x}:{y},boxblur=luma_radius={r}:luma_power=3:chroma_radius={max(2, r // 2)}:chroma_power=3[b{i}]")
-        last = "base"
-        for i, (x, y, bw, bh) in enumerate(boxes):
-            fc.append(f"[{last}][b{i}]overlay={x}:{y}[o{i}]"); last = f"o{i}"
+        wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                             "-of", "csv=p=0", clip], capture_output=True, text=True).stdout.strip().split(",")
+        w, h = int(wh[0]), int(wh[1]); k = w / 960.0
+        boxes = [[int(round(v * k)) for v in bx] for bx in b["blur"]]
+        # soft-edged mask (feathered), so the blur fades into the picture like a lens out of focus, never a patch
+        from PIL import Image, ImageDraw, ImageFilter
+        m = Image.new("L", (w, h), 0); dm = ImageDraw.Draw(m)
+        for x, y, bw, bh in boxes:
+            dm.rectangle([x, y, x + bw, y + bh], fill=255)
+        m = m.filter(ImageFilter.GaussianBlur(max(6, int(14 * k))))
+        mask = clip + ".mask.png"; m.save(mask)
+        sig = max(4, int(9 * k))
         out = clip + ".blur.mp4"
-        run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-filter_complex", ";".join(fc), "-map", f"[{last}]",
-             "-map", "0:a?", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-c:a", "copy", out])
-        os.replace(out, clip)
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip, "-loop", "1", "-i", mask, "-filter_complex",
+             f"[0:v]split[a][b];[b]gblur=sigma={sig}[bl];[1:v]format=gray,scale={w}:{h}[mk];[bl][mk]alphamerge[blm];"
+             "[a][blm]overlay=0:0:shortest=1,format=yuv420p[v]",
+             "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-crf", "16", "-preset", "veryfast", "-c:a", "copy", out])
+        os.replace(out, clip); os.remove(mask)
         log(f"signs blurred in {b['id']}: {len(boxes)} boxes")
 
 

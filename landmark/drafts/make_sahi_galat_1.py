@@ -240,7 +240,7 @@ story = {
 # Hand fixes after looking at the takes (10 Dec): gibberish boards blurred, a passer-by trimmed off
 FIX = {"s06": {"cut": [2.4, None]},
        "s03": {"blur": [[904, 88, 56, 84]]}, "s05": {"blur": [[904, 88, 56, 84]]},
-       "s04": {"blur": [[748, 120, 212, 90], [810, 210, 150, 92], [408, 328, 86, 32]]},
+       "s04": {"blur": [[760, 118, 200, 86]]},
        **{k: {"blur": [[84, 172, 122, 64], [594, 176, 104, 56]]} for k in ("s09", "s10", "s11")},
        **{k: {"blur": [[32, 152, 100, 66], [488, 178, 188, 50]]} for k in ("s18", "s19", "s20")}}
 for b in B:
